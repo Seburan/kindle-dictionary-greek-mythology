@@ -1,0 +1,2691 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "complete": true,
+  "metadata": {
+    "title": "Greek Mythology Dictionary (Classics & Hades)",
+    "creator": "Contributors to kindle-dictionary-greek-mythology",
+    "description": "Open-source Kindle dictionary of Greek mythology covering classical epics, Murielle Szac's Feuilletons, and parallels with Hades and Hades II.",
+    "ui_labels": {
+      "lineage": "Lineage",
+      "hades": "In Hades"
+    },
+    "category_labels": {
+      "primordial": "Primordial Deity",
+      "titan": "Titan",
+      "olympian": "Olympian Deity",
+      "underworld": "Underworld Deity",
+      "deity": "Deity / Nymph",
+      "hero": "Hero / Heroine",
+      "mortal": "Mortal Figure",
+      "creature": "Mythical Creature",
+      "group_place": "Mythical Group / Place"
+    }
+  },
+  "entries": {
+    "chaos": {
+      "headword": "Chaos",
+      "aliases": [
+        "Primordial Chaos"
+      ],
+      "epithet": "Primordial void preceding the cosmos",
+      "lineage": "Self-formed origin preceding all gods",
+      "summary": "In Hesiod's cosmogony, Chaos is the vast primordial chasm from which the earliest cosmic beings—such as Gaia, Nyx, Erebus, and Tartarus—emerge. It embodies the formless state before the universe took shape.",
+      "hades_note": "Appears in both Hades and Hades II as an ancient, neutral cosmic entity dwelling beyond rifts, granting dual-stage boons that impose a temporary curse before rewarding a lasting blessing."
+    },
+    "gaia": {
+      "headword": "Gaia",
+      "aliases": [
+        "Gaea",
+        "Ge",
+        "Mother Earth"
+      ],
+      "epithet": "Primordial personification of the Earth",
+      "lineage": "Emerged after Chaos; mother of Uranus, Pontus, the Titans, Cyclopes, and Giants",
+      "summary": "Ancestral Earth-mother who brings forth the starry sky (Uranus) and bears the Titans, Cyclopes, and Hecatoncheires. Fiercely protective yet formidable, she orchestrates cosmic rebellions whenever sky-rulers imprison her children.",
+      "hades_note": ""
+    },
+    "uranus": {
+      "headword": "Uranus",
+      "aliases": [
+        "Ouranos",
+        "Uranos"
+      ],
+      "epithet": "Primordial personification of the starry Sky",
+      "lineage": "Son and consort of Gaia; father of the Titans, Cyclopes, and Hecatoncheires",
+      "summary": "First ruler of the universe who arches over the Earth as the dome of heaven, yet confines his monstrous and Titan children underground. He is overthrown by his youngest Titan son, Cronus, with a sickle forged by Gaia.",
+      "hades_note": ""
+    },
+    "nyx": {
+      "headword": "Nyx",
+      "aliases": [
+        "Night"
+      ],
+      "epithet": "Primordial goddess of the Night",
+      "lineage": "Born of Chaos; consort of Erebus and mother of Hypnos, Thanatos, Moros, Nemesis, and Eris",
+      "summary": "One of the oldest and most formidable cosmic powers—revered even by Zeus—Nyx draws the veil of night across the sky from her dwelling near Tartarus. She is the mother of Sleep, Death, Doom, Retribution, and Strife.",
+      "hades_note": "Serves as the dignified maternal steward of the House of Hades who aids Zagreus in Hades, while her captivity under Chronos in Hades II drives much of the Crossroads resistance."
+    },
+    "erebus": {
+      "headword": "Erebus",
+      "aliases": [
+        "Erebos"
+      ],
+      "epithet": "Primordial deity of deep subterranean Darkness",
+      "lineage": "Born of Chaos; brother and consort of Nyx, father of Aether and Hemera",
+      "summary": "Personification of primordial shadow, Erebus names both an ancient deity born from Chaos and the misty threshold realm through which departed shades first pass on their descent into the Underworld.",
+      "hades_note": "Appears as optional challenge chambers in Hades and becomes the haunted woodland opening region of Melinoë's downward route from the Crossroads in Hades II."
+    },
+    "tartarus": {
+      "headword": "Tartarus",
+      "aliases": [
+        "Tartaros"
+      ],
+      "epithet": "Primordial abyss and deepest dungeon of the Underworld",
+      "lineage": "Primordial entity alongside Gaia; father of Typhon with Gaia",
+      "summary": "Both a sentient cosmic abyss and a bronze-walled prison far beneath the Earth, Tartarus confines the overthrown Titans and the most notorious transgressors against the gods.",
+      "hades_note": "The opening escape biome in Hades, Tartarus returns in Hades II as the climactic final underworld stronghold reshaped under Chronos's rule."
+    },
+    "eros": {
+      "headword": "Eros",
+      "aliases": [
+        "Cupid"
+      ],
+      "epithet": "God of love, attraction, and desire",
+      "lineage": "Primordial force after Chaos (Hesiod), or winged son of Aphrodite and Ares",
+      "summary": "Celebrated both as a foundational cosmic power binding creation together and as a mischievous winged archer whose golden and leaden arrows spark irresistible love or sudden aversion in gods and mortals alike.",
+      "hades_note": ""
+    },
+    "pontus": {
+      "headword": "Pontus",
+      "aliases": [
+        "Pontos"
+      ],
+      "epithet": "Primordial god of the open Sea",
+      "lineage": "Born of Gaia alone; father of Nereus, Phorcys, and Ceto",
+      "summary": "Ancient personification of the deep sea long before Poseidon's reign, Pontus unites with Gaia to father the eldest marine deities, including wise Nereus and the progenitors of sea monsters.",
+      "hades_note": ""
+    },
+    "aether": {
+      "headword": "Aether",
+      "aliases": [
+        "Ether"
+      ],
+      "epithet": "Primordial god of the bright upper air",
+      "lineage": "Son of Erebus and Nyx; brother of Hemera",
+      "summary": "Personifies the pure, radiant upper atmosphere breathed by the immortal gods high above the mortal air and clouds.",
+      "hades_note": ""
+    },
+    "hemera": {
+      "headword": "Hemera",
+      "aliases": [
+        "Day"
+      ],
+      "epithet": "Primordial goddess of Daylight",
+      "lineage": "Daughter of Erebus and Nyx; sister and consort of Aether",
+      "summary": "Personification of daytime brightness who crosses the threshold of Tartarus each morning just as her mother Nyx returns home, maintaining the cycle of day and night.",
+      "hades_note": ""
+    },
+    "chronos": {
+      "headword": "Chronos",
+      "aliases": [
+        "Khronos",
+        "Chronus"
+      ],
+      "epithet": "Primordial personification of Time",
+      "lineage": "Self-formed cosmic deity in Orphic tradition",
+      "summary": "In Orphic and philosophical myth, Chronos embodies eternal, all-governing Time. Because of their near-identical Greek names, ancient and modern traditions frequently conflated him with the Titan Cronus, father of Zeus.",
+      "hades_note": "Main antagonist of Hades II: Supergiant Games deliberately merges Cronus (the Titan father of Hades and Zeus) with Chronos (personification of Time) into a single Titan of Time warring against Olympus and the Underworld."
+    },
+    "cronus": {
+      "headword": "Cronus",
+      "aliases": [
+        "Kronos",
+        "Saturn"
+      ],
+      "epithet": "Ruler of the Titans before Zeus",
+      "lineage": "Youngest Titan son of Uranus and Gaia; consort of Rhea, father of Hestia, Demeter, Hera, Hades, Poseidon, and Zeus",
+      "summary": "After deposing his father Uranus, Cronus presides over the Golden Age, yet swallows his own newborn children to forestall a prophecy that one will overthrow him. Rhea hides the infant Zeus, who later leads the Olympians to victory in the Titanomachy.",
+      "hades_note": "In Hades II (spelled Chronos), this overthrown Titan father of Hades and Zeus reforms himself from Tartarus wielding mastery over Time to wage war on his descendants."
+    },
+    "rhea": {
+      "headword": "Rhea",
+      "aliases": [
+        "Rheia"
+      ],
+      "epithet": "Titaness mother of the elder Olympian gods",
+      "lineage": "Daughter of Uranus and Gaia; sister-consort of Cronus",
+      "summary": "Grieved as Cronus swallows each of their children at birth, Rhea secretly bears Zeus in a Cretan cave and tricks Cronus into swallowing a swaddled stone instead, enabling the rise of the Olympians.",
+      "hades_note": ""
+    },
+    "oceanus": {
+      "headword": "Oceanus",
+      "aliases": [
+        "Okeanos"
+      ],
+      "epithet": "Titan personifying the world-encircling river",
+      "lineage": "Eldest Titan son of Uranus and Gaia; consort of Tethys, father of river gods and three thousand Oceanids",
+      "summary": "Conceived as the vast, unending freshwater stream encircling the flat disc of the Earth, Oceanus remains peaceful and neutral during both Cronus's revolt and the Titanomachy. Note that in Hades II, 'Oceanus' names the flooded second Underworld biome.",
+      "hades_note": ""
+    },
+    "tethys": {
+      "headword": "Tethys",
+      "aliases": [
+        "Tethys Titaness"
+      ],
+      "epithet": "Sea Titaness and mother of rivers and Oceanids",
+      "lineage": "Daughter of Uranus and Gaia; consort of Oceanus",
+      "summary": "Nurturing Titaness of fresh waters and springs who shelters young Hera during the war against the Titans and mothers the world's rivers alongside Oceanus.",
+      "hades_note": ""
+    },
+    "hyperion": {
+      "headword": "Hyperion",
+      "aliases": [
+        "Hyperion Titan"
+      ],
+      "epithet": "Titan of heavenly light",
+      "lineage": "Son of Uranus and Gaia; consort of Theia, father of Helios, Selene, and Eos",
+      "summary": "Whose name means 'He Who Walks on High,' Hyperion unites with his sister Theia to father the three great luminaries of the sky: Sun (Helios), Moon (Selene), and Dawn (Eos).",
+      "hades_note": ""
+    },
+    "theia": {
+      "headword": "Theia",
+      "aliases": [
+        "Euryphaessa",
+        "Basileia"
+      ],
+      "epithet": "Titaness of sight and shining brilliance",
+      "lineage": "Daughter of Uranus and Gaia; consort of Hyperion, mother of Helios, Selene, and Eos",
+      "summary": "Associated with the gleam of gold and clear vision, Theia imparts heavenly radiance to her children, the Sun, Moon, and Dawn.",
+      "hades_note": ""
+    },
+    "coeus": {
+      "headword": "Coeus",
+      "aliases": [
+        "Polus",
+        "Koios"
+      ],
+      "epithet": "Titan of intellect and the celestial axis",
+      "lineage": "Son of Uranus and Gaia; consort of Phoebe, father of Leto and Asteria",
+      "summary": "Associated with inquisitive intellect and the northern pole of heaven, Coeus is the maternal grandfather of Apollo, Artemis, and Hecate.",
+      "hades_note": ""
+    },
+    "phoebe": {
+      "headword": "Phoebe",
+      "aliases": [
+        "Phoibe"
+      ],
+      "epithet": "Golden-crowned prophetic Titaness",
+      "lineage": "Daughter of Uranus and Gaia; consort of Coeus, mother of Leto and Asteria",
+      "summary": "Third holder of the Delphic oracle after Gaia and Themis, she gifts the sacred shrine to her grandson Apollo, who adopts the epithet Phoebus in her honor.",
+      "hades_note": ""
+    },
+    "crius": {
+      "headword": "Crius",
+      "aliases": [
+        "Kreios",
+        "Krios"
+      ],
+      "epithet": "Titan of heavenly constellations and seasonal measure",
+      "lineage": "Son of Uranus and Gaia; consort of Eurybia, father of Astraeus, Pallas, and Perses",
+      "summary": "One of the elder Titan brothers who sides with Cronus against the Olympians, fathering a lineage tied to the stars, winds, and martial might.",
+      "hades_note": ""
+    },
+    "iapetus": {
+      "headword": "Iapetus",
+      "aliases": [
+        "Iapetos"
+      ],
+      "epithet": "Titan progenitor connected to mortal humankind",
+      "lineage": "Son of Uranus and Gaia; father of Atlas, Prometheus, Epimetheus, and Menoetius",
+      "summary": "An elder Titan best remembered through his four sons—Atlas, Prometheus, Epimetheus, and Menoetius—whose actions shape the fate of humanity.",
+      "hades_note": ""
+    },
+    "themis": {
+      "headword": "Themis",
+      "aliases": [
+        "Divine Law"
+      ],
+      "epithet": "Titaness of divine law, custom, and cosmic order",
+      "lineage": "Daughter of Uranus and Gaia; counselor and consort of Zeus, mother of the Horae",
+      "summary": "Revered by the Olympians for her wisdom, Themis embodies sacred custom, hospitality, and natural balance, advising Zeus and presiding over early oracles.",
+      "hades_note": ""
+    },
+    "mnemosyne": {
+      "headword": "Mnemosyne",
+      "aliases": [
+        "Memory"
+      ],
+      "epithet": "Titaness of Memory and mother of the nine Muses",
+      "lineage": "Daughter of Uranus and Gaia; mother of the Muses by Zeus",
+      "summary": "Presiding over remembrance and oral poetic tradition, she bears the nine Muses after nine nights with Zeus so that the deeds of gods and mortals may be sung.",
+      "hades_note": ""
+    },
+    "prometheus": {
+      "headword": "Prometheus",
+      "aliases": [
+        "Forethought"
+      ],
+      "epithet": "Foresighted Titan champion and benefactor of humanity",
+      "lineage": "Son of Iapetus and Clymene; brother of Epimetheus and Atlas, father of Deucalion",
+      "summary": "Champion of mortals whom he molds from clay, Prometheus outwits Zeus over sacrificial portions and steals sacred fire in a fennel stalk to gift civilization to humankind, enduring captivity on Mount Caucasus as punishment.",
+      "hades_note": "In Hades II, the unbound Titan of Foresight confronts Melinoë as a major guardian boss on Mount Olympus, fighting the gods in pursuit of his own long-range vision."
+    },
+    "epimetheus": {
+      "headword": "Epimetheus",
+      "aliases": [
+        "Afterthought"
+      ],
+      "epithet": "Titan of hindsight ('He Who Thinks Afterward')",
+      "lineage": "Son of Iapetus and Clymene; brother of Prometheus, husband of Pandora, father of Pyrrha",
+      "summary": "Tasked with equipping earthly creatures, he bestows speed, fur, and claws on all animals until nothing remains for humankind, and later welcomes Pandora despite Prometheus's warning.",
+      "hades_note": ""
+    },
+    "atlas": {
+      "headword": "Atlas",
+      "aliases": [
+        "Titan Atlas"
+      ],
+      "epithet": "Titan condemned to bear the vault of the heavens",
+      "lineage": "Son of Iapetus and Clymene; brother of Prometheus, father of the Pleiades, Maia, and Calypso",
+      "summary": "After leading the Titans in battle against Zeus, Atlas is sentenced to hold up the celestial heavens—not the Earth—on his shoulders at the western edge of the world.",
+      "hades_note": ""
+    },
+    "leto": {
+      "headword": "Leto",
+      "aliases": [
+        "Latona"
+      ],
+      "epithet": "Titaness mother of the twins Artemis and Apollo",
+      "lineage": "Daughter of Coeus and Phoebe; sister of Asteria, beloved of Zeus",
+      "summary": "Hounded across the world by jealous Hera, who forbids any solid land from sheltering her childbirth, Leto finally finds sanctuary on the floating island of Delos to bear Artemis and Apollo.",
+      "hades_note": ""
+    },
+    "asteria": {
+      "headword": "Asteria",
+      "aliases": [
+        "Starry One"
+      ],
+      "epithet": "Titaness of falling stars and nocturnal divination",
+      "lineage": "Daughter of Coeus and Phoebe; sister of Leto, consort of Perses, mother of Hecate",
+      "summary": "Fleeing Zeus's pursuit, Asteria transforms into a quail and leaps into the Aegean Sea, becoming the floating island of Ortygia (Delos), later the sole refuge for her sister Leto.",
+      "hades_note": ""
+    },
+    "perses_titan": {
+      "headword": "Perses",
+      "aliases": [
+        "Perses the Titan"
+      ],
+      "epithet": "Titan of destruction",
+      "lineage": "Son of Crius and Eurybia; consort of Asteria and father of Hecate",
+      "summary": "Noted by Hesiod for his eminence in knowledge among his peers, he weds Asteria and fathers their sole child, the powerful goddess Hecate.",
+      "hades_note": ""
+    },
+    "helios": {
+      "headword": "Helios",
+      "aliases": [
+        "Helius",
+        "Sol"
+      ],
+      "epithet": "Titan charioteer of the Sun",
+      "lineage": "Son of Hyperion and Theia; brother of Selene and Eos, father of Phaethon, Circe, Pasiphaë, and Aeëtes",
+      "summary": "Driving a fiery four-horse chariot across the sky each day, all-seeing Helios witnesses every deed on Earth—informing Demeter of Persephone's abduction and guarding the sacred cattle that test Odysseus's crew.",
+      "hades_note": ""
+    },
+    "selene": {
+      "headword": "Selene",
+      "aliases": [
+        "Luna"
+      ],
+      "epithet": "Titaness personification of the Moon",
+      "lineage": "Daughter of Hyperion and Theia; sister of Helios and Eos",
+      "summary": "Crowned with a silver crescent, Selene drives her gleaming two-horse chariot across the night sky after her brother Helios sets, famously visiting the sleeping shepherd Endymion.",
+      "hades_note": "Major ally in Hades II known as the Eye of Night, granting Melinoë powerful lunar Hex abilities charged by spending magick during encounters."
+    },
+    "eos": {
+      "headword": "Eos",
+      "aliases": [
+        "Aurora",
+        "Rosy-Fingered Dawn"
+      ],
+      "epithet": "Titaness of the Dawn ('rosy-fingered Eos')",
+      "lineage": "Daughter of Hyperion and Theia; sister of Helios and Selene, mother of the Winds and Memnon",
+      "summary": "Each morning she opens the eastern gates of heaven with rosy fingers ahead of her brother Helios's sun-chariot—one of Homer's signature recurring epithets throughout the Odyssey.",
+      "hades_note": ""
+    },
+    "hecate": {
+      "headword": "Hecate",
+      "aliases": [
+        "Hekate"
+      ],
+      "epithet": "Titaness of witchcraft, crossroads, and liminal night",
+      "lineage": "Daughter of the Titans Perses and Asteria",
+      "summary": "Uniquely honored by Zeus with domains across earth, sea, and sky after the Titanomachy, twin-torched Hecate presides over crossroads, magic, and boundaries, aiding Demeter in the search for Persephone.",
+      "hades_note": "Central mentor and surrogate mother to Melinoë at the Crossroads in Hades II, training her in witchcraft and serving as the first Guardian boss at the edge of Erebus."
+    },
+    "metis": {
+      "headword": "Metis",
+      "aliases": [
+        "Cunning Wisdom"
+      ],
+      "epithet": "Oceanid personification of prudent counsel and cunning",
+      "lineage": "Daughter of Oceanus and Tethys; first consort of Zeus and mother of Athena",
+      "summary": "She devises the emetic that forces Cronus to disgorge Zeus's siblings. Warned that a son born of Metis would overthrow him, Zeus swallows her whole while she carries Athena.",
+      "hades_note": ""
+    },
+    "styx": {
+      "headword": "Styx",
+      "aliases": [
+        "River Styx"
+      ],
+      "epithet": "Oceanid goddess and sacred oath-river of the Underworld",
+      "lineage": "Eldest daughter of Oceanus and Tethys; mother of Nike (Victory)",
+      "summary": "First to bring her children to Zeus's aid against the Titans, Styx is rewarded by having the gods swear their most unbreakable oaths upon her dark Underworld waters.",
+      "hades_note": "In Hades, the River Styx carries Zagreus back to the House of Hades upon death, and the Temple of Styx forms the final biome guarded by Cerberus before the surface."
+    },
+    "zeus": {
+      "headword": "Zeus",
+      "aliases": [
+        "Jupiter",
+        "Jove"
+      ],
+      "epithet": "King of the Olympian gods, lord of sky and thunder",
+      "lineage": "Youngest son of Cronos and Rhea; brother of Hestia, Demeter, Hera, Hades, and Poseidon, husband of Hera",
+      "summary": "Raised secretly in Crete to escape Cronus, Zeus frees his siblings, overthrows the Titans with Cyclops-forged thunderbolts, and rules Mount Olympus as guardian of cosmic order, kingship, and hospitality.",
+      "hades_note": "Appears in both Hades and Hades II as king of Olympus bestowing chain-lightning and blitz boons to aid his nephew Zagreus and niece Melinoë."
+    },
+    "hera": {
+      "headword": "Hera",
+      "aliases": [
+        "Juno"
+      ],
+      "epithet": "Queen of Olympus, goddess of marriage and sovereignty",
+      "lineage": "Daughter of Cronus and Rhea; sister and wife of Zeus, mother of Ares, Hephaestus, Hebe, and Eileithyia",
+      "summary": "Regal protector of matrimony and royal authority, Hera fiercely guards her dignity on Olympus, frequently persecuting Zeus's mortal lovers and heroic offspring such as Leto, Io, and Heracles.",
+      "hades_note": "Absent in the first game, Hera debuts in Hades II as a major Olympian boon-giver whose Hitch curse links foes so damage dealt to one echoes across all."
+    },
+    "poseidon": {
+      "headword": "Poseidon",
+      "aliases": [
+        "Neptune"
+      ],
+      "epithet": "God of the seas, storms, earthquakes, and horses",
+      "lineage": "Son of Cronus and Rhea; brother of Zeus and Hades, husband of Amphitrite, father of Polyphemus and (in some traditions) Theseus",
+      "summary": "Awarded dominion over the seas in the division of the cosmos, Poseidon wields his earth-shaking trident with tempestuous pride—championing young Theseus while relentlessly delaying Odysseus's homecoming after Polyphemus is blinded.",
+      "hades_note": "Boisterous 'Uncle Poseidon' in both Hades and Hades II, granting knockback wave strikes and bonus resource drops."
+    },
+    "demeter": {
+      "headword": "Demeter",
+      "aliases": [
+        "Ceres"
+      ],
+      "epithet": "Goddess of agriculture, grain harvests, and the seasons",
+      "lineage": "Daughter of Cronus and Rhea; mother of Persephone by Zeus",
+      "summary": "Giver of grain crops and sacred mysteries, Demeter casts the Earth into barren winter grief when Hades abducts her daughter Persephone, establishing the seasonal cycle upon Persephone's partial return.",
+      "hades_note": "Featured in both Hades and Hades II as Zagreus and Melinoë's formidable maternal grandmother, wielding bitter winter frost and freeze effects."
+    },
+    "athena": {
+      "headword": "Athena",
+      "aliases": [
+        "Pallas Athena",
+        "Minerva"
+      ],
+      "epithet": "Goddess of wisdom, tactical warfare, crafts, and cities",
+      "lineage": "Daughter of Zeus and Metis, sprung fully armed from Zeus's forehead",
+      "summary": "Patron of Athens to whom she gifts the olive tree, Athena favors strategic intellect and craft over bloodlust, mentoring heroes such as Perseus, Heracles, Odysseus, and Telemachus.",
+      "hades_note": "Core provider of Deflect boons in Hades; in Hades II, busy defending besieged Mount Olympus on the front lines, she descends mid-battle on the mountain to aid Melinoë personally."
+    },
+    "apollo": {
+      "headword": "Apollo",
+      "aliases": [
+        "Phoebus",
+        "Phoebus Apollo"
+      ],
+      "epithet": "God of light, music, prophecy, healing, and archery",
+      "lineage": "Son of Zeus and Leto; twin brother of Artemis, father of Asclepius and Orpheus",
+      "summary": "Born on Delos, Apollo trades cattle to infant Hermes for the first lyre and establishes the Delphic oracle after slaying Python. Radiant yet severe, he champions Troy during the Trojan War.",
+      "hades_note": "Absent in the first game, Apollo joins Hades II with dazzling light boons that expand attack area-of-effect and inflict Daze on foes."
+    },
+    "artemis": {
+      "headword": "Artemis",
+      "aliases": [
+        "Diana"
+      ],
+      "epithet": "Goddess of the hunt, wilderness, wild animals, and youth",
+      "lineage": "Daughter of Zeus and Leto; elder twin sister of Apollo",
+      "summary": "Moments after her birth, she helps Leto deliver Apollo and wins Zeus's promise of eternal independence in the untamed woods alongside her nymphs. Fierce guardian of wildlife and maidenhood, she anchors Murielle Szac's Feuilleton d'Artémis.",
+      "hades_note": "Grants critical-hit boons in Hades, and returns in Hades II as Melinoë's fellow 'Silver Sister,' ambushing enemies mid-encounter with volleys of arrows before offering her blessing."
+    },
+    "ares": {
+      "headword": "Ares",
+      "aliases": [
+        "Mars"
+      ],
+      "epithet": "God of bloodlust, battle frenzy, and violent war",
+      "lineage": "Son of Zeus and Hera; lover of Aphrodite, father of Phobos, Deimos, Harmonia, and the Amazon queens",
+      "summary": "Where Athena embodies disciplined strategy, Ares personifies the raw carnage and chaos of close combat, fighting for Troy and clashing directly with Athena-backed heroes like Diomedes.",
+      "hades_note": "Appears in both Hades (Doom curses and blade rifts) and Hades II, relishing the all-out war against Chronos and empowering lethal strikes."
+    },
+    "aphrodite": {
+      "headword": "Aphrodite",
+      "aliases": [
+        "Venus",
+        "Cytherea"
+      ],
+      "epithet": "Goddess of love, beauty, passion, and allure",
+      "lineage": "Born from sea-foam off Cyprus (Hesiod) or daughter of Zeus and Dione (Homer); wife of Hephaestus, mother of Aeneas",
+      "summary": "Commanding desire over gods and mortals alike, she wins Paris's golden apple by promising him Helen, setting the Trojan War in motion while fiercely protecting her Trojan son Aeneas.",
+      "hades_note": "In both Hades and Hades II, her boons weaken enemy attacks and reward bold close-range combat with heavy damage bonuses."
+    },
+    "hephaestus": {
+      "headword": "Hephaestus",
+      "aliases": [
+        "Vulcan",
+        "Hephaistos"
+      ],
+      "epithet": "God of fire, volcanoes, smithing, and craftsmanship",
+      "lineage": "Son of Hera (alone or with Zeus); husband of Aphrodite (or Aglaea)",
+      "summary": "Lame of foot after being cast from Olympus yet unmatched in artistry, Hephaestus forges divine palaces, golden automatons, Pandora, and Achilles' legendary shield and armor.",
+      "hades_note": "Debuts in Hades II forging tirelessly for Olympus's war effort, granting Melinoë heavy cooldown blast strikes and protective armor."
+    },
+    "hermes": {
+      "headword": "Hermes",
+      "aliases": [
+        "Mercury"
+      ],
+      "epithet": "Messenger of the gods, patron of travelers, commerce, cunning, and souls",
+      "lineage": "Son of Zeus and the Pleiad Maia",
+      "summary": "Precocious trickster who steals Apollo's cattle and invents the tortoise-shell lyre on the very day of his birth—anchoring Le Feuilleton d'Hermès—he wears winged sandals to cross between Olympus, Earth (aiding Perseus and Odysseus), and the Underworld as psychopomp.",
+      "hades_note": "Appears in both Hades and Hades II as a discreet scout and speed specialist, boosting sprint, dodge chance, and attack swiftness."
+    },
+    "hestia": {
+      "headword": "Hestia",
+      "aliases": [
+        "Vesta"
+      ],
+      "epithet": "Goddess of the sacred hearth, home, and domestic flame",
+      "lineage": "Firstborn child of Cronus and Rhea; sister of Zeus, Hera, Demeter, Poseidon, and Hades",
+      "summary": "Gentle elder Olympian who shuns dynastic strife and tends the undying hearth-fire at the heart of every Greek home and city, honored with the first portion of sacrifices.",
+      "hades_note": "Only referenced via an Exagryph aspect in Hades, Hestia steps onto the battlefield in Hades II bestowing fiery Scorch boons that burn foes over time."
+    },
+    "dionysus": {
+      "headword": "Dionysus",
+      "aliases": [
+        "Bacchus"
+      ],
+      "epithet": "God of the grapevine, wine, revelry, and theater",
+      "lineage": "Twice-born son of Zeus and the mortal princess Semele",
+      "summary": "Saved before birth by being sewn into Zeus's thigh, Dionysus wanders the world with satyrs and maenads, weds Ariadne on Naxos, and claims a seat among the Olympians.",
+      "hades_note": "Festive Hangover boon-giver in Hades; in Hades II, encountered lounging at a revelry hall atop besieged Mount Olympus, offering unconventional party blessings."
+    },
+    "persephone": {
+      "headword": "Persephone",
+      "aliases": [
+        "Kore",
+        "Proserpina"
+      ],
+      "epithet": "Queen of the Underworld and goddess of spring renewal",
+      "lineage": "Daughter of Zeus and Demeter; wife of Hades, mother of Zagreus and Melinoë",
+      "summary": "Abducted by Hades while gathering flowers, she eats pomegranate seeds in the Underworld and thereafter divides each year between ruling the realm of the dead and restoring spring to Earth alongside Demeter.",
+      "hades_note": "Emotional heart of Hades as Zagreus fights to reach her on the surface; in Hades II, her capture by Chronos alongside Hades and Zagreus sparks Melinoë's quest."
+    },
+    "hades": {
+      "headword": "Hades",
+      "aliases": [
+        "Pluto",
+        "Plouton",
+        "Aidoneus"
+      ],
+      "epithet": "Lord of the Underworld and hidden wealth beneath the Earth",
+      "lineage": "Son of Cronus and Rhea; brother of Zeus and Poseidon, husband of Persephone",
+      "summary": "Bearer of the Cyclopes' helm of invisibility, Hades rules the dead with stern, impartial law rather than malice, rarely leaving his realm except to abduct Persephone and judging heroes like Orpheus or Theseus.",
+      "hades_note": "Stern father and final boss opposing Zagreus in Hades; in Hades II, overthrown and chained in Tartarus by Chronos, he aids his daughter Melinoë with brief blessings during her descent."
+    },
+    "zagreus": {
+      "headword": "Zagreus",
+      "aliases": [
+        "Prince Zagreus"
+      ],
+      "epithet": "Chthonic prince of Orphic mystery traditions",
+      "lineage": "Son of Persephone and Hades (or chthonic Zeus)",
+      "summary": "An enigmatic figure from ancient poetry and Orphic mysteries, variously described as an Underworld hunter-prince beside Hades or as an earlier incarnation of Dionysus.",
+      "hades_note": "Playable flame-footed protagonist of Hades who battles out of the Underworld to find Persephone; in Hades II, Melinoë's older brother held captive in time by Chronos."
+    },
+    "melinoe": {
+      "headword": "Melinoë",
+      "aliases": [
+        "Melinoe"
+      ],
+      "epithet": "Chthonic goddess of ghosts, nightmares, and funerary rites",
+      "lineage": "Daughter of Persephone and Hades (or Zeus disguised as Hades in the Orphic Hymn)",
+      "summary": "Attested in an ancient Orphic hymn and magical tablets, half-pale, half-dark Melinoë walks the night alongside Hecate as a bringer of spectral visions to mortals.",
+      "hades_note": "Playable protagonist of Hades II: Princess of the Underworld raised in secret at the Crossroads by Hecate, wielding witchcraft and Nocturnal Arms to defeat Chronos and rescue her family."
+    },
+    "thanatos": {
+      "headword": "Thanatos",
+      "aliases": [
+        "Death",
+        "Mors"
+      ],
+      "epithet": "Winged personification of non-violent Death",
+      "lineage": "Son of Nyx and Erebus; twin brother of Hypnos",
+      "summary": "Unlike battlefield slaughter, Thanatos represents the quiet, appointed end of mortal life—famously tricked and chained by cunning Sisyphus until Ares frees him to restore mortality.",
+      "hades_note": "Appears throughout Hades as Zagreus's stoic friend (and optional romance), challenging him to reaper contests during runs."
+    },
+    "hypnos": {
+      "headword": "Hypnos",
+      "aliases": [
+        "Sleep",
+        "Somnus"
+      ],
+      "epithet": "Winged god of Sleep",
+      "lineage": "Son of Nyx and Erebus; twin brother of Thanatos",
+      "summary": "Dwelling in a tranquil cave watered by Lethe, gentle Hypnos lulls mortals and gods alike—even putting Zeus himself to sleep at Hera's request during the Trojan War.",
+      "hades_note": "Cheerful greeter of slain Zagreus in the House of Hades in Hades, and found slumbering endlessly in a hammock at the Crossroads in Hades II."
+    },
+    "charon": {
+      "headword": "Charon",
+      "aliases": [
+        "Kharon"
+      ],
+      "epithet": "Ferryman of the Underworld rivers",
+      "lineage": "Son of Nyx and Erebus",
+      "summary": "Stern boatman who poles departed shades across the Styx and Acheron in exchange for a coin (obol) placed in the mouth at burial, barring the unburied and living alike save rare heroes.",
+      "hades_note": "Indispensable shopkeeper across both Hades (where he is also an optional secret boss) and Hades II, supplying the Crossroads resistance while speaking only in echoing groans."
+    },
+    "moros": {
+      "headword": "Moros",
+      "aliases": [
+        "Doom"
+      ],
+      "epithet": "Personification of impending Doom and inescapable fate",
+      "lineage": "Son of Nyx; brother of Thanatos, Hypnos, and the Moirai",
+      "summary": "Embodying the foreordained doom awaiting mortals, Moros represents cosmic inevitability—softened for humankind when Prometheus grants mortals blind hope.",
+      "hades_note": "Solemn, courteous emissary of the Three Fates in Hades II who joins the Crossroads camp after Melinoë fulfills prophecies on the Fated List."
+    },
+    "nemesis": {
+      "headword": "Nemesis",
+      "aliases": [
+        "Retribution",
+        "Rhamnousia"
+      ],
+      "epithet": "Goddess of divine retribution and balance against hubris",
+      "lineage": "Daughter of Nyx (or Oceanus)",
+      "summary": "Enforcer of moral equilibrium who humbles mortals swollen with arrogance or cruelty—most famously luring proud Narcissus to the pool where he falls in love with his own reflection.",
+      "hades_note": "Armored warrior of the Crossroads in Hades II and blunt rival to Melinoë, competing with her during Underworld runs."
+    },
+    "eris": {
+      "headword": "Eris",
+      "aliases": [
+        "Strife",
+        "Discordia"
+      ],
+      "epithet": "Goddess of strife, discord, and rivalry",
+      "lineage": "Daughter of Nyx (Hesiod) or sister-companion of Ares (Homer)",
+      "summary": "Snubbed from the wedding of Peleus and Thetis, Eris tosses a golden apple inscribed 'To the Fairest' into the feast, sparking the rivalry among Hera, Athena, and Aphrodite that triggers the Trojan War.",
+      "hades_note": "Chaos-loving troublemaker in Hades II who wields the Adamant Rail from the first game as the final boss of the Rift of Thessaly."
+    },
+    "erinyes": {
+      "headword": "Erinyes",
+      "aliases": [
+        "Furies",
+        "Eumenides",
+        "Kindly Ones"
+      ],
+      "epithet": "Vengeance goddesses who punish oath-breakers and kin-slayers",
+      "lineage": "Born from Uranus's blood upon Gaia (or daughters of Nyx): Megaera, Alecto, and Tisiphone",
+      "summary": "Implacable chthonic sisters who hound parricides and oath-breakers such as Orestes until Athena establishes trial by jury in Athens, transforming them into the protective Eumenides.",
+      "hades_note": "In Hades, the three Fury sisters—Megaera, Alecto, and Tisiphone—guard the exit of Tartarus singly or together against Zagreus."
+    },
+    "megaera": {
+      "headword": "Megaera",
+      "aliases": [
+        "Meg"
+      ],
+      "epithet": "One of the three Erinyes, embodying jealous resentment",
+      "lineage": "Born of Uranus's blood and Gaia; sister of Alecto and Tisiphone",
+      "summary": "Alongside her Fury sisters Alecto and Tisiphone, Megaera punishes marital infidelity, broken oaths, and crimes against kin.",
+      "hades_note": "Signature first boss of Tartarus in Hades, serving as a disciplined enforcer of the House of Hades with close personal history with Zagreus."
+    },
+    "alecto": {
+      "headword": "Alecto",
+      "aliases": [
+        "Allecto"
+      ],
+      "epithet": "One of the three Erinyes ('the Unceasing in Anger')",
+      "lineage": "Born of Uranus's blood and Gaia; sister of Megaera and Tisiphone",
+      "summary": "Fiercest of the Furies in epic poetry, Alecto embodies relentless moral wrath that drives offenders into madness and conflict.",
+      "hades_note": "Bloodthirsty alternate Tartarus boss in Hades who revels in pain and fills the arena with spinning blades."
+    },
+    "tisiphone": {
+      "headword": "Tisiphone",
+      "aliases": [
+        "Avenger of Murder"
+      ],
+      "epithet": "One of the three Erinyes, avenger of homicide",
+      "lineage": "Born of Uranus's blood and Gaia; sister of Megaera and Alecto",
+      "summary": "Posted sleeplessly at the gates of Tartarus in classical myth, Tisiphone punishes bloodshed and unavenged murder.",
+      "hades_note": "Single-minded third Fury boss of Tartarus in Hades who shrinks the battle chamber while fixating on 'murderers.'"
+    },
+    "minos": {
+      "headword": "Minos",
+      "aliases": [
+        "King Minos"
+      ],
+      "epithet": "King of Crete and later supreme Judge of the Dead",
+      "lineage": "Son of Zeus and Europa; husband of Pasiphaë, father of Ariadne and Phaedra",
+      "summary": "Powerful Cretan monarch whose refusal to sacrifice Poseidon's white bull leads to the birth of the Minotaur, whom he confines in Daedalus's Labyrinth fed by Athenian tribute. Famed as a lawgiver, he serves after death alongside Rhadamanthus and Aeacus as a Judge of the Underworld.",
+      "hades_note": ""
+    },
+    "rhadamanthus": {
+      "headword": "Rhadamanthus",
+      "aliases": [
+        "Rhadamanthys"
+      ],
+      "epithet": "Wise Cretan lawgiver, Judge of the Dead, and lord of Elysium",
+      "lineage": "Son of Zeus and Europa; brother of Minos and Sarpedon",
+      "summary": "Celebrated for incorruptible justice in life, Rhadamanthus sits among the three Underworld judges and presides over the blessed shades in Elysium.",
+      "hades_note": ""
+    },
+    "aeacus": {
+      "headword": "Aeacus",
+      "aliases": [
+        "Eacus"
+      ],
+      "epithet": "Pious king of Aegina and one of the three Judges of the Dead",
+      "lineage": "Son of Zeus and Aegina; father of Peleus and Telamon, grandfather of Achilles and Ajax",
+      "summary": "Renowned across Greece for his piety and fairness, Aeacus becomes keeper of the keys to Hades and judges departed souls alongside Minos and Rhadamanthus.",
+      "hades_note": ""
+    },
+    "maia": {
+      "headword": "Maia",
+      "aliases": [
+        "Maia of Cyllene"
+      ],
+      "epithet": "Eldest of the seven Pleiades and mother of Hermes",
+      "lineage": "Daughter of Atlas and Pleione; mother of Hermes by Zeus",
+      "summary": "Shy mountain nymph dwelling in a cave on Mount Cyllene in Arcadia, where she gives birth to the infant prodigy Hermes at the opening of Le Feuilleton d'Hermès.",
+      "hades_note": ""
+    },
+    "pan": {
+      "headword": "Pan",
+      "aliases": [
+        "Faunus"
+      ],
+      "epithet": "Horned god of shepherds, flocks, rustic music, and wild glens",
+      "lineage": "Son of Hermes and an Arcadian nymph",
+      "summary": "Goat-legged deity of Arcadia who plays the reed panpipes (syrinx) across wooded hills and inspires sudden, nameless terror—the origin of the word 'panic'—in intruders.",
+      "hades_note": ""
+    },
+    "asclepius": {
+      "headword": "Asclepius",
+      "aliases": [
+        "Aesculapius"
+      ],
+      "epithet": "God of medicine, healing, and physicians",
+      "lineage": "Son of Apollo and Coronis, raised by the centaur Chiron",
+      "summary": "Trained by wise Chiron in surgery and healing herbs, serpent-staffed Asclepius grows so skilled that he restores the dead to life, alarming Hades and Zeus.",
+      "hades_note": ""
+    },
+    "hebe": {
+      "headword": "Hebe",
+      "aliases": [
+        "Juventas"
+      ],
+      "epithet": "Goddess of eternal youth and cupbearer of Olympus",
+      "lineage": "Daughter of Zeus and Hera; divine bride of Heracles",
+      "summary": "Serving nectar and ambrosia at the feasts of the Olympians, Hebe personifies blooming youth and weds Heracles upon his apotheosis on Mount Olympus.",
+      "hades_note": ""
+    },
+    "iris": {
+      "headword": "Iris",
+      "aliases": [
+        "Rainbow"
+      ],
+      "epithet": "Golden-winged messenger goddess of the rainbow",
+      "lineage": "Daughter of Thaumas and the Oceanid Electra",
+      "summary": "Linking heaven and earth with her rainbow trail, swift-footed Iris delivers commands for Zeus and especially Hera across sea and battlefield.",
+      "hades_note": ""
+    },
+    "nike": {
+      "headword": "Nike",
+      "aliases": [
+        "Victoria",
+        "Victory"
+      ],
+      "epithet": "Winged goddess of Victory",
+      "lineage": "Daughter of Pallas and Styx",
+      "summary": "Steadfast companion of Zeus and Athena since the Titanomachy, Nike crowns victors in both warfare and athletic or poetic contests.",
+      "hades_note": ""
+    },
+    "eileithyia": {
+      "headword": "Eileithyia",
+      "aliases": [
+        "Ilithyia",
+        "Lucina"
+      ],
+      "epithet": "Goddess of childbirth and midwifery",
+      "lineage": "Daughter of Zeus and Hera",
+      "summary": "Essential to safe delivery, she is twice held back by jealous Hera to delay the births of Apollo on Delos and Heracles at Thebes.",
+      "hades_note": ""
+    },
+    "amphitrite": {
+      "headword": "Amphitrite",
+      "aliases": [
+        "Salacia"
+      ],
+      "epithet": "Nereid Queen of the Sea",
+      "lineage": "Daughter of Nereus and Doris; wife of Poseidon and mother of Triton",
+      "summary": "Persuaded by a dolphin envoy to wed Poseidon, Amphitrite rules the oceans beside him and gifts young Theseus a luminous golden crown when he dives to her seabed palace.",
+      "hades_note": ""
+    },
+    "triton": {
+      "headword": "Triton",
+      "aliases": [
+        "Messenger of the Deep"
+      ],
+      "epithet": "Fish-tailed sea god and herald of Poseidon",
+      "lineage": "Son of Poseidon and Amphitrite",
+      "summary": "Half-man and half-fish, Triton blows a twisted conch shell across the waves to stir up or calm sea storms at Poseidon's command.",
+      "hades_note": ""
+    },
+    "nereus": {
+      "headword": "Nereus",
+      "aliases": [
+        "Old Man of the Sea"
+      ],
+      "epithet": "Truthful shape-shifting sea god, father of the fifty Nereids",
+      "lineage": "Eldest son of Pontus and Gaia; husband of Doris, father of Thetis and Amphitrite",
+      "summary": "Known as the gentle 'Old Man of the Sea,' Nereus speaks unfailing truth once held fast through rapid transformations—as Heracles does to learn the way to the Hesperides.",
+      "hades_note": ""
+    },
+    "proteus": {
+      "headword": "Proteus",
+      "aliases": [
+        "Shape-Shifter of Pharos"
+      ],
+      "epithet": "Prophetic sea god capable of endless transformations",
+      "lineage": "Herdsman of Poseidon's seals, often called a son of Poseidon",
+      "summary": "Tending seals off Egypt's coast, Proteus shifts into fire, water, and wild beasts to evade questioners, until Menelaus holds him fast to learn news of Odysseus and his own voyage home.",
+      "hades_note": ""
+    },
+    "thetis": {
+      "headword": "Thetis",
+      "aliases": [
+        "Silver-Footed Thetis"
+      ],
+      "epithet": "Leader of the Nereids and protective mother of Achilles",
+      "lineage": "Daughter of Nereus and Doris; wife of Peleus and mother of Achilles",
+      "summary": "Given in marriage to mortal Peleus because her son was prophesied to surpass his father, Thetis seeks to make infant Achilles invulnerable and supports him tirelessly at Troy.",
+      "hades_note": "Referenced in Hades through Achilles' backstory and memories in the House of Hades."
+    },
+    "galatea": {
+      "headword": "Galatea",
+      "aliases": [
+        "Galateia"
+      ],
+      "epithet": "Milk-white Sicilian Nereid",
+      "lineage": "Daughter of Nereus and Doris",
+      "summary": "Sea-nymph beloved by the shepherd Acis and pursued in vain by the lovelorn Cyclops Polyphemus.",
+      "hades_note": ""
+    },
+    "calypso": {
+      "headword": "Calypso",
+      "aliases": [
+        "Nymph of Ogygia"
+      ],
+      "epithet": "Immortal nymph who shelters Odysseus for seven years on Ogygia",
+      "lineage": "Daughter of the Titan Atlas",
+      "summary": "Rescuing shipwrecked Odysseus on her enchanted island, Calypso offers him immortality if he stays, yet reluctantly helps him build a raft home when Hermes delivers Zeus's command.",
+      "hades_note": ""
+    },
+    "circe": {
+      "headword": "Circe",
+      "aliases": [
+        "Kirke"
+      ],
+      "epithet": "Enchantress goddess of Aeaea skilled in potions and transformation",
+      "lineage": "Daughter of Helios and Perse; sister of Aeëtes and Pasiphaë, aunt of Medea",
+      "summary": "Mistress of herbal sorcery who turns Odysseus's scouts into swine before Hermes' moly herb protects Odysseus; winning her respect, his crew stays a year and receives vital guidance toward Ithaca.",
+      "hades_note": "Friendly surface NPC in Hades II: residing on an island sanctuary in the Rift of Thessaly, Hecate's former peer aids Melinoë with Arcana and size-altering enchantments."
+    },
+    "ino": {
+      "headword": "Ino",
+      "aliases": [
+        "Leucothea"
+      ],
+      "epithet": "Theban princess transformed into the sea-goddess Leucothea",
+      "lineage": "Daughter of Cadmus and Harmonia; sister of Semele, aunt and nurse of infant Dionysus",
+      "summary": "Driven into the sea by Hera's wrath after sheltering young Dionysus, she becomes the helpful sea-goddess Leucothea, lending shipwrecked Odysseus her immortal veil so he can swim safely to Scheria.",
+      "hades_note": ""
+    },
+    "aeolus": {
+      "headword": "Aeolus",
+      "aliases": [
+        "Keeper of the Winds"
+      ],
+      "epithet": "Ruler of the floating island of Aeolia and steward of the Winds",
+      "lineage": "Son of Hippotes, appointed warden of the winds by Zeus",
+      "summary": "Welcoming Odysseus warmly, Aeolus binds every contrary gale inside an ox-hide bag so gentle Zephyrus can carry him to Ithaca—until curious crewmen untie the bag within sight of home.",
+      "hades_note": ""
+    },
+    "boreas": {
+      "headword": "Boreas",
+      "aliases": [
+        "Aquilo",
+        "North Wind"
+      ],
+      "epithet": "Winged god of the cold, stormy North Wind",
+      "lineage": "Son of Astraeus and Eos; brother of Zephyrus and Notus",
+      "summary": "Sweeping down from rugged Thrace with frost-rimmed wings, Boreas personifies the fierce winter gale.",
+      "hades_note": ""
+    },
+    "zephyrus": {
+      "headword": "Zephyrus",
+      "aliases": [
+        "Zephyr",
+        "Favonius",
+        "West Wind"
+      ],
+      "epithet": "God of the gentle, spring-bringing West Wind",
+      "lineage": "Son of Astraeus and Eos; brother of Boreas and Notus",
+      "summary": "Mildest and most favorable of the winds—sent by Aeolus to speed Odysseus home, yet tragically tied to the death of Hyacinthus out of jealousy.",
+      "hades_note": ""
+    },
+    "notus": {
+      "headword": "Notus",
+      "aliases": [
+        "Auster",
+        "South Wind"
+      ],
+      "epithet": "God of the warm, rain-laden South Wind",
+      "lineage": "Son of Astraeus and Eos; brother of Boreas and Zephyrus",
+      "summary": "Bringing late-summer heat, fog, and squalls across the Aegean, Notus often imperils seafarers.",
+      "hades_note": ""
+    },
+    "echo": {
+      "headword": "Echo",
+      "aliases": [
+        "Mountain Nymph Echo"
+      ],
+      "epithet": "Mountain nymph cursed to repeat only others' final words",
+      "lineage": "Oread nymph of Mount Cithaeron or Helicon",
+      "summary": "Stripped of independent speech by Hera for distracting her with chatter, Echo can only repeat the last words spoken to her; spurned by proud Narcissus, she fades away until only her voice remains.",
+      "hades_note": "Encountered in the Mourning Fields of Hades II, where she speaks in echoed fragments and grants Melinoë restorative and boon-duplicating blessings."
+    },
+    "daphne": {
+      "headword": "Daphne",
+      "aliases": [
+        "Laurel Nymph"
+      ],
+      "epithet": "Naiad huntress transformed into the laurel tree",
+      "lineage": "Daughter of the river-god Peneus (or Ladon)",
+      "summary": "Devoted to woodland freedom like Artemis, Daphne flees Apollo's Eros-induced pursuit and implores her river-father to change her form, becoming the evergreen laurel sacred to Apollo.",
+      "hades_note": ""
+    },
+    "arethusa": {
+      "headword": "Arethusa",
+      "aliases": [
+        "Fountain of Arethusa"
+      ],
+      "epithet": "Huntress nymph of Artemis transformed into a Sicilian spring",
+      "lineage": "Nymph attendant of Artemis",
+      "summary": "Fleeing the river-god Alpheus in Arcadia, Arethusa prays to Artemis, who turns her into an underground stream flowing beneath the sea to surface as a freshwater spring in Syracuse.",
+      "hades_note": ""
+    },
+    "alpheus": {
+      "headword": "Alpheus",
+      "aliases": [
+        "Alpheios"
+      ],
+      "epithet": "River-god of the Peloponnese",
+      "lineage": "Son of Oceanus and Tethys",
+      "summary": "Chief river-deity of Arcadia and Elis—diverted by Heracles to cleanse the Augean stables—who pursues the nymph Arethusa beneath the sea toward Sicily.",
+      "hades_note": ""
+    },
+    "britomartis": {
+      "headword": "Britomartis",
+      "aliases": [
+        "Dictynna"
+      ],
+      "epithet": "Cretan nymph of hunting nets and beloved companion of Artemis",
+      "lineage": "Daughter of Zeus and Carme",
+      "summary": "Pursued across Crete for nine months by King Minos, she leaps from a cliff into fishermen's nets and is deified by Artemis as the goddess Dictynna.",
+      "hades_note": ""
+    },
+    "cyrene": {
+      "headword": "Cyrene",
+      "aliases": [
+        "Huntress Cyrene"
+      ],
+      "epithet": "Fearless huntress nymph who wrestled a lion bare-handed",
+      "lineage": "Daughter of Lapith king Hypseus; mother of Aristaeus by Apollo",
+      "summary": "Preferring spears to weaving in Thessaly, Cyrene subdues a marauding lion bare-handed before Apollo and Chiron, becoming queen of the North African city named after her.",
+      "hades_note": ""
+    },
+    "callisto": {
+      "headword": "Callisto",
+      "aliases": [
+        "Kallisto",
+        "Ursa Major"
+      ],
+      "epithet": "Nymph companion of Artemis turned into a bear and the Great Bear constellation",
+      "lineage": "Daughter of King Lycaon of Arcadia; mother of Arcas by Zeus",
+      "summary": "Sworn huntress of Artemis deceived by Zeus in disguise, Callisto is transformed into a bear and ultimately set among the stars alongside her son Arcas as Ursa Major.",
+      "hades_note": ""
+    },
+    "taygete": {
+      "headword": "Taygete",
+      "aliases": [
+        "Pleiad Taygete"
+      ],
+      "epithet": "One of the seven Pleiades and companion of Artemis",
+      "lineage": "Daughter of Atlas and Pleione; sister of Maia",
+      "summary": "Briefly turned into a golden-horned hind by Artemis to elude Zeus, Taygete later dedicates the sacred Ceryneian Hind to the goddess in gratitude.",
+      "hades_note": ""
+    },
+    "silenus": {
+      "headword": "Silenus",
+      "aliases": [
+        "Papposilenus"
+      ],
+      "epithet": "Jovial, wise elder satyr and tutor of Dionysus",
+      "lineage": "Son of Hermes or Pan",
+      "summary": "Portly, donkey-riding foster-father of Dionysus whose rustic revelry masks deep prophetic wisdom; King Midas's hospitality toward lost Silenus earns Midas his fateful wish for the golden touch.",
+      "hades_note": ""
+    },
+    "harmonia": {
+      "headword": "Harmonia",
+      "aliases": [
+        "Concordia",
+        "Harmony"
+      ],
+      "epithet": "Goddess of harmony, concord, and civic order",
+      "lineage": "Daughter of Ares and Aphrodite; wife of Cadmus, mother of Ino and Semele",
+      "summary": "Uniting the opposing natures of War and Love, she weds Theban founder Cadmus in a grand feast attended by the Olympians, receiving a famed yet ill-fated necklace.",
+      "hades_note": ""
+    },
+    "phobos": {
+      "headword": "Phobos",
+      "aliases": [
+        "Fear",
+        "Rout"
+      ],
+      "epithet": "Personification of battlefield Fear and panic",
+      "lineage": "Son of Ares and Aphrodite; twin brother of Deimos, brother of Harmonia",
+      "summary": "Attends his father Ares in the thick of combat alongside Deimos, inspiring the terror that scatters battle lines.",
+      "hades_note": ""
+    },
+    "deimos": {
+      "headword": "Deimos",
+      "aliases": [
+        "Dread",
+        "Terror"
+      ],
+      "epithet": "Personification of dread and battlefield terror",
+      "lineage": "Son of Ares and Aphrodite; twin brother of Phobos",
+      "summary": "Charioteer companion to Ares alongside his twin Phobos, embodying the looming dread felt before battle joins.",
+      "hades_note": ""
+    },
+    "moirai": {
+      "headword": "Moirai",
+      "aliases": [
+        "Fates",
+        "Three Fates",
+        "Parcae",
+        "Clotho",
+        "Lachesis",
+        "Atropos"
+      ],
+      "epithet": "The Three Fates who spin, measure, and sever every thread of life",
+      "lineage": "Daughters of Nyx (Hesiod) or of Zeus and Themis: Clotho, Lachesis, and Atropos",
+      "summary": "Clotho spins the thread of life, Lachesis measures its span, and inexorable Atropos cuts it—weaving decrees to which mortals and Olympian gods alike must bow.",
+      "hades_note": "Unseen authors of the Fated List of Minor Prophecies in Hades and Hades II; in Hades II, Chronos targets the Three Fates directly to overthrow destiny itself."
+    },
+    "muses": {
+      "headword": "Muses",
+      "aliases": [
+        "Muse",
+        "Nine Muses"
+      ],
+      "epithet": "Nine goddesses of poetic inspiration, music, arts, and knowledge",
+      "lineage": "Daughters of Zeus and Mnemosyne (Memory)",
+      "summary": "Led by Apollo on Mount Helicon and Parnassus—Calliope (mother of Orpheus), Clio, Erato, Euterpe, Melpomene, Polyhymnia, Terpsichore, Thalia, and Urania—they inspire bards to sing the deeds of gods and heroes.",
+      "hades_note": ""
+    },
+    "theseus": {
+      "headword": "Theseus",
+      "aliases": [
+        "King Theseus"
+      ],
+      "epithet": "Founding hero and legendary king of Athens",
+      "lineage": "Son of Aethra and King Aegeus of Athens (and of Poseidon)",
+      "summary": "Protagonist of Le Feuilleton de Thésée: after lifting the boulder hiding his father's sword in Troezen, he clears the Isthmian road of outlaws (Sinis, Sciron, Procrustes) and sails to Crete, navigating the Labyrinth with Ariadne's thread to confront the Minotaur.",
+      "hades_note": "Showboating Champion of Elysium boss in Hades, fighting Zagreus side-by-side with his former Labyrinth foe turned devoted comrade, Asterius the Minotaur."
+    },
+    "heracles": {
+      "headword": "Heracles",
+      "aliases": [
+        "Hercules",
+        "Herakles",
+        "Alcides"
+      ],
+      "epithet": "Greatest of Greek heroes, famed for his Twelve Labors",
+      "lineage": "Son of Zeus and mortal Alcmene; role model and kinsman to young Theseus",
+      "summary": "Possessed of unmatched strength from infancy yet hounded by Hera's wrath, Heracles fulfills Twelve Labors for King Eurystheus—slaying the Nemean Lion and Lernaean Hydra, capturing the Ceryneian Hind and Cerberus—before earning immortality on Olympus.",
+      "hades_note": "Encountered on the surface route in Hades II as a towering, world-weary champion enforcing the Olympians' will across Ephyra and Thessaly."
+    },
+    "odysseus": {
+      "headword": "Odysseus",
+      "aliases": [
+        "Ulysses"
+      ],
+      "epithet": "Cunning King of Ithaca, hero of the Trojan War and the Odyssey",
+      "lineage": "Son of Laertes and Anticlea; husband of Penelope and father of Telemachus",
+      "summary": "Protagonist of Le Feuilleton d'Ulysse renowned for wit and endurance over brute force: after devising the Trojan Horse to end the ten-year siege of Troy, he endures ten more years of sea perils—Polyphemus, Circe, the Sirens, Scylla, and Calypso—to return home to Ithaca.",
+      "hades_note": "Seasoned tactician and intelligence officer at the Crossroads in Hades II, advising Melinoë on surface and Underworld threats including his old foes Polyphemus and Scylla."
+    },
+    "achilles": {
+      "headword": "Achilles",
+      "aliases": [
+        "Pelides"
+      ],
+      "epithet": "Greatest and swiftest Greek warrior of the Trojan War",
+      "lineage": "Son of King Peleus and the sea-nymph Thetis; pupil of Chiron, devoted companion of Patroclus",
+      "summary": "Dipped in the Styx as an infant save for his heel, Achilles chooses brief, undying glory at Troy over a long quiet life; his quarrel with Agamemnon drives the Iliad and the Trojan chapters of Le Feuilleton d'Ulysse.",
+      "hades_note": "Kindhearted combat mentor to Zagreus and author of the Underworld Codex in Hades, whom Zagreus can reunite with Patroclus in Elysium."
+    },
+    "patroclus": {
+      "headword": "Patroclus",
+      "aliases": [
+        "Menoetiades"
+      ],
+      "epithet": "Noble Greek warrior and dearest companion of Achilles",
+      "lineage": "Son of Menoetius, raised alongside Achilles in Phthia",
+      "summary": "Compassionate and brave, Patroclus dons Achilles' armor during Achilles' withdrawal to rally the desperate Greeks and drive the Trojans back from the ships.",
+      "hades_note": "Encountered in a quiet glade of Elysium in Hades, offering powerful recovery gifts to Zagreus while awaiting reunion with Achilles."
+    },
+    "perseus": {
+      "headword": "Perseus",
+      "aliases": [
+        "Slayer of Medusa"
+      ],
+      "epithet": "Argive hero who vanquished Medusa and rescued Andromeda",
+      "lineage": "Son of Zeus (as a shower of gold) and Danaë",
+      "summary": "Aided by Hermes' winged sandals, Hades' helm of darkness, and Athena's mirrored shield, Perseus outwits the Graeae, beheads the Gorgon Medusa without meeting her gaze, and rescues Princess Andromeda.",
+      "hades_note": ""
+    },
+    "jason": {
+      "headword": "Jason",
+      "aliases": [
+        "Iason"
+      ],
+      "epithet": "Leader of the Argonauts in the quest for the Golden Fleece",
+      "lineage": "Son of Aeson of Iolcus; pupil of Chiron, husband of Medea",
+      "summary": "Sent by his usurping uncle Pelias to fetch the Golden Fleece from Colchis, Jason captains the Argo alongside Greece's finest heroes and succeeds only through Medea's magic, before later betraying his oath to her.",
+      "hades_note": ""
+    },
+    "bellerophon": {
+      "headword": "Bellerophon",
+      "aliases": [
+        "Bellerophontes"
+      ],
+      "epithet": "Corinthian hero who tamed Pegasus and slew the Chimera",
+      "lineage": "Son of Glaucus (or Poseidon) and Eurynome",
+      "summary": "Gifted a golden bridle by Athena, Bellerophon tames winged Pegasus to defeat the fire-breathing Chimera from above, though later hubris drives him to attempt flying to Olympus.",
+      "hades_note": ""
+    },
+    "orpheus": {
+      "headword": "Orpheus",
+      "aliases": [
+        "Thracian Bard"
+      ],
+      "epithet": "Legendary poet and lyre-player whose music charmed beasts, stones, and gods",
+      "lineage": "Son of the Muse Calliope and Oeagrus (or Apollo); husband of Eurydice",
+      "summary": "Argonaut whose song drowns out the Sirens, Orpheus descends alive into the Underworld to plead for his bride Eurydice, moving Hades and Persephone to release her on condition he not look back before reaching sunlight.",
+      "hades_note": "Soft-spoken court musician at the House of Hades in Hades, whom Zagreus encourages to sing again and helps reunite with Eurydice in Asphodel."
+    },
+    "atalanta": {
+      "headword": "Atalanta",
+      "aliases": [
+        "Atalante"
+      ],
+      "epithet": "Unmatched huntress and footrace champion favored by Artemis",
+      "lineage": "Daughter of Iasus (or Schoeneus), suckled in infancy by a she-bear in the wild",
+      "summary": "Key heroine in Le Feuilleton d'Artémis who grows up free in the wilderness, draws first blood against the Calydonian Boar, and outruns every suitor until Hippomenes distracts her with Aphrodite's golden apples.",
+      "hades_note": ""
+    },
+    "meleager": {
+      "headword": "Meleager",
+      "aliases": [
+        "Prince of Calydon"
+      ],
+      "epithet": "Aetolian prince who led the Calydonian Boar hunt",
+      "lineage": "Son of King Oeneus of Calydon and Althaea (or Ares)",
+      "summary": "Bound at birth by the Fates' decree to a firebrand hidden away by his mother, Meleager leads Greece's heroes against the Calydonian Boar and awards the prize hide to Atalanta.",
+      "hades_note": ""
+    },
+    "hippomenes": {
+      "headword": "Hippomenes",
+      "aliases": [
+        "Melanion"
+      ],
+      "epithet": "Suitor who won Atalanta's hand in a footrace using golden apples",
+      "lineage": "Son of Megareus (or Amphidamas)",
+      "summary": "Knowing no mortal can outrun Atalanta fairly, Hippomenes prays to Aphrodite and drops three irresistible golden apples along the course, delaying Atalanta just enough to cross the finish line first.",
+      "hades_note": ""
+    },
+    "orion": {
+      "headword": "Orion",
+      "aliases": [
+        "Orion the Hunter"
+      ],
+      "epithet": "Giant huntsman placed among the stars as a constellation",
+      "lineage": "Son of Poseidon (granting him the power to walk on water) or Hyrieus",
+      "summary": "Towering hunting companion of Artemis whose boast—or Apollo's scheming—leads to his fall via a giant scorpion, after which Artemis honors him forever among the constellations.",
+      "hades_note": ""
+    },
+    "actaeon": {
+      "headword": "Actaeon",
+      "aliases": [
+        "Aktaion"
+      ],
+      "epithet": "Theban hunter transformed into a stag by Artemis",
+      "lineage": "Son of Aristaeus and Autonoë; trained by Chiron",
+      "summary": "Stumbling inadvertently upon Artemis bathing in a forest spring, Actaeon is splashed with water by the indignant goddess and turned into a mute stag.",
+      "hades_note": ""
+    },
+    "cadmus": {
+      "headword": "Cadmus",
+      "aliases": [
+        "Cadmos",
+        "Kadmos"
+      ],
+      "epithet": "Phoenician prince who founded Thebes and brought the alphabet to Greece",
+      "lineage": "Son of King Agenor of Tyre and Telephassa; brother of Europa, husband of Harmonia",
+      "summary": "Sent to seek his abducted sister Europa, Cadmus follows the Delphic oracle's cow to Boeotia, slays Ares' spring-dragon, sows its teeth to raise the armed Spartoi, and founds the city of Thebes.",
+      "hades_note": ""
+    },
+    "peleus": {
+      "headword": "Peleus",
+      "aliases": [
+        "King of Phthia"
+      ],
+      "epithet": "King of the Myrmidons, husband of Thetis, and father of Achilles",
+      "lineage": "Son of Aeacus and Endeïs; brother of Telamon",
+      "summary": "Veteran Argonaut and Calydonian hunter chosen by the gods to wed the sea-goddess Thetis, at whose Mount Pelion wedding feast Eris casts the golden apple of Discord.",
+      "hades_note": ""
+    },
+    "telamon": {
+      "headword": "Telamon",
+      "aliases": [
+        "King of Salamis"
+      ],
+      "epithet": "King of Salamis, Argonaut, and father of Ajax the Great",
+      "lineage": "Son of Aeacus and Endeïs; brother of Peleus, comrade of Heracles",
+      "summary": "Stalwart Argonaut and ally of Heracles during the earlier expedition against Troy, he rules Salamis and fathers the mighty warrior Ajax.",
+      "hades_note": ""
+    },
+    "pirithous": {
+      "headword": "Pirithous",
+      "aliases": [
+        "Perithous"
+      ],
+      "epithet": "King of the Lapiths and sworn blood-brother of Theseus",
+      "lineage": "Son of Ixion (or Zeus) and Dia",
+      "summary": "Testing Theseus's mettle only to become his lifelong friend on sight, Pirithous hosts the wedding feast where drunken Centaurs battle the Lapiths and later joins Theseus on a reckless descent into the Underworld.",
+      "hades_note": ""
+    },
+    "iolaus": {
+      "headword": "Iolaus",
+      "aliases": [
+        "Iolaos"
+      ],
+      "epithet": "Loyal nephew and charioteer of Heracles",
+      "lineage": "Son of Iphicles (Heracles' mortal twin half-brother) and Automedusa",
+      "summary": "Steadfast companion who aids Heracles against the Lernaean Hydra by searing each severed neck stump with a burning torch so two new heads cannot regrow.",
+      "hades_note": ""
+    },
+    "castor": {
+      "headword": "Dioscuri",
+      "aliases": [
+        "Castor and Pollux",
+        "Castor",
+        "Pollux",
+        "Gemini"
+      ],
+      "epithet": "Inseparable twin heroes: horse-tamer Castor and boxer Pollux",
+      "lineage": "Sons of Leda by Tyndareus (Castor) and Zeus (Pollux); brothers of Helen and Clytemnestra",
+      "summary": "Argonauts and saviors of storm-tossed sailors, mortal Castor and immortal Pollux are so devoted that Pollux shares his immortality alternately between Olympus and the Underworld, shining as Gemini.",
+      "hades_note": ""
+    },
+    "hector": {
+      "headword": "Hector",
+      "aliases": [
+        "Hektor"
+      ],
+      "epithet": "Crown prince and noblest defender of Troy",
+      "lineage": "Eldest son of King Priam and Queen Hecuba; brother of Paris and Cassandra, husband of Andromache",
+      "summary": "Fighting not out of bloodlust but out of steadfast duty to shield his city, wife, and infant son Astyanax, Hector stands as Troy's greatest bulwark throughout the Greek siege.",
+      "hades_note": ""
+    },
+    "aeneas": {
+      "headword": "Aeneas",
+      "aliases": [
+        "Æneas"
+      ],
+      "epithet": "Pious Trojan prince protected by his mother Aphrodite",
+      "lineage": "Son of Anchises and Aphrodite; cousin of Hector",
+      "summary": "Second only to Hector among Trojan defenders, Aeneas is repeatedly rescued on the battlefield by the gods because fate decrees he will survive Troy's fall carrying his aged father Anchises.",
+      "hades_note": ""
+    },
+    "ajax_telamon": {
+      "headword": "Ajax",
+      "aliases": [
+        "Ajax the Great",
+        "Telamonian Ajax",
+        "Greater Ajax"
+      ],
+      "epithet": "Towering Prince of Salamis ('Ajax the Great'), mightiest Greek after Achilles",
+      "lineage": "Son of Telamon and Periboea; cousin of Achilles",
+      "summary": "Bearing a colossal seven-hide shield, Ajax the Great single-handedly holds off Hector at the Greek ships and later contends unsuccessfully against Odysseus for fallen Achilles' armor.",
+      "hades_note": ""
+    },
+    "ajax_oileus": {
+      "headword": "Ajax",
+      "aliases": [
+        "Ajax the Lesser",
+        "Locrian Ajax",
+        "Ajax son of Oileus"
+      ],
+      "epithet": "Swift Locrian commander ('Ajax the Lesser') whose hubris angered Athena",
+      "lineage": "Son of King Oileus of Locris",
+      "summary": "Smaller and fleet-footed beside Telamonian Ajax, linen-armored Ajax the Lesser incurs Athena's and Poseidon's wrath through sacrilege during the sack of Troy and boastful defiance at sea.",
+      "hades_note": ""
+    },
+    "diomedes": {
+      "headword": "Diomedes",
+      "aliases": [
+        "Tydeides"
+      ],
+      "epithet": "Dauntless young King of Argos and close partner of Odysseus at Troy",
+      "lineage": "Son of Tydeus and Deipyle",
+      "summary": "Steadfast Greek commander who pairs with Odysseus on daring raids and, empowered by Athena during his battlefield aristeia, wounds both Aphrodite and Ares himself.",
+      "hades_note": ""
+    },
+    "agamemnon": {
+      "headword": "Agamemnon",
+      "aliases": [
+        "King of Mycenae"
+      ],
+      "epithet": "King of Mycenae and commander-in-chief of the Greek expedition to Troy",
+      "lineage": "Son of Atreus and Aerope; elder brother of Menelaus, husband of Clytemnestra, father of Iphigenia, Electra, and Orestes",
+      "summary": "Haughty overlord who consents to sacrifice his daughter Iphigenia at Aulis for fair winds to Troy and later sparks Achilles' wrath by seizing Briseis.",
+      "hades_note": ""
+    },
+    "menelaus": {
+      "headword": "Menelaus",
+      "aliases": [
+        "King of Sparta"
+      ],
+      "epithet": "King of Sparta whose wife Helen's abduction sparked the Trojan War",
+      "lineage": "Son of Atreus and Aerope; younger brother of Agamemnon",
+      "summary": "Wronged when his Trojan guest Paris abducts Helen, Menelaus rallies the oath-bound kings of Greece against Troy and later hosts Telemachus in Sparta after his own long return via Egypt.",
+      "hades_note": ""
+    },
+    "nestor": {
+      "headword": "Nestor",
+      "aliases": [
+        "King of Pylos"
+      ],
+      "epithet": "Venerable elder statesman of Pylos among the Greeks at Troy",
+      "lineage": "Son of Neleus and Chloris",
+      "summary": "Having outlived two generations of heroes, honey-tongued Nestor counsels moderation among Agamemnon and Achilles at Troy and warmly hosts young Telemachus in the Odyssey.",
+      "hades_note": ""
+    },
+    "philoctetes": {
+      "headword": "Philoctetes",
+      "aliases": [
+        "Bearer of Heracles' Bow"
+      ],
+      "epithet": "Master archer who inherited the bow and arrows of Heracles",
+      "lineage": "Son of Poeas",
+      "summary": "Marooned on Lemnos for ten years due to a festering snakebite, Philoctetes is finally fetched by Odysseus and Neoptolemus after prophecy declares Troy cannot fall without his bow.",
+      "hades_note": ""
+    },
+    "neoptolemus": {
+      "headword": "Neoptolemus",
+      "aliases": [
+        "Pyrrhus"
+      ],
+      "epithet": "Fierce young warrior summoned to Troy in the final phase of the war",
+      "lineage": "Son of Achilles and Princess Deidamia of Skyros",
+      "summary": "Also called Pyrrhus, he receives his fallen father's armor from Odysseus and fights from inside the Trojan Horse during the fall of Troy.",
+      "hades_note": ""
+    },
+    "palamedes": {
+      "headword": "Palamedes",
+      "aliases": [
+        "Son of Nauplius"
+      ],
+      "epithet": "Ingenious Greek prince who unmasked Odysseus's feigned madness",
+      "lineage": "Son of King Nauplius of Euboea and Clymene",
+      "summary": "Credited with inventing dice and measures, Palamedes exposes Odysseus's ploy to avoid the Trojan War by placing infant Telemachus in front of his plow, earning Odysseus's lasting enmity.",
+      "hades_note": ""
+    },
+    "idomeneus": {
+      "headword": "Idomeneus",
+      "aliases": [
+        "King Idomeneus"
+      ],
+      "epithet": "King of Crete and commander of eighty Cretan ships at Troy",
+      "lineage": "Son of Deucalion of Crete and grandson of Minos",
+      "summary": "Trusted advisor to Agamemnon and seasoned frontline spearman leading the Cretan fleet throughout the Trojan War.",
+      "hades_note": ""
+    },
+    "penthesilea": {
+      "headword": "Penthesilea",
+      "aliases": [
+        "Amazon Queen Penthesilea"
+      ],
+      "epithet": "Valiant Queen of the Amazons who fought to defend Troy",
+      "lineage": "Daughter of Ares and Otrera; sister of Hippolyta and Antiope",
+      "summary": "Leading her Amazon warriors to Priam's aid after Hector's fall, Penthesilea fights fiercely on the Trojan plain before meeting Achilles in single combat.",
+      "hades_note": ""
+    },
+    "hippolyta": {
+      "headword": "Hippolyta",
+      "aliases": [
+        "Hippolytë",
+        "Queen Hippolyta"
+      ],
+      "epithet": "Queen of the Amazons and bearer of Ares' golden war-girdle",
+      "lineage": "Daughter of Ares and Otrera; sister of Antiope and Penthesilea",
+      "summary": "Warrior queen of the Amazons whose golden belt of Ares is the prize of Heracles' ninth Labor—an expedition joined in several accounts by Theseus.",
+      "hades_note": ""
+    },
+    "antiope": {
+      "headword": "Antiope",
+      "aliases": [
+        "Antiope the Amazon"
+      ],
+      "epithet": "Amazon warrior-princess who wed Theseus in Athens",
+      "lineage": "Daughter of Ares and Otrera; sister of Hippolyta, mother of Hippolytus",
+      "summary": "Accompanying Theseus to Athens as his beloved consort and bearing their son Hippolytus, Antiope fights alongside the Athenians when the Amazons march on the city.",
+      "hades_note": ""
+    },
+    "hippolytus": {
+      "headword": "Hippolytus",
+      "aliases": [
+        "Hippolytos",
+        "Hippolytus of Athens"
+      ],
+      "epithet": "Chaste Athenian prince devoted exclusively to Artemis",
+      "lineage": "Son of Theseus and the Amazon Antiope (or Hippolyta)",
+      "summary": "Devoted woodland huntsman of Artemis whose disdain for love angers Aphrodite, leading his stepmother Phaedra into a tragic, destructive passion.",
+      "hades_note": ""
+    },
+    "oedipus": {
+      "headword": "Oedipus",
+      "aliases": [
+        "King Oedipus"
+      ],
+      "epithet": "Tragic King of Thebes who solved the riddle of the Sphinx",
+      "lineage": "Son of King Laius and Queen Jocasta; father of Antigone, Ismene, Eteocles, and Polynices",
+      "summary": "Raised in Corinth unaware of his true birth, Oedipus unwittingly fulfills a dread prophecy, saves Thebes by answering the Sphinx's riddle ('Man'), and in blind exile finds compassionate sanctuary with Theseus near Athens.",
+      "hades_note": ""
+    },
+    "antigone": {
+      "headword": "Antigone",
+      "aliases": [
+        "Princess Antigone"
+      ],
+      "epithet": "Theban princess renowned for filial devotion and moral courage",
+      "lineage": "Daughter of Oedipus and Jocasta; sister of Ismene, Eteocles, and Polynices",
+      "summary": "Faithful guide to her blind father Oedipus in exile until Theseus shelters him, Antigone later defies King Creon's edict in Thebes to grant proper burial rites to her brother Polynices.",
+      "hades_note": ""
+    },
+    "telemachus": {
+      "headword": "Telemachus",
+      "aliases": [
+        "Prince of Ithaca"
+      ],
+      "epithet": "Young Prince of Ithaca who voyages in search of his father Odysseus",
+      "lineage": "Only son of Odysseus and Penelope",
+      "summary": "Just an infant when Odysseus sailed for Troy, Telemachus comes of age amid insolent suitors, sailing under Athena's guidance to Pylos and Sparta before standing beside his father upon his return.",
+      "hades_note": ""
+    },
+    "orestes": {
+      "headword": "Orestes",
+      "aliases": [
+        "Son of Agamemnon"
+      ],
+      "epithet": "Prince of Mycenae pursued by the Erinyes and acquitted at Athens",
+      "lineage": "Son of Agamemnon and Clytemnestra; brother of Iphigenia and Electra",
+      "summary": "Returning from exile with his friend Pylades to avenge Agamemnon, Orestes is hounded by the Furies until Athena's court in Athens acquits him and he reunites with his sister Iphigenia in Tauris.",
+      "hades_note": ""
+    },
+    "electra": {
+      "headword": "Electra",
+      "aliases": [
+        "Elektra"
+      ],
+      "epithet": "Fiercely loyal Mycenaean princess who sheltered young Orestes",
+      "lineage": "Daughter of Agamemnon and Clytemnestra; sister of Iphigenia and Orestes",
+      "summary": "Remaining in mourning inside the palace of Mycenae after Agamemnon's murder, Electra smuggles young Orestes to safety and awaits his return.",
+      "hades_note": ""
+    },
+    "iphigenia": {
+      "headword": "Iphigenia",
+      "aliases": [
+        "Iphigeneia"
+      ],
+      "epithet": "Mycenaean princess rescued from the altar at Aulis by Artemis",
+      "lineage": "Eldest daughter of Agamemnon and Clytemnestra; sister of Electra and Orestes",
+      "summary": "Lured to Aulis under false pretenses of marriage to Achilles to appease stalled winds for Troy, Iphigenia is whisked away at the last instant by Artemis—who leaves a hind in her place—and made priestess in Tauris.",
+      "hades_note": ""
+    },
+    "daedalus": {
+      "headword": "Daedalus",
+      "aliases": [
+        "Master Craftsman"
+      ],
+      "epithet": "Ingenious Athenian inventor and architect of the Cretan Labyrinth",
+      "lineage": "Athenian royal artisan; father of Icarus",
+      "summary": "In Crete under King Minos, brilliant Daedalus designs the winding Labyrinth to house the Minotaur and gives Ariadne the secret of the thread; later imprisoned by Minos, he crafts wings of feathers and wax to escape with his son Icarus.",
+      "hades_note": "Referenced throughout Hades via the prized Daedalus Hammer upgrades that fundamentally reshape Zagreus's Infernal Arms."
+    },
+    "icarus": {
+      "headword": "Icarus",
+      "aliases": [
+        "Ikaros"
+      ],
+      "epithet": "Son of Daedalus who flew too close to the Sun on waxen wings",
+      "lineage": "Son of Daedalus and Naucrate",
+      "summary": "Escaping Crete on wings crafted by his father Daedalus, young Icarus forgets the warning to keep a middle course and soars too near blazing Helios, melting the wax above the Icarian Sea.",
+      "hades_note": "Airborne ally in Hades II who swoops over the Rift of Thessaly on mechanical wings to bombard Chronos's fleet and upgrade Melinoë's gear."
+    },
+    "medea": {
+      "headword": "Medea",
+      "aliases": [
+        "Sorceress of Colchis"
+      ],
+      "epithet": "Colchian princess and master sorceress, granddaughter of Helios",
+      "lineage": "Daughter of King Aeëtes of Colchis and Eidyia; niece of Circe",
+      "summary": "Devotee of Hecate whose potions enable Jason to win the Golden Fleece, Medea later flees Corinth to wed King Aegeus in Athens, where she immediately recognizes the newly arrived youth Theseus.",
+      "hades_note": "Witch ally encountered in the besieged City of Ephyra in Hades II, brewing potent curses that bolster Melinoë while hexing foes."
+    },
+    "ariadne": {
+      "headword": "Ariadne",
+      "aliases": [
+        "Princess of Crete"
+      ],
+      "epithet": "Cretan princess whose clew of thread guided Theseus out of the Labyrinth",
+      "lineage": "Daughter of King Minos and Pasiphaë; sister of Phaedra, half-sister of the Minotaur",
+      "summary": "Helping Athenian hero Theseus escape the Labyrinth with Daedalus's ball of thread, Ariadne sails away with him only to be left sleeping on Naxos, where Dionysus finds and weds her.",
+      "hades_note": "Referenced in Hades via the Yarn of Ariadne item sold in Wells of Charon and in dialogue with Theseus and Asterius."
+    },
+    "psyche": {
+      "headword": "Psyche",
+      "aliases": [
+        "Soul"
+      ],
+      "epithet": "Mortal princess wedded to Eros and deified as goddess of the Soul",
+      "lineage": "Mortal royal daughter; bride of Eros",
+      "summary": "Beloved in secret by Eros until curiosity leads her to look upon him by lamplight, Psyche endures four seemingly impossible trials set by Aphrodite—including a journey to Persephone—before receiving immortality on Olympus.",
+      "hades_note": ""
+    },
+    "andromeda": {
+      "headword": "Andromeda",
+      "aliases": [
+        "Princess Andromeda"
+      ],
+      "epithet": "Ethiopian princess rescued from a sea-monster by Perseus",
+      "lineage": "Daughter of King Cepheus and Queen Cassiopeia; wife of Perseus",
+      "summary": "Chained to a sea-cliff to appease Poseidon after her mother Cassiopeia boasted of outshining the Nereids, Andromeda is rescued and wedded by Perseus.",
+      "hades_note": ""
+    },
+    "arcas": {
+      "headword": "Arcas",
+      "aliases": [
+        "King of Arcadia"
+      ],
+      "epithet": "Eponymous ancestor of the Arcadians, set in the sky beside Callisto",
+      "lineage": "Son of Zeus and Callisto",
+      "summary": "Grown into a skilled hunter, Arcas nearly shoots a bear in the woods unaware she is his transformed mother Callisto, prompting Zeus to place both safely among the stars.",
+      "hades_note": ""
+    },
+    "pandora": {
+      "headword": "Pandora",
+      "aliases": [
+        "Anesidora"
+      ],
+      "epithet": "First mortal woman fashioned by Hephaestus, keeper of the famous jar",
+      "lineage": "Formed of clay by Hephaestus and endowed with gifts by the Olympians; wife of Epimetheus, mother of Pyrrha",
+      "summary": "Sent to Epimetheus after Prometheus's theft of fire, Pandora ('All-Gifted') lifts the lid of a sealed storage jar (pithos, later called 'Pandora's box'), releasing sorrows into the world while Hope remains inside.",
+      "hades_note": "In Hades II, the carefree, amnesiac shade Dora haunting Melinoë's tent at the Crossroads has a hidden past tied directly to Pandora and Prometheus."
+    },
+    "deucalion": {
+      "headword": "Deucalion",
+      "aliases": [
+        "Son of Prometheus"
+      ],
+      "epithet": "Righteous survivor of Zeus's Great Flood alongside his wife Pyrrha",
+      "lineage": "Son of Prometheus; husband of Pyrrha",
+      "summary": "Forewarned by Prometheus when Zeus floods the bronze-age world, Deucalion builds an ark with Pyrrha; landing on Mount Parnassus, they repopulate humankind by casting stones ('the bones of Gaia') over their shoulders.",
+      "hades_note": ""
+    },
+    "pyrrha": {
+      "headword": "Pyrrha",
+      "aliases": [
+        "Daughter of Pandora"
+      ],
+      "epithet": "Mortal survivor of the Great Flood who renewed humanity with Deucalion",
+      "lineage": "Daughter of Epimetheus and Pandora; wife of Deucalion",
+      "summary": "Surviving Zeus's deluge in a wooden chest beside Deucalion, Pyrrha fulfills Themis's oracle on Mount Parnassus as every stone she throws behind her becomes a woman.",
+      "hades_note": ""
+    },
+    "io": {
+      "headword": "Io",
+      "aliases": [
+        "Priestess of Argos"
+      ],
+      "epithet": "Argive princess turned into a white heifer and driven across lands by Hera's gadfly",
+      "lineage": "Daughter of the river-god Inachus",
+      "summary": "Turned into a white cow by Zeus to hide her from Hera, Io is guarded by hundred-eyed Argus until Hermes frees her, then wanders across the Bosporus ('cow's ford') to Egypt before regaining human form.",
+      "hades_note": ""
+    },
+    "europa": {
+      "headword": "Europa",
+      "aliases": [
+        "Princess of Tyre"
+      ],
+      "epithet": "Phoenician princess carried across the sea to Crete by Zeus as a white bull",
+      "lineage": "Daughter of King Agenor of Tyre and Telephassa; sister of Cadmus, mother of Minos, Rhadamanthus, and Sarpedon",
+      "summary": "Charmed on a Sidonian beach by Zeus disguised as a gentle white bull, Europa rides across the sea to Crete, lending her name to Europe and founding Crete's royal line.",
+      "hades_note": ""
+    },
+    "danae": {
+      "headword": "Danaë",
+      "aliases": [
+        "Danae"
+      ],
+      "epithet": "Argive princess imprisoned in a bronze chamber and mother of Perseus",
+      "lineage": "Daughter of King Acrisius of Argos; mother of Perseus by Zeus",
+      "summary": "Locked in a subterranean bronze room by her fearful father Acrisius, Danaë is visited by Zeus as a shower of gold and later washes ashore safely on Seriphos in a wooden chest with infant Perseus.",
+      "hades_note": ""
+    },
+    "alcmene": {
+      "headword": "Alcmene",
+      "aliases": [
+        "Alkmene",
+        "Alcmena"
+      ],
+      "epithet": "Noble Mycenaean princess and mortal mother of Heracles",
+      "lineage": "Granddaughter of Perseus; wife of Amphitryon, mother of Heracles and Iphicles",
+      "summary": "Visited by Zeus disguised as her husband Amphitryon during a lengthened night, virtuous Alcmene gives birth to twins: divine-fathered Heracles and mortal-fathered Iphicles.",
+      "hades_note": ""
+    },
+    "amphitryon": {
+      "headword": "Amphitryon",
+      "aliases": [
+        "Foster-Father of Heracles"
+      ],
+      "epithet": "Theban commander, husband of Alcmene, and devoted foster-father of Heracles",
+      "lineage": "Grandson of Perseus; husband of Alcmene, father of Iphicles",
+      "summary": "Realizing Heracles' divine parentage when the infant strangles two serpents in his cradle, Amphitryon raises him alongside Iphicles and trains him in chariotry.",
+      "hades_note": ""
+    },
+    "eurystheus": {
+      "headword": "Eurystheus",
+      "aliases": [
+        "King of Tiryns"
+      ],
+      "epithet": "Timid King of Tiryns and Mycenae taskmaster of Heracles' Twelve Labors",
+      "lineage": "Son of Sthenelus; cousin of Heracles",
+      "summary": "Born ahead of Heracles through Hera's trickery to claim high kingship, cowardly Eurystheus assigns the Twelve Labors and famously hides inside a bronze storage jar whenever Heracles returns with beasts like the Erymanthian Boar or Cerberus.",
+      "hades_note": ""
+    },
+    "megara": {
+      "headword": "Megara",
+      "aliases": [
+        "Princess of Thebes"
+      ],
+      "epithet": "Theban princess and first wife of Heracles",
+      "lineage": "Eldest daughter of King Creon of Thebes",
+      "summary": "Wedded to young Heracles in gratitude for defending Thebes, her household suffers tragedy when Hera afflicts Heracles with madness, prompting his penance of the Twelve Labors.",
+      "hades_note": ""
+    },
+    "deianira": {
+      "headword": "Deianira",
+      "aliases": [
+        "Deianeira"
+      ],
+      "epithet": "Calydonian princess and mortal wife of Heracles",
+      "lineage": "Daughter of King Oeneus and Althaea; sister of Meleager",
+      "summary": "Won by Heracles in combat against the river-god Achelous, Deianira is fatally deceived by the dying centaur Nessus into believing his Hydra-poisoned blood is a love charm.",
+      "hades_note": ""
+    },
+    "semele": {
+      "headword": "Semele",
+      "aliases": [
+        "Thyone"
+      ],
+      "epithet": "Theban princess and mortal mother of Dionysus",
+      "lineage": "Daughter of Cadmus and Harmonia; sister of Ino",
+      "summary": "Tricked by disguised Hera into asking Zeus to reveal his full thunderous majesty, mortal Semele perishes in the blaze while Zeus rescues unborn Dionysus—who later brings his mother up from Hades to Olympus.",
+      "hades_note": ""
+    },
+    "phaethon": {
+      "headword": "Phaethon",
+      "aliases": [
+        "Phaeton"
+      ],
+      "epithet": "Rash youth who lost control of his father Helios's Sun-chariot",
+      "lineage": "Son of Helios and the Oceanid Clymene",
+      "summary": "Binding his father Helios by an oath on the Styx to let him drive the solar chariot for a single day, Phaethon cannot control the fiery horses, scorching the Earth until Zeus halts the runaway team with a thunderbolt.",
+      "hades_note": ""
+    },
+    "narcissus": {
+      "headword": "Narcissus",
+      "aliases": [
+        "Son of Cephissus"
+      ],
+      "epithet": "Proud Boeotian youth who fell in love with his own reflection",
+      "lineage": "Son of the river-god Cephissus and the nymph Liriope",
+      "summary": "Spurning every admirer including the nymph Echo, Narcissus is led by Nemesis to a mirror-still pool where he becomes entranced by his own reflection, giving his name to the narcissus flower.",
+      "hades_note": "Self-absorbed yet generous NPC found gazing into pools in Oceanus in Hades II, gifting Melinoë bundles of resources while reconnecting distantly with Echo."
+    },
+    "arachne": {
+      "headword": "Arachne",
+      "aliases": [
+        "Weaver of Lydia"
+      ],
+      "epithet": "Master mortal weaver transformed into the first spider by Athena",
+      "lineage": "Daughter of the dyer Idmon of Colophon",
+      "summary": "Boasting that her weaving skill owes nothing to Athena, Arachne challenges the goddess directly and weaves a flawless tapestry exposing the gods' deceptions, prompting Athena to turn her into a spider.",
+      "hades_note": "Friendly early ally in Erebus in Hades II: now a witty little spider seamstress, she weaves enchanted silk dresses granting Melinoë armor and combat bonuses."
+    },
+    "midas": {
+      "headword": "Midas",
+      "aliases": [
+        "King Midas"
+      ],
+      "epithet": "King of Phrygia cursed with the golden touch and donkey's ears",
+      "lineage": "King of Phrygia, son of Gordias",
+      "summary": "Granted a wish by Dionysus for hosting Silenus, Midas asks that everything he touches turn to gold—nearly starving until washing the gift away in the River Pactolus—and later receives donkey's ears from Apollo after judging a music contest poorly.",
+      "hades_note": ""
+    },
+    "sisyphus": {
+      "headword": "Sisyphus",
+      "aliases": [
+        "King of Ephyra"
+      ],
+      "epithet": "Crafty King of Corinth condemned to roll a boulder uphill forever",
+      "lineage": "Son of Aeolus of Thessaly and Enarete",
+      "summary": "Arch-trickster who twice cheats death—first chaining Thanatos, then talking Persephone into letting him return briefly to the surface—earning eternal labor pushing a stone up a Tartarean hill.",
+      "hades_note": "Warmhearted Tartarus ally in Hades who chats cheerfully beside his boulder companion 'Bouldy' and shares healing, Darkness, or Obols with Zagreus."
+    },
+    "tantalus": {
+      "headword": "Tantalus",
+      "aliases": [
+        "King of Sipylus"
+      ],
+      "epithet": "Lydian king punished in Hades with receding water and fruit",
+      "lineage": "Son of Zeus and Plouto; father of Pelops and Niobe",
+      "summary": "Abusing his seat at the gods' banquet table through theft of ambrosia and an atrocious test of their omniscience, Tantalus stands forever in a pool beneath fruit boughs that retreat whenever he reaches—origin of the word 'tantalize.'",
+      "hades_note": ""
+    },
+    "ixion": {
+      "headword": "Ixion",
+      "aliases": [
+        "King of the Lapiths"
+      ],
+      "epithet": "Ungrateful Lapith king bound to a fiery spinning wheel in Tartarus",
+      "lineage": "Thessalian king; father of Pirithous",
+      "summary": "Pardoned by Zeus as a guest on Olympus only to pursue Hera herself, Ixion is deceived with a cloud-double (Nephele) and bound forever to a burning winged wheel in the Underworld.",
+      "hades_note": ""
+    },
+    "niobe": {
+      "headword": "Niobe",
+      "aliases": [
+        "Queen of Thebes"
+      ],
+      "epithet": "Boastful Queen of Thebes turned into a weeping stone",
+      "lineage": "Daughter of Tantalus; wife of King Amphion of Thebes",
+      "summary": "Mocking Leto for bearing only two children compared to her own large brood, Niobe brings down the swift arrows of Artemis and Apollo and turns to ever-weeping stone atop Mount Sipylus.",
+      "hades_note": ""
+    },
+    "endymion": {
+      "headword": "Endymion",
+      "aliases": [
+        "Sleeper of Mount Latmus"
+      ],
+      "epithet": "Handsome shepherd or prince granted ageless, eternal sleep",
+      "lineage": "Son of Aethlius (or Zeus)",
+      "summary": "Beloved by the Moon-goddess Selene, Endymion slumbers forever young and unaging in a cave on Mount Latmus, visited nightly by Selene's silver rays.",
+      "hades_note": ""
+    },
+    "tithonus": {
+      "headword": "Tithonus",
+      "aliases": [
+        "Tithonos"
+      ],
+      "epithet": "Trojan prince granted immortality without eternal youth, turned into a cicada",
+      "lineage": "Son of King Laomedon of Troy; brother of Priam, consort of Eos",
+      "summary": "When Dawn-goddess Eos asks Zeus to make mortal Tithonus immortal, she forgets to ask for ageless youth; shrinking endlessly with age, he is mercifully transformed into a chirping cicada.",
+      "hades_note": ""
+    },
+    "hyacinthus": {
+      "headword": "Hyacinthus",
+      "aliases": [
+        "Hyacinth"
+      ],
+      "epithet": "Spartan prince beloved by Apollo and transformed into the hyacinth flower",
+      "lineage": "Spartan prince, son of Amyclas or Pierus",
+      "summary": "Struck accidentally during a discus game when jealous Zephyrus blows Apollo's throw off course, Hyacinthus is immortalized by grieving Apollo as a crimson spring flower.",
+      "hades_note": ""
+    },
+    "coronis": {
+      "headword": "Coronis",
+      "aliases": [
+        "Koronis"
+      ],
+      "epithet": "Thessalian princess and mortal mother of Asclepius",
+      "lineage": "Daughter of King Phlegyas of Thessaly; mother of Asclepius by Apollo",
+      "summary": "Fearing an immortal god will eventually abandon her in old age, Coronis weds a mortal; informed by a white raven—turned forever black—Apollo rescues infant Asclepius and entrusts him to Chiron.",
+      "hades_note": ""
+    },
+    "marsyas": {
+      "headword": "Marsyas",
+      "aliases": [
+        "Satyr Marsyas"
+      ],
+      "epithet": "Phrygian satyr flutist who dared challenge Apollo in music",
+      "lineage": "Phrygian satyr",
+      "summary": "Picking up the double-pipe (aulos) discarded by Athena, Marsyas masters it so well that he challenges Apollo's lyre before the Muses, paying dearly for his hubris when he loses.",
+      "hades_note": ""
+    },
+    "eurydice": {
+      "headword": "Eurydice",
+      "aliases": [
+        "Nymph Eurydice"
+      ],
+      "epithet": "Oak-nymph bride whom Orpheus sought to lead back from the Underworld",
+      "lineage": "Thracian dryad; wife of Orpheus",
+      "summary": "Bitten by a viper shortly after her wedding, Eurydice is nearly led back to the living world by Orpheus's music until his anxious backward glance at the threshold returns her to the shades.",
+      "hades_note": "Warm, independent singer met in a cozy Asphodel sanctuary in Hades, cooking ambrosial delicacies that upgrade Zagreus's boons."
+    },
+    "aegeus": {
+      "headword": "Aegeus",
+      "aliases": [
+        "King Aegeus"
+      ],
+      "epithet": "King of Athens and mortal father of Theseus, namesake of the Aegean Sea",
+      "lineage": "Son of Pandion II; father of Theseus with Aethra",
+      "summary": "Leaving his sword and sandals beneath a boulder in Troezen as a token for young Theseus, anxious Aegeus later watches the horizon for Theseus's return from Crete, lending his name to the Aegean Sea.",
+      "hades_note": ""
+    },
+    "aethra": {
+      "headword": "Aethra",
+      "aliases": [
+        "Princess of Troezen"
+      ],
+      "epithet": "Wise Princess of Troezen and devoted mother of Theseus",
+      "lineage": "Daughter of King Pittheus of Troezen; mother of Theseus",
+      "summary": "Raising young Theseus in Troezen while guarding the secret of his paternity, Aethra reveals the token boulder only when he has grown strong enough to lift it and journey to Athens.",
+      "hades_note": ""
+    },
+    "pittheus": {
+      "headword": "Pittheus",
+      "aliases": [
+        "King of Troezen"
+      ],
+      "epithet": "Wise King of Troezen and maternal grandfather who mentored young Theseus",
+      "lineage": "Son of Pelops and Hippodamia; father of Aethra",
+      "summary": "Renowned throughout Greece for proverbial wisdom, Pittheus deciphers Aegeus's cryptic Delphic oracle and guides the upbringing of his grandson Theseus.",
+      "hades_note": ""
+    },
+    "pasiphae": {
+      "headword": "Pasiphaë",
+      "aliases": [
+        "Pasiphae"
+      ],
+      "epithet": "Immortal-born Queen of Crete, mother of Ariadne, Phaedra, and the Minotaur",
+      "lineage": "Daughter of Helios and Perse; sister of Circe and Aeëtes, wife of Minos",
+      "summary": "Struck with an unnatural curse by Poseidon in retaliation for her husband Minos's broken vow over the Cretan Bull, Pasiphaë becomes mother to Asterion, the Minotaur.",
+      "hades_note": ""
+    },
+    "phaedra": {
+      "headword": "Phaedra",
+      "aliases": [
+        "Queen Phaedra"
+      ],
+      "epithet": "Cretan princess, sister of Ariadne, and later wife of Theseus",
+      "lineage": "Daughter of Minos and Pasiphaë; younger sister of Ariadne",
+      "summary": "Wedded to Theseus in an alliance between Crete and Athens, Phaedra becomes a pawn in Aphrodite's vendetta against her stepson Hippolytus.",
+      "hades_note": ""
+    },
+    "aeetes": {
+      "headword": "Aeëtes",
+      "aliases": [
+        "Aeetes"
+      ],
+      "epithet": "Stern King of Colchis, keeper of the Golden Fleece, and father of Medea",
+      "lineage": "Son of Helios and Perse; brother of Circe and Pasiphaë",
+      "summary": "Guarding the Golden Fleece on the eastern edge of the Black Sea, Aeëtes challenges Jason to yoke fire-breathing bronze bulls and sow dragon's teeth.",
+      "hades_note": ""
+    },
+    "pelias": {
+      "headword": "Pelias",
+      "aliases": [
+        "King of Iolcus"
+      ],
+      "epithet": "Usurping King of Iolcus who dispatched Jason after the Golden Fleece",
+      "lineage": "Son of Poseidon and Tyro; half-brother of Aeson, uncle of Jason",
+      "summary": "Warned by prophecy to beware a man wearing a single sandal, Pelias sends young Jason on the perilous voyage to Colchis hoping he will perish at sea.",
+      "hades_note": ""
+    },
+    "laius": {
+      "headword": "Laius",
+      "aliases": [
+        "King Laius"
+      ],
+      "epithet": "King of Thebes and biological father of Oedipus",
+      "lineage": "Descendant of Cadmus; husband of Jocasta",
+      "summary": "Attempting to thwart an oracle foretelling death at his son's hand, Laius exposes infant Oedipus on Mount Cithaeron, inadvertently setting the stage for their fateful crossroads encounter.",
+      "hades_note": ""
+    },
+    "jocasta": {
+      "headword": "Jocasta",
+      "aliases": [
+        "Epicaste"
+      ],
+      "epithet": "Tragic Queen of Thebes, sister of Creon, and mother of Oedipus",
+      "lineage": "Daughter of Menoeceus; sister of Creon",
+      "summary": "Widowed Queen of Thebes whose hand is offered to whoever frees the city from the Sphinx, unknowingly marrying her long-lost son Oedipus.",
+      "hades_note": ""
+    },
+    "creon": {
+      "headword": "Creon",
+      "aliases": [
+        "King Creon"
+      ],
+      "epithet": "Ruler of Thebes whose rigid decree clashed with Antigone",
+      "lineage": "Son of Menoeceus; brother of Jocasta",
+      "summary": "Assuming rule of Thebes after Eteocles and Polynices fall, Creon places state decree above sacred burial custom, provoking Antigone's defiance.",
+      "hades_note": ""
+    },
+    "ismene": {
+      "headword": "Ismene",
+      "aliases": [
+        "Princess Ismene"
+      ],
+      "epithet": "Gentle Theban princess and loyal sister to Antigone and Oedipus",
+      "lineage": "Daughter of Oedipus and Jocasta; sister of Antigone, Eteocles, and Polynices",
+      "summary": "Bringing crucial news to exiled Oedipus near Athens, cautious Ismene initially hesitates to defy Creon's edict yet tries courageously to share Antigone's fate.",
+      "hades_note": ""
+    },
+    "eteocles": {
+      "headword": "Eteocles",
+      "aliases": [
+        "Son of Oedipus"
+      ],
+      "epithet": "Theban prince whose refusal to share the throne sparked the Seven Against Thebes",
+      "lineage": "Son of Oedipus and Jocasta; brother of Polynices, Antigone, and Ismene",
+      "summary": "Agreeing to alternate yearly rule of Thebes with his brother Polynices, Eteocles refuses to step down after his first year, igniting a devastating civil siege.",
+      "hades_note": ""
+    },
+    "polynices": {
+      "headword": "Polynices",
+      "aliases": [
+        "Polyneices"
+      ],
+      "epithet": "Exiled Theban prince who led the Seven Against Thebes to reclaim his throne",
+      "lineage": "Son of Oedipus and Jocasta; brother of Eteocles, Antigone, and Ismene",
+      "summary": "Driven into exile when his brother Eteocles breaks their power-sharing pact, Polynices rallies Argive allies to march on seven-gated Thebes.",
+      "hades_note": ""
+    },
+    "procrustes": {
+      "headword": "Procrustes",
+      "aliases": [
+        "Damastes",
+        "The Stretcher"
+      ],
+      "epithet": "Attic highwayman of the infamous iron bed, defeated by young Theseus",
+      "lineage": "Reputed son of Poseidon",
+      "summary": "Feigning hospitality along the road to Athens, Procrustes forced travelers onto an iron bed—stretching the short and lopping the tall to fit—until Theseus subjected him to his own measure.",
+      "hades_note": ""
+    },
+    "sciron": {
+      "headword": "Sciron",
+      "aliases": [
+        "Outlaw of the Megarian Cliffs"
+      ],
+      "epithet": "Cliffside bandit who kicked travelers into the sea to feed a giant turtle",
+      "lineage": "Isthmian brigand encountered by Theseus",
+      "summary": "Guarding a narrow coastal pass toward Athens, Sciron forced wayfarers to wash his feet before kicking them off the cliff to a monstrous sea-turtle, until Theseus hurled him over instead.",
+      "hades_note": ""
+    },
+    "sinis": {
+      "headword": "Sinis",
+      "aliases": [
+        "Pine-Bender",
+        "Pityocamptes"
+      ],
+      "epithet": "Isthmian outlaw known as the 'Pine-Bender,' overcome by Theseus",
+      "lineage": "Reputed son of Poseidon",
+      "summary": "Waylaying travelers on the Isthmus of Corinth by bending two tall pine trees to the ground, Sinis is defeated by young Theseus on his journey to Athens.",
+      "hades_note": ""
+    },
+    "periphetes": {
+      "headword": "Periphetes",
+      "aliases": [
+        "Corynetes",
+        "Club-Bearer"
+      ],
+      "epithet": "Bronze-clubbed brigand of Epidaurus, first outlaw defeated by Theseus",
+      "lineage": "Son of Hephaestus (or Poseidon)",
+      "summary": "Wielding a heavy bronze club against travelers near Epidaurus, Periphetes becomes young Theseus's first victory; Theseus claims the club as his own weapon in emulation of Heracles.",
+      "hades_note": ""
+    },
+    "cercyon": {
+      "headword": "Cercyon",
+      "aliases": [
+        "Cercyon of Eleusis"
+      ],
+      "epithet": "Cruel wrestling king of Eleusis defeated through skill by Theseus",
+      "lineage": "Son of Poseidon or Branchus",
+      "summary": "Forcing every passerby at Eleusis into a fatal wrestling match, Cercyon is outmatched when young Theseus uses leverage and technique over sheer bulk.",
+      "hades_note": ""
+    },
+    "penelope": {
+      "headword": "Penelope",
+      "aliases": [
+        "Queen of Ithaca"
+      ],
+      "epithet": "Clever, steadfast Queen of Ithaca and wife of Odysseus",
+      "lineage": "Daughter of Icarius of Sparta and Periboea; cousin of Helen, wife of Odysseus, mother of Telemachus",
+      "summary": "Matching Odysseus in wit throughout the Odyssey, Penelope holds over a hundred overbearing suitors at bay for years by weaving a burial shroud for Laertes by day and secretly unraveling it each night.",
+      "hades_note": ""
+    },
+    "laertes": {
+      "headword": "Laertes",
+      "aliases": [
+        "Elder King of Ithaca"
+      ],
+      "epithet": "Aged former King of Ithaca, Argonaut, and father of Odysseus",
+      "lineage": "Son of Arcesius; husband of Anticlea, father of Odysseus",
+      "summary": "Withdrawn to a humble country orchard in grief during Odysseus's twenty-year absence, aged Laertes regains his vigor when reunited with his son and grandson Telemachus.",
+      "hades_note": ""
+    },
+    "anticlea": {
+      "headword": "Anticlea",
+      "aliases": [
+        "Anticleia"
+      ],
+      "epithet": "Mother of Odysseus whom he meets as a shade at the edge of Hades",
+      "lineage": "Daughter of Autolycus (son of Hermes); wife of Laertes, mother of Odysseus",
+      "summary": "Summoning the dead to consult Tiresias, Odysseus is stunned to encounter his mother Anticlea's shade, learning she died of longing for his safe return.",
+      "hades_note": ""
+    },
+    "eurycleia": {
+      "headword": "Eurycleia",
+      "aliases": [
+        "Euryclea"
+      ],
+      "epithet": "Faithful nurse of Odysseus and Telemachus in Ithaca",
+      "lineage": "Daughter of Ops, trusted stewardess of Odysseus's household",
+      "summary": "Bathing the feet of a disguised beggar in Penelope's hall, loyal Eurycleia instantly recognizes her master Odysseus by an old childhood boar-hunting scar above his knee.",
+      "hades_note": ""
+    },
+    "eumaeus": {
+      "headword": "Eumaeus",
+      "aliases": [
+        "Loyal Swineherd"
+      ],
+      "epithet": "Steadfast swineherd of Ithaca who shelters disguised Odysseus",
+      "lineage": "Born a prince of Syra, raised in Laertes' household",
+      "summary": "Welcoming a ragged stranger into his humble hut with generous hospitality before learning the beggar is his long-lost master, Eumaeus stands alongside Odysseus and Telemachus.",
+      "hades_note": ""
+    },
+    "eurymachus": {
+      "headword": "Eurymachus",
+      "aliases": [
+        "Son of Polybus"
+      ],
+      "epithet": "Smooth-tongued co-leader of Penelope's suitors alongside Antinous",
+      "lineage": "Son of Polybus of Ithaca",
+      "summary": "Deceitful and flattering where Antinous is openly violent, Eurymachus shares leadership of the suitors in Ithaca while secretly plotting against Telemachus.",
+      "hades_note": ""
+    },
+    "elpenor": {
+      "headword": "Elpenor",
+      "aliases": [
+        "Youngest Crewman"
+      ],
+      "epithet": "Youngest member of Odysseus's crew who fell from Circe's roof",
+      "lineage": "Ithacan sailor in Odysseus's fleet",
+      "summary": "Waking abruptly on Circe's rooftop at dawn before departure, young Elpenor falls to his death unnoticed and meets Odysseus first among the shades to beg for proper burial.",
+      "hades_note": ""
+    },
+    "nausicaa": {
+      "headword": "Nausicaa",
+      "aliases": [
+        "Nausikaa"
+      ],
+      "epithet": "Gracious Phaeacian princess who rescues shipwrecked Odysseus on the shore",
+      "lineage": "Daughter of King Alcinous and Queen Arete of Scheria",
+      "summary": "Prompted by Athena in a dream to wash linens at the river, Nausicaa alone stands firm when salt-crusted Odysseus emerges from the brush, clothing him and guiding him wisely to her parents' court.",
+      "hades_note": ""
+    },
+    "alcinous": {
+      "headword": "Alcinous",
+      "aliases": [
+        "Alkinoos"
+      ],
+      "epithet": "Hospitable King of the Phaeacians who grants Odysseus safe passage home",
+      "lineage": "Son of Nausithous; husband of Arete and father of Nausicaa",
+      "summary": "Welcoming shipwrecked Odysseus to Scheria's court, Alcinous notices his guest weeping at a bard's song of Troy, hears the full tale of Odysseus's wanderings, and sends him home aboard a swift Phaeacian ship.",
+      "hades_note": ""
+    },
+    "arete": {
+      "headword": "Arete",
+      "aliases": [
+        "Queen Arete"
+      ],
+      "epithet": "Wise and deeply respected Queen of the Phaeacians",
+      "lineage": "Wife of King Alcinous and mother of Nausicaa",
+      "summary": "Honored throughout Scheria for her judgment and kindness, Queen Arete is the first person Nausicaa and Athena advise Odysseus to supplicate for safe passage home.",
+      "hades_note": ""
+    },
+    "helen": {
+      "headword": "Helen",
+      "aliases": [
+        "Helen of Troy",
+        "Helen of Sparta"
+      ],
+      "epithet": "Queen of Sparta famed as the fairest of women, catalyst of the Trojan War",
+      "lineage": "Daughter of Zeus and Leda; sister of Clytemnestra and the Dioscuri, wife of Menelaus",
+      "summary": "Bound by the Oath of Tyndareus uniting Greece's kings to defend her marriage to Menelaus, Helen's departure to Troy with Paris sets off the ten-year Trojan War.",
+      "hades_note": ""
+    },
+    "clytemnestra": {
+      "headword": "Clytemnestra",
+      "aliases": [
+        "Queen of Mycenae"
+      ],
+      "epithet": "Formidable Queen of Mycenae embittered by the sacrifice of Iphigenia",
+      "lineage": "Daughter of King Tyndareus and Leda; sister of Helen, wife of Agamemnon",
+      "summary": "Never forgiving Agamemnon for luring their daughter Iphigenia to Aulis to be sacrificed for fair winds to Troy, Clytemnestra rules Mycenae during the ten-year war and awaits his return.",
+      "hades_note": ""
+    },
+    "paris": {
+      "headword": "Paris",
+      "aliases": [
+        "Alexandros"
+      ],
+      "epithet": "Trojan prince whose Judgment of the golden apple led to the Trojan War",
+      "lineage": "Son of King Priam and Queen Hecuba; younger brother of Hector and Cassandra",
+      "summary": "Raised as a shepherd on Mount Ida after a dream warned he would burn Troy, Paris awards Eris's golden apple to Aphrodite in exchange for Helen's love, igniting the Trojan War.",
+      "hades_note": ""
+    },
+    "priam": {
+      "headword": "Priam",
+      "aliases": [
+        "King Priam"
+      ],
+      "epithet": "Venerable last King of Troy, father of Hector, Paris, and Cassandra",
+      "lineage": "Son of Laomedon; husband of Hecuba",
+      "summary": "Dignified patriarch of besieged Troy who, guided by Hermes under cover of night, braves the Greek camp to kneel before Achilles and appeal to their shared humanity.",
+      "hades_note": ""
+    },
+    "hecuba": {
+      "headword": "Hecuba",
+      "aliases": [
+        "Hekuba",
+        "Queen of Troy"
+      ],
+      "epithet": "Queen of Troy and grieving mother of Hector, Paris, and Cassandra",
+      "lineage": "Wife of King Priam of Troy",
+      "summary": "Matriarch of the Trojan royal house who dreamed before Paris's birth that she brought forth a blazing torch that would set all Troy aflame.",
+      "hades_note": ""
+    },
+    "andromache": {
+      "headword": "Andromache",
+      "aliases": [
+        "Wife of Hector"
+      ],
+      "epithet": "Devoted wife of Hector and mother of infant Astyanax",
+      "lineage": "Daughter of King Eetion; wife of Hector",
+      "summary": "Heart of domestic love amid besieged Troy; her farewell with Hector at the Scaean Gates—where baby Astyanax shrinks from Hector's nodding helmet-plume—is one of epic poetry's most moving scenes.",
+      "hades_note": ""
+    },
+    "cassandra": {
+      "headword": "Cassandra",
+      "aliases": [
+        "Prophetess of Troy"
+      ],
+      "epithet": "Trojan princess gifted with true prophecy yet cursed never to be believed",
+      "lineage": "Daughter of King Priam and Queen Hecuba; sister of Hector and Paris",
+      "summary": "Granted foresight by Apollo—who cursed her warnings to go unheeded when she refused him—Cassandra foretells in vain both the ruin Paris brings and the Greeks hidden inside the Trojan Horse.",
+      "hades_note": ""
+    },
+    "briseis": {
+      "headword": "Briseis",
+      "aliases": [
+        "Daughter of Briseus"
+      ],
+      "epithet": "Captive noblewoman whose seizure by Agamemnon sparked Achilles' wrath",
+      "lineage": "Daughter of Briseus of Lyrnessus",
+      "summary": "Honored captive of Achilles whom Agamemnon high-handedly confiscates when forced to release Chryseis, triggering Achilles' withdrawal from battle at the opening of the Iliad.",
+      "hades_note": ""
+    },
+    "calchas": {
+      "headword": "Calchas",
+      "aliases": [
+        "Seer of the Greeks"
+      ],
+      "epithet": "Chief augur and prophet of the Greek forces at Troy",
+      "lineage": "Son of Thestor, gifted in bird-divination by Apollo",
+      "summary": "Reading divine omens throughout the war, Calchas reveals why Artemis stalls the fleet at Aulis, why Apollo sends plague upon the Greek camp, and how Troy must ultimately be taken.",
+      "hades_note": ""
+    },
+    "tiresias": {
+      "headword": "Tiresias",
+      "aliases": [
+        "Teiresias"
+      ],
+      "epithet": "Blind Theban prophet who retained full consciousness in the Underworld",
+      "lineage": "Son of Everes and the nymph Chariclo",
+      "summary": "Lived across seven generations in Thebes—counseling kings including Oedipus—and uniquely allowed by Persephone to keep his prophetic mind intact in Hades, where Odysseus consults his shade.",
+      "hades_note": ""
+    },
+    "laocoon": {
+      "headword": "Laocoön",
+      "aliases": [
+        "Laocoon"
+      ],
+      "epithet": "Trojan priest who warned against bringing the Wooden Horse inside Troy",
+      "lineage": "Trojan priest, son of Capys or Acoetes",
+      "summary": "Urging his fellow citizens to distrust Greek gifts and hurling a spear into the hollow flank of the Trojan Horse, Laocoön and his two sons are overwhelmed by two giant sea-serpents.",
+      "hades_note": ""
+    },
+    "sinon": {
+      "headword": "Sinon",
+      "aliases": [
+        "Greek Decoy at Troy"
+      ],
+      "epithet": "Greek operative whose false tale persuaded the Trojans to drag in the Wooden Horse",
+      "lineage": "Kinsman of Odysseus",
+      "summary": "Left behind intentionally on the Trojan shore posing as a fugitive from Odysseus, Sinon convinces Priam that bringing the Wooden Horse inside the walls will make Troy invincible, then unbars it at night.",
+      "hades_note": ""
+    },
+    "chiron": {
+      "headword": "Chiron",
+      "aliases": [
+        "Cheiron"
+      ],
+      "epithet": "Wisest and gentlest of Centaurs, mentor to heroes and young deities",
+      "lineage": "Immortal son of Cronus and the Oceanid Philyra",
+      "summary": "Unlike his wild kinsmen, learned Chiron teaches medicine, music, archery, and ethics on Mount Pelion to Asclepius, Jason, Achilles, and Actaeon, and supports young Artemis in Le Feuilleton d'Artémis.",
+      "hades_note": "Honored in Hades via the Aspect of Chiron for the Heart-Seeking Bow, which directs homing volleys into marked targets."
+    },
+    "cerberus": {
+      "headword": "Cerberus",
+      "aliases": [
+        "Hound of Hades"
+      ],
+      "epithet": "Three-headed hound guarding the gates of the Underworld",
+      "lineage": "Offspring of Typhon and Echidna; sibling of the Hydra and Chimera",
+      "summary": "Watchdog of the dead who lets shades enter Hades freely while barring escape; charmed to sleep by Orpheus's lyre and wrestled bare-handed without weapons during Heracles' twelfth Labor.",
+      "hades_note": "Beloved pettable guardian of the Temple of Styx in Hades; in Hades II, lost and miasma-corrupted in the Mourning Fields until Melinoë frees him in a Guardian battle."
+    },
+    "minotaur": {
+      "headword": "Minotaur",
+      "aliases": [
+        "Asterion",
+        "Asterius",
+        "Bull of Minos"
+      ],
+      "epithet": "Bull-headed, human-bodied creature confined within the Cretan Labyrinth",
+      "lineage": "Offspring of Queen Pasiphaë and the Cretan Bull; half-brother of Ariadne and Phaedra",
+      "summary": "Named Asterion ('Starry One') at birth, he is locked inside Daedalus's Labyrinth beneath Knossos and fed Athenian tribute youths until Theseus enters to confront him.",
+      "hades_note": "Featured in Hades under his birth name Asterius: an honorable, soft-spoken warrior of Elysium who fights Zagreus solo as a mini-boss and alongside his reconciled friend Theseus."
+    },
+    "polyphemus": {
+      "headword": "Polyphemus",
+      "aliases": [
+        "Son of Poseidon"
+      ],
+      "epithet": "Man-eating Cyclops shepherd outwitted by 'Nobody' (Odysseus)",
+      "lineage": "Son of Poseidon and the sea-nymph Thoosa",
+      "summary": "Trapping Odysseus's men inside his cave, Polyphemus is blinded with an olive-wood stake after Odysseus gives his name as 'Nobody' and escapes beneath his sheep—calling down Poseidon's decade-long wrath.",
+      "hades_note": "First surface Guardian boss in Hades II, barring the exit of the City of Ephyra and relying on keen hearing after his blinding by Odysseus."
+    },
+    "medusa": {
+      "headword": "Medusa",
+      "aliases": [
+        "Gorgon Medusa"
+      ],
+      "epithet": "Mortal Gorgon sister with serpent hair and a stone-turning gaze",
+      "lineage": "Daughter of Phorcys and Ceto; sister of Stheno and Euryale, mother of Pegasus",
+      "summary": "Any living creature meeting her eyes turns instantly to stone; Perseus approaches by watching her reflection in Athena's polished bronze shield, and winged Pegasus springs forth upon her fall.",
+      "hades_note": "Inspires Dusa in Hades, the diligent, floating Gorgon head caretaker of the House of Hades (alongside Gorgon enemies in Asphodel)."
+    },
+    "scylla": {
+      "headword": "Scylla",
+      "aliases": [
+        "Monster of the Strait"
+      ],
+      "epithet": "Six-headed cliff-monster lurking opposite the whirlpool Charybdis",
+      "lineage": "Daughter of Phorcys and Crataeis (or a nymph transformed by jealous Circe)",
+      "summary": "Dwelling in a high sea-cave opposite Charybdis in the Odyssey, Scylla snatches six sailors from passing ships that steer close to avoid total shipwreck—origin of 'between Scylla and Charybdis.'",
+      "hades_note": "Reimagined in Hades II as the theatrical lead singer of 'Scylla and the Sirens,' performing live boss-battle rock songs against Melinoë at the bottom of Oceanus."
+    },
+    "charybdis": {
+      "headword": "Charybdis",
+      "aliases": [
+        "Whirlpool Monster"
+      ],
+      "epithet": "Ravenous sea-monster forming a ship-swallowing whirlpool opposite Scylla",
+      "lineage": "Daughter of Poseidon and Gaia",
+      "summary": "Thrice daily sucking down the dark sea and spewing it back up in a boiling maelstrom, Charybdis forces Odysseus to sail within reach of Scylla rather than lose his entire ship.",
+      "hades_note": "Encountered as a sprawling tentacled mini-boss in the Rift of Thessaly in Hades II."
+    },
+    "typhon": {
+      "headword": "Typhon",
+      "aliases": [
+        "Typhoeus"
+      ],
+      "epithet": "Colossal storm-giant and deadliest adversary ever faced by Zeus",
+      "lineage": "Born of Gaia and Tartarus; mate of Echidna and father of Cerberus, Hydra, and Chimera",
+      "summary": "Towering to the stars with a hundred fire-breathing dragon heads, Typhon scatters the Olympians and temporarily cripples Zeus—until Hermes restores Zeus's sinews and Zeus buries the monster beneath Mount Etna.",
+      "hades_note": "Climactic final boss of the surface route at The Summit of Mount Olympus in Hades II, unleashed as the Father of All Monsters."
+    },
+    "echidna": {
+      "headword": "Echidna",
+      "aliases": [
+        "Mother of Monsters"
+      ],
+      "epithet": "Half-nymph, half-serpent immortal 'Mother of All Monsters'",
+      "lineage": "Born of Gaia and Tartarus (or Phorcys and Ceto); mate of Typhon",
+      "summary": "Dwelling ageless in a deep cavern, Echidna bears with Typhon the most feared beasts of Greek myth: Cerberus, the Lernaean Hydra, the Chimera, the Nemean Lion, the Sphinx, and the Crommyonian Sow.",
+      "hades_note": ""
+    },
+    "python": {
+      "headword": "Python",
+      "aliases": [
+        "Delphic Serpent"
+      ],
+      "epithet": "Giant earth-serpent of Delphi slain by young Apollo",
+      "lineage": "Born from the mud of Gaia",
+      "summary": "After harassing pregnant Leto at Hera's bidding, the monstrous serpent Python guards the chasm at Delphi until young Apollo slays it with his bow and claims the oracle, served thereafter by the Pythia.",
+      "hades_note": ""
+    },
+    "argus_panoptes": {
+      "headword": "Argus",
+      "aliases": [
+        "Argus Panoptes",
+        "Panoptes"
+      ],
+      "epithet": "Hundred-eyed giant watchman ('All-Seeing') assigned by Hera to guard Io",
+      "lineage": "Argive giant in Hera's service",
+      "summary": "Because fifty of his eyes stay open even while he sleeps, Hera sets Argus over transformed Io until Hermes lulls every eye shut with pipe-music and stories; Hera preserves his eyes on the peacock's tail.",
+      "hades_note": ""
+    },
+    "pegasus": {
+      "headword": "Pegasus",
+      "aliases": [
+        "Winged Steed"
+      ],
+      "epithet": "Divine winged stallion sprung from the blood of Medusa",
+      "lineage": "Offspring of Poseidon and Medusa",
+      "summary": "Striking Mount Helicon with his hoof to open the Muses' Hippocrene spring, Pegasus bears Bellerophon into battle against the Chimera and later carries Zeus's thunderbolts on Olympus.",
+      "hades_note": ""
+    },
+    "chimera": {
+      "headword": "Chimera",
+      "aliases": [
+        "Chimaera"
+      ],
+      "epithet": "Fire-breathing hybrid monster—part lion, part goat, and part serpent",
+      "lineage": "Offspring of Typhon and Echidna",
+      "summary": "Devastating Lycia with lion jaws, a fire-breathing goat's head rising from its back, and a serpent tail, the Chimera is slain from above by Bellerophon riding Pegasus.",
+      "hades_note": ""
+    },
+    "sphinx": {
+      "headword": "Sphinx",
+      "aliases": [
+        "Theban Sphinx"
+      ],
+      "epithet": "Winged lion-bodied, woman-headed riddler who besieged Thebes",
+      "lineage": "Offspring of Echidna and Orthrus (or Typhon)",
+      "summary": "Guarding the approach to Thebes, the Sphinx devours travelers who fail her riddle—what walks on four legs at dawn, two at noon, and three at dusk—until Oedipus answers 'Man,' causing her downfall.",
+      "hades_note": ""
+    },
+    "lernaean_hydra": {
+      "headword": "Lernaean Hydra",
+      "aliases": [
+        "Hydra",
+        "Lernean Hydra"
+      ],
+      "epithet": "Many-headed venomous swamp-serpent slain in Heracles' second Labor",
+      "lineage": "Offspring of Typhon and Echidna, raised by Hera at Lake Lerna",
+      "summary": "Whenever one of its heads is severed, two grow back in its place, until Heracles and his nephew Iolaus sear each neck with fire and bury its immortal central head beneath a boulder.",
+      "hades_note": "Returns as the Skeletal Bone Hydra boss of Asphodel in Hades—nicknamed 'Lernie' by Zagreus—sprouting elemental support heads."
+    },
+    "nemean_lion": {
+      "headword": "Nemean Lion",
+      "aliases": [
+        "Lion of Nemea"
+      ],
+      "epithet": "Invulnerable giant lion defeated in Heracles' first Labor",
+      "lineage": "Offspring of Typhon and Echidna",
+      "summary": "Because neither bronze nor iron can pierce its hide, Heracles wrestles the Nemean Lion bare-handed in its cave and skins it with its own claws to wear as his iconic cloak.",
+      "hades_note": ""
+    },
+    "erymanthian_boar": {
+      "headword": "Erymanthian Boar",
+      "aliases": [
+        "Boar of Erymanthus"
+      ],
+      "epithet": "Giant Arcadian boar captured alive in deep snow during Heracles' fourth Labor",
+      "lineage": "Wild beast of Mount Erymanthus",
+      "summary": "Driven into deep mountain snowdrifts and carried back alive on Heracles' shoulders, the boar terrifies King Eurystheus into hiding inside his sunken bronze jar.",
+      "hades_note": ""
+    },
+    "ceryneian_hind": {
+      "headword": "Ceryneian Hind",
+      "aliases": [
+        "Golden-Horned Hind"
+      ],
+      "epithet": "Sacred golden-horned, bronze-hoofed deer of Artemis pursued in Heracles' third Labor",
+      "lineage": "Dedicated to Artemis by the Pleiad Taygete",
+      "summary": "Swifter than a flying arrow and forbidden to harm, the sacred hind is tracked tirelessly for a full year by Heracles, who earns Artemis's leave to show it unharmed in Mycenae before releasing it.",
+      "hades_note": ""
+    },
+    "calydonian_boar": {
+      "headword": "Calydonian Boar",
+      "aliases": [
+        "Boar of Calydon"
+      ],
+      "epithet": "Monstrous boar sent by Artemis to ravage Calydon",
+      "lineage": "Unleashed by Artemis after King Oeneus neglected her harvest sacrifice",
+      "summary": "Gathering a legendary band of heroes—including Atalanta, Meleager, Theseus, Peleus, and the Dioscuri—its hunt becomes a centerpiece of Le Feuilleton d'Artémis.",
+      "hades_note": ""
+    },
+    "crommyonian_sow": {
+      "headword": "Crommyonian Sow",
+      "aliases": [
+        "Phaea",
+        "Phaia"
+      ],
+      "epithet": "Ferocious giant wild sow slain by young Theseus on his journey to Athens",
+      "lineage": "Offspring of Typhon and Echidna",
+      "summary": "Terrorizing the countryside around Crommyon along the Isthmian road, the monstrous sow Phaea is hunted down and defeated by young Theseus.",
+      "hades_note": ""
+    },
+    "geryon": {
+      "headword": "Geryon",
+      "aliases": [
+        "Three-Bodied Giant"
+      ],
+      "epithet": "Three-bodied warrior giant of the far west whose red cattle Heracles fetched",
+      "lineage": "Son of Chrysaor and the Oceanid Callirhoe",
+      "summary": "Ruling distant Erytheia with his two-headed hound Orthrus, triple-bodied Geryon guards the prized red cattle captured by Heracles during his tenth Labor.",
+      "hades_note": ""
+    },
+    "argos_dog": {
+      "headword": "Argos",
+      "aliases": [
+        "Argos the Dog",
+        "Hound of Odysseus"
+      ],
+      "epithet": "Odysseus's faithful hunting dog who recognizes him after twenty years",
+      "lineage": "Raised by young Odysseus before sailing for Troy",
+      "summary": "Lying aged and neglected at Ithaca's palace gates, Argos alone recognizes his disguised master immediately—wagging his tail and dropping his ears before peacefully passing away.",
+      "hades_note": ""
+    },
+    "sirens": {
+      "headword": "Sirens",
+      "aliases": [
+        "Siren"
+      ],
+      "epithet": "Bird-winged maidens whose enchanting song lures sailors onto rocky shoals",
+      "lineage": "Daughters of the river-god Achelous and a Muse",
+      "summary": "Depicted in Greek myth as half-woman, half-bird rather than fish-tailed mermaids, the Sirens sing of all earthly knowledge; Odysseus plugs his crew's ears with beeswax and has himself lashed to the mast to hear them safely.",
+      "hades_note": "Appear in Hades II as Roxy (drums) and Jetty (guitar), backing Scylla in Oceanus's musical Guardian battle."
+    },
+    "cyclopes": {
+      "headword": "Cyclopes",
+      "aliases": [
+        "Cyclops"
+      ],
+      "epithet": "One-eyed giants—both the divine smiths of Zeus's thunderbolts and wild island shepherds",
+      "lineage": "Elder sons of Uranus and Gaia (Brontes, Steropes, Arges), or pastoral sons of Poseidon",
+      "summary": "Greek myth distinguishes the elder Cyclopes—master smiths freed by Zeus who forge his thunderbolt, Poseidon's trident, and Hades' helm—from the lawless cave-dwelling Cyclopes of the Odyssey like Polyphemus.",
+      "hades_note": ""
+    },
+    "hecatoncheires": {
+      "headword": "Hecatoncheires",
+      "aliases": [
+        "Hundred-Handers",
+        "Centimanes"
+      ],
+      "epithet": "Three primordial giants with a hundred arms and fifty heads each",
+      "lineage": "Sons of Uranus and Gaia: Briareus, Cottus, and Gyges",
+      "summary": "Freed from Tartarus by Zeus on Gaia's counsel, the Hundred-Handers hurl volleys of three hundred boulders at once to overwhelm the Titans, then stand guard over Tartarus.",
+      "hades_note": ""
+    },
+    "harpies": {
+      "headword": "Harpies",
+      "aliases": [
+        "Harpy"
+      ],
+      "epithet": "Swift storm-wind spirits depicted as winged bird-women ('Snatchers')",
+      "lineage": "Daughters of Thaumas and Electra; sisters of Iris",
+      "summary": "Personifying sudden, seizing wind-gusts, the Harpies plagued blind King Phineus by snatching away every meal until driven off by the winged Argonaut brothers Calais and Zetes.",
+      "hades_note": ""
+    },
+    "gorgons": {
+      "headword": "Gorgons",
+      "aliases": [
+        "Gorgon"
+      ],
+      "epithet": "Three winged, serpent-haired sisters whose gaze turned onlookers to stone",
+      "lineage": "Daughters of Phorcys and Ceto: Stheno, Euryale, and Medusa",
+      "summary": "Dwelling near the western edge of the world, Stheno and Euryale are immortal while Medusa alone is mortal, pursued in flight after Perseus claims Medusa's head.",
+      "hades_note": ""
+    },
+    "graeae": {
+      "headword": "Graeae",
+      "aliases": [
+        "Grey Sisters"
+      ],
+      "epithet": "Three grey-haired sisters sharing a single eye and a single tooth among them",
+      "lineage": "Daughters of Phorcys and Ceto (Deino, Enyo, and Pemphredo); sisters of the Gorgons",
+      "summary": "Guarding the secret path to the Gorgons, the Graeae pass their lone eye from hand to hand until Perseus snatches it mid-transfer to win their directions.",
+      "hades_note": ""
+    },
+    "deino": {
+      "headword": "Deino",
+      "aliases": [
+        "Dino"
+      ],
+      "epithet": "One of the three grey-haired Graeae ('Dread'), sister of the Gorgons",
+      "lineage": "Daughter of Phorcys and Ceto; sister of Enyo, Pemphredo, and Medusa",
+      "summary": "Embodying dread, Deino shares a single eye and tooth with her sisters Enyo and Pemphredo until Perseus intercepts the eye during his quest against Medusa.",
+      "hades_note": ""
+    },
+    "centaurs": {
+      "headword": "Centaurs",
+      "aliases": [
+        "Centaur"
+      ],
+      "epithet": "Horse-bodied, human-torsoed woodland beings of Thessaly",
+      "lineage": "Offspring of Ixion's cloud Nephele (save wise Chiron, son of Cronus)",
+      "summary": "Apart from noble Chiron and Pholus, most Centaurs embody untamed impulse—famously brawling with the Lapiths and Theseus at Pirithous's wedding feast.",
+      "hades_note": ""
+    },
+    "satyrs": {
+      "headword": "Satyrs",
+      "aliases": [
+        "Satyr"
+      ],
+      "epithet": "Woodland nature spirits with goat-like traits attending Dionysus and Pan",
+      "lineage": "Rustic companions of Dionysus and Silenus",
+      "summary": "Music-loving, wine-drinking forest revellers who dance in Dionysus's retinue alongside nymphs and elder Silenus.",
+      "hades_note": "Appear as venom-spitting enemies in the Temple of Styx in Hades and return as fanatical Chronos cultists in Hades II."
+    },
+    "amazons": {
+      "headword": "Amazons",
+      "aliases": [
+        "Amazon"
+      ],
+      "epithet": "Legendary nation of independent warrior-women skilled in archery and horsemanship",
+      "lineage": "Favored daughters and devotees of Ares and Artemis near the Black Sea",
+      "summary": "Ruled by queens such as Hippolyta, Antiope, and Penthesilea, the Amazons feature prominently across the exploits of Heracles, Theseus, and the Trojan War.",
+      "hades_note": ""
+    },
+    "argonauts": {
+      "headword": "Argonauts",
+      "aliases": [
+        "Argonaut"
+      ],
+      "epithet": "Band of heroes who sailed aboard the Argo with Jason to seek the Golden Fleece",
+      "lineage": "Generation of Greek heroes preceding the Trojan War",
+      "summary": "Assembled from across Greece aboard the speaking ship Argo—including Heracles, Orpheus, Atalanta, Peleus, Telamon, and the Dioscuri—they brave clashing rocks and monsters to reach Colchis.",
+      "hades_note": ""
+    },
+    "lapiths": {
+      "headword": "Lapiths",
+      "aliases": [
+        "Lapith"
+      ],
+      "epithet": "Legendary Thessalian people ruled by Pirithous who battled the Centaurs",
+      "lineage": "Northern Greek tribe akin to the Centaurs",
+      "summary": "Best remembered for the fierce Centauromachy fought alongside Theseus when drunken Centaurs disrupted King Pirithous's wedding feast.",
+      "hades_note": ""
+    },
+    "lotus_eaters": {
+      "headword": "Lotus-Eaters",
+      "aliases": [
+        "Lotophagi",
+        "Lotophages"
+      ],
+      "epithet": "Peaceful coastal people whose honey-sweet lotus fruit erased all memory of home",
+      "lineage": "Land visited early in Odysseus's wanderings",
+      "summary": "Harmless yet perilous through forgetfulness: any sailor tasting their lotus blossom loses all desire to return home, forcing Odysseus to drag his weeping scouts back to the ships.",
+      "hades_note": ""
+    },
+    "laestrygonians": {
+      "headword": "Laestrygonians",
+      "aliases": [
+        "Laestrygones"
+      ],
+      "epithet": "Tribe of cannibalistic giants who sank eleven of Odysseus's twelve ships",
+      "lineage": "Ruled by King Antiphates",
+      "summary": "Hurling boulders from cliff-tops onto the Greek vessels moored inside their narrow harbor, the giant Laestrygonians wipe out every ship in Odysseus's fleet save his own, which he had prudently anchored outside.",
+      "hades_note": ""
+    },
+    "phaeacians": {
+      "headword": "Phaeacians",
+      "aliases": [
+        "Phaeacian",
+        "Scheria"
+      ],
+      "epithet": "Peaceful seafaring people of Scheria whose magical ships bear Odysseus home",
+      "lineage": "Subjects of King Alcinous and Queen Arete",
+      "summary": "Blessed mariners whose rudderless ships steer themselves swiftly through mist, the Phaeacians host shipwrecked Odysseus generously and carry him home asleep to Ithaca.",
+      "hades_note": ""
+    },
+    "pleiades": {
+      "headword": "Pleiades",
+      "aliases": [
+        "Seven Sisters",
+        "Atlantides"
+      ],
+      "epithet": "Seven mountain-nymph sisters transformed into the Pleiades star cluster",
+      "lineage": "Daughters of Atlas and Pleione (including Maia and Taygete)",
+      "summary": "Companions of Artemis pursued by Orion until Zeus raised them into the night sky as a famous seven-star cluster heralding the sailing and harvest seasons.",
+      "hades_note": ""
+    },
+    "olympus": {
+      "headword": "Mount Olympus",
+      "aliases": [
+        "Olympus"
+      ],
+      "epithet": "Highest peak in Greece and heavenly palace-home of the Olympian gods",
+      "lineage": "Sacred mountain rising above Thessaly and Macedonia",
+      "summary": "Bathed in cloudless radiance where the gods feast on nectar and ambrosia around Zeus's hall, Olympus serves as the divine seat throughout Greek myth.",
+      "hades_note": "Climactic surface destination in Hades II, where Melinoë ascends the besieged mountain slopes to help the Olympians repel Chronos's forces and Typhon."
+    },
+    "elysium": {
+      "headword": "Elysium",
+      "aliases": [
+        "Elysian Fields",
+        "Isles of the Blessed"
+      ],
+      "epithet": "Radiant paradise realm of the Underworld reserved for heroes and the righteous",
+      "lineage": "Blessed afterlife domain ruled by Rhadamanthus",
+      "summary": "Graced with gentle breezes and sunlit meadows free of toil or sorrow, Elysium welcomes heroic and virtuous shades.",
+      "hades_note": "Third major Underworld biome in Hades, where exalted warriors spar eternally for glory under champions Theseus and Asterius."
+    },
+    "asphodel_meadows": {
+      "headword": "Asphodel",
+      "aliases": [
+        "Asphodel Meadows",
+        "Fields of Asphodel"
+      ],
+      "epithet": "Misty meadow of the Underworld inhabited by ordinary departed shades",
+      "lineage": "Central plain of Hades visited in the Odyssey",
+      "summary": "Neither condemned to Tartarus nor exalted to Elysium, most mortal shades wander the pale Asphodel Meadows, where Odysseus speaks with fallen Achilles and Ajax.",
+      "hades_note": "Second biome of Hades, depicted as a once-verdant plain now flooded with blazing magma from the river Phlegethon."
+    },
+    "sarpedon": {
+      "headword": "Sarpedon",
+      "aliases": [
+        "Prince of Lycia"
+      ],
+      "epithet": "Noble Lycian prince and beloved son of Zeus fighting for Troy",
+      "lineage": "Son of Zeus and Laodamia",
+      "summary": "Foremost among Troy's foreign allies alongside his cousin Glaucus, Sarpedon is mourned with tears of blood by Zeus himself, who sends Sleep and Death to bear him home to Lycia.",
+      "hades_note": ""
+    },
+    "antinous": {
+      "headword": "Antinous",
+      "aliases": [
+        "Antinous son of Eupeithes",
+        "Antinoös"
+      ],
+      "epithet": "Most insolent ringleader among Penelope's suitors in Ithaca",
+      "lineage": "Son of Eupeithes of Ithaca",
+      "summary": "Chief instigator among the suitors consuming Odysseus's estate, Antinous plots to ambush young Telemachus at sea and hurls a footstool at disguised Odysseus in his own hall.",
+      "hades_note": ""
+    },
+    "olympians": {
+      "headword": "Olympians",
+      "aliases": [
+        "Twelve Olympians",
+        "Olympian",
+        "Dodekatheon"
+      ],
+      "epithet": "Ruling council of twelve major deities enthroned atop Mount Olympus",
+      "lineage": "Children and divine offspring of Cronus, Rhea, and Zeus",
+      "summary": "Following the overthrow of the Titans, the Twelve Olympians govern the cosmos: Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, and either Hestia or Dionysus.",
+      "hades_note": "Core boon-giving pantheon across both Hades and Hades II, empowering their Underworld cousins Zagreus and Melinoë."
+    },
+    "underworld_realm": {
+      "headword": "Underworld",
+      "aliases": [
+        "Greek underworld",
+        "Realm of Hades"
+      ],
+      "epithet": "Subterranean realm of all departed souls ruled by Hades and Persephone",
+      "lineage": "Bounded by five rivers—Styx, Acheron, Lethe, Cocytus, and Phlegethon",
+      "summary": "Unlike later concepts of hell, the Greek Underworld receives nearly all mortal shades—spanning Erebus, Asphodel, Elysium, and deep Tartarus—under the watch of Charon and Cerberus.",
+      "hades_note": "Primary setting of Hades (Zagreus's upward escape) and of Melinoë's downward campaign to liberate the House of Hades from Chronos in Hades II."
+    }
+  }
+}

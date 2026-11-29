@@ -1,0 +1,2301 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "chaos",
+      "wikidata_id": "Q17508277",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "gaia",
+      "wikidata_id": "Q93172",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "uranus",
+      "wikidata_id": "Q79999",
+      "category": "primordial",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "nyx",
+      "wikidata_id": "Q131203",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "erebus",
+      "wikidata_id": "Q131122",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "tartarus",
+      "wikidata_id": "Q101322",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "eros",
+      "wikidata_id": "Q121973",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "pontus",
+      "wikidata_id": "Q190563",
+      "category": "primordial",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "aether",
+      "wikidata_id": "Q189175",
+      "category": "primordial",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "hemera",
+      "wikidata_id": "Q192107",
+      "category": "primordial",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "chronos",
+      "wikidata_id": "Q272918",
+      "category": "primordial",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "cronus",
+      "wikidata_id": "Q44204",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "rhea",
+      "wikidata_id": "Q108419",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "oceanus",
+      "wikidata_id": "Q161419",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "tethys",
+      "wikidata_id": "Q184216",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "hyperion",
+      "wikidata_id": "Q179209",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "theia",
+      "wikidata_id": "Q184232",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "coeus",
+      "wikidata_id": "Q182837",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "phoebe",
+      "wikidata_id": "Q29654858",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "crius",
+      "wikidata_id": "Q192136",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "iapetus",
+      "wikidata_id": "Q179543",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "themis",
+      "wikidata_id": "Q159168",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "mnemosyne",
+      "wikidata_id": "Q102884",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "wikidata_id": "Q83160",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "epimetheus",
+      "wikidata_id": "Q41054",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "atlas",
+      "wikidata_id": "Q130818",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "leto",
+      "wikidata_id": "Q103107",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "asteria",
+      "wikidata_id": "Q219364",
+      "category": "titan",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "perses_titan",
+      "wikidata_id": "Q660924",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "helios",
+      "wikidata_id": "Q134270",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "selene",
+      "wikidata_id": "Q131585",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "eos",
+      "wikidata_id": "Q178417",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "hecate",
+      "wikidata_id": "Q131575",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "metis",
+      "wikidata_id": "Q190565",
+      "category": "titan",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "styx",
+      "wikidata_id": "Q542758",
+      "category": "titan",
+      "sources": [
+        "hermes",
+        "hades1"
+      ]
+    },
+    {
+      "id": "zeus",
+      "wikidata_id": "Q34201",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "hera",
+      "wikidata_id": "Q38012",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "poseidon",
+      "wikidata_id": "Q41127",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "demeter",
+      "wikidata_id": "Q40730",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "athena",
+      "wikidata_id": "Q37122",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "apollo",
+      "wikidata_id": "Q37340",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "artemis",
+      "wikidata_id": "Q39503",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "ares",
+      "wikidata_id": "Q40901",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "aphrodite",
+      "wikidata_id": "Q35500",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "hephaestus",
+      "wikidata_id": "Q44384",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "hermes",
+      "wikidata_id": "Q41484",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "hestia",
+      "wikidata_id": "Q41419",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "dionysus",
+      "wikidata_id": "Q41680",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "persephone",
+      "wikidata_id": "Q45967",
+      "category": "olympian",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "hades",
+      "wikidata_id": "Q41410",
+      "category": "underworld",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "zagreus",
+      "wikidata_id": "Q140406",
+      "category": "underworld",
+      "sources": [
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "melinoe",
+      "wikidata_id": "Q3178796",
+      "category": "underworld",
+      "sources": [
+        "hades2"
+      ]
+    },
+    {
+      "id": "thanatos",
+      "wikidata_id": "Q199647",
+      "category": "underworld",
+      "sources": [
+        "hermes",
+        "hades1"
+      ]
+    },
+    {
+      "id": "hypnos",
+      "wikidata_id": "Q189347",
+      "category": "underworld",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "charon",
+      "wikidata_id": "Q6612",
+      "category": "underworld",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "moros",
+      "wikidata_id": "Q1065802",
+      "category": "underworld",
+      "sources": [
+        "hades2"
+      ]
+    },
+    {
+      "id": "nemesis",
+      "wikidata_id": "Q185747",
+      "category": "underworld",
+      "sources": [
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "eris",
+      "wikidata_id": "Q140001",
+      "category": "underworld",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "erinyes",
+      "wikidata_id": "Q180262",
+      "category": "underworld",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades1"
+      ]
+    },
+    {
+      "id": "megaera",
+      "wikidata_id": "Q371545",
+      "category": "underworld",
+      "sources": [
+        "hades1"
+      ]
+    },
+    {
+      "id": "alecto",
+      "wikidata_id": "Q1643451",
+      "category": "underworld",
+      "sources": [
+        "hades1"
+      ]
+    },
+    {
+      "id": "tisiphone",
+      "wikidata_id": "Q3991817",
+      "category": "underworld",
+      "sources": [
+        "hades1"
+      ]
+    },
+    {
+      "id": "minos",
+      "wikidata_id": "Q23168",
+      "category": "underworld",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "rhadamanthus",
+      "wikidata_id": "Q193609",
+      "category": "underworld",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "aeacus",
+      "wikidata_id": "Q206187",
+      "category": "underworld",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "maia",
+      "wikidata_id": "Q205233",
+      "category": "deity",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "pan",
+      "wikidata_id": "Q132582",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "asclepius",
+      "wikidata_id": "Q83223",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "hebe",
+      "wikidata_id": "Q131125",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "iris",
+      "wikidata_id": "Q184570",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "nike",
+      "wikidata_id": "Q165023",
+      "category": "deity",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "eileithyia",
+      "wikidata_id": "Q94066",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "amphitrite",
+      "wikidata_id": "Q180222",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "triton",
+      "wikidata_id": "Q148030",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "nereus",
+      "wikidata_id": "Q189527",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "proteus",
+      "wikidata_id": "Q191481",
+      "category": "deity",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "thetis",
+      "wikidata_id": "Q184437",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "hades1"
+      ]
+    },
+    {
+      "id": "galatea",
+      "wikidata_id": "Q241070",
+      "category": "deity",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "calypso",
+      "wikidata_id": "Q48961",
+      "category": "deity",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "circe",
+      "wikidata_id": "Q187602",
+      "category": "deity",
+      "sources": [
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "ino",
+      "wikidata_id": "Q223690",
+      "category": "deity",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "aeolus",
+      "wikidata_id": "Q172549",
+      "category": "deity",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "boreas",
+      "wikidata_id": "Q109220",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "zephyrus",
+      "wikidata_id": "Q467515",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "notus",
+      "wikidata_id": "Q903273",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "echo",
+      "wikidata_id": "Q207368",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "daphne",
+      "wikidata_id": "Q194015",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "arethusa",
+      "wikidata_id": "Q643456",
+      "category": "deity",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "alpheus",
+      "wikidata_id": "Q911084",
+      "category": "deity",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "britomartis",
+      "wikidata_id": "Q831577",
+      "category": "deity",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "cyrene",
+      "wikidata_id": "Q393261",
+      "category": "deity",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "callisto",
+      "wikidata_id": "Q203673",
+      "category": "deity",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "taygete",
+      "wikidata_id": "Q112001",
+      "category": "deity",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "silenus",
+      "wikidata_id": "Q464091",
+      "category": "deity",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "harmonia",
+      "wikidata_id": "Q978079",
+      "category": "deity",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "phobos",
+      "wikidata_id": "Q105019",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "deimos",
+      "wikidata_id": "Q106240",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "moirai",
+      "wikidata_id": "Q180287",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "muses",
+      "wikidata_id": "Q66016",
+      "category": "deity",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "theseus",
+      "wikidata_id": "Q1320718",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "artemis",
+        "hades1"
+      ]
+    },
+    {
+      "id": "heracles",
+      "wikidata_id": "Q122248",
+      "category": "hero",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "odysseus",
+      "wikidata_id": "Q47231",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "achilles",
+      "wikidata_id": "Q41746",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "artemis",
+        "hades1"
+      ]
+    },
+    {
+      "id": "patroclus",
+      "wikidata_id": "Q186271",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "hades1"
+      ]
+    },
+    {
+      "id": "perseus",
+      "wikidata_id": "Q130832",
+      "category": "hero",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "jason",
+      "wikidata_id": "Q176758",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "bellerophon",
+      "wikidata_id": "Q189872",
+      "category": "hero",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "orpheus",
+      "wikidata_id": "Q174353",
+      "category": "hero",
+      "sources": [
+        "hermes",
+        "thesee",
+        "hades1"
+      ]
+    },
+    {
+      "id": "atalanta",
+      "wikidata_id": "Q190323",
+      "category": "hero",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "meleager",
+      "wikidata_id": "Q321541",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "hippomenes",
+      "wikidata_id": "Q1455747",
+      "category": "hero",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "orion",
+      "wikidata_id": "Q201261",
+      "category": "hero",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "actaeon",
+      "wikidata_id": "Q208531",
+      "category": "hero",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "cadmus",
+      "wikidata_id": "Q27613",
+      "category": "hero",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "peleus",
+      "wikidata_id": "Q178641",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "telamon",
+      "wikidata_id": "Q331327",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "pirithous",
+      "wikidata_id": "Q502156",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "iolaus",
+      "wikidata_id": "Q504076",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "castor",
+      "wikidata_id": "Q190103",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "hector",
+      "wikidata_id": "Q159666",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "aeneas",
+      "wikidata_id": "Q82732",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "ajax_telamon",
+      "wikidata_id": "Q172725",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "ajax_oileus",
+      "wikidata_id": "Q242319",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "diomedes",
+      "wikidata_id": "Q208256",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "agamemnon",
+      "wikidata_id": "Q128176",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "menelaus",
+      "wikidata_id": "Q171839",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "nestor",
+      "wikidata_id": "Q193267",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "philoctetes",
+      "wikidata_id": "Q212827",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "neoptolemus",
+      "wikidata_id": "Q322639",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "palamedes",
+      "wikidata_id": "Q252387",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "idomeneus",
+      "wikidata_id": "Q570434",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "penthesilea",
+      "wikidata_id": "Q379828",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "hippolyta",
+      "wikidata_id": "Q210303",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "antiope",
+      "wikidata_id": "Q580862",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "hippolytus",
+      "wikidata_id": "Q338201",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "oedipus",
+      "wikidata_id": "Q130890",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "antigone",
+      "wikidata_id": "Q131351",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "telemachus",
+      "wikidata_id": "Q192482",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "orestes",
+      "wikidata_id": "Q192407",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "electra",
+      "wikidata_id": "Q131651",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "iphigenia",
+      "wikidata_id": "Q192673",
+      "category": "hero",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "daedalus",
+      "wikidata_id": "Q134756",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "hades1"
+      ]
+    },
+    {
+      "id": "icarus",
+      "wikidata_id": "Q34041",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "hades2"
+      ]
+    },
+    {
+      "id": "medea",
+      "wikidata_id": "Q174278",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "hades2"
+      ]
+    },
+    {
+      "id": "ariadne",
+      "wikidata_id": "Q184874",
+      "category": "hero",
+      "sources": [
+        "thesee",
+        "hades1"
+      ]
+    },
+    {
+      "id": "psyche",
+      "wikidata_id": "Q843382",
+      "category": "hero",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "andromeda",
+      "wikidata_id": "Q161582",
+      "category": "hero",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "arcas",
+      "wikidata_id": "Q606422",
+      "category": "hero",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "pandora",
+      "wikidata_id": "Q131346",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "deucalion",
+      "wikidata_id": "Q207715",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "pyrrha",
+      "wikidata_id": "Q622809",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "io",
+      "wikidata_id": "Q179014",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "europa",
+      "wikidata_id": "Q165170",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "danae",
+      "wikidata_id": "Q190582",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "alcmene",
+      "wikidata_id": "Q190543",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "amphitryon",
+      "wikidata_id": "Q206214",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "eurystheus",
+      "wikidata_id": "Q212087",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "megara",
+      "wikidata_id": "Q929768",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "deianira",
+      "wikidata_id": "Q272000",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "semele",
+      "wikidata_id": "Q776139",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "phaethon",
+      "wikidata_id": "Q203480",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "narcissus",
+      "wikidata_id": "Q179256",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "arachne",
+      "wikidata_id": "Q190082",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "artemis",
+        "hades2"
+      ]
+    },
+    {
+      "id": "midas",
+      "wikidata_id": "Q308398",
+      "category": "mortal",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "sisyphus",
+      "wikidata_id": "Q102561",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "hades1"
+      ]
+    },
+    {
+      "id": "tantalus",
+      "wikidata_id": "Q182101",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "ixion",
+      "wikidata_id": "Q271891",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "niobe",
+      "wikidata_id": "Q213621",
+      "category": "mortal",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "endymion",
+      "wikidata_id": "Q272047",
+      "category": "mortal",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "tithonus",
+      "wikidata_id": "Q737306",
+      "category": "mortal",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "hyacinthus",
+      "wikidata_id": "Q207273",
+      "category": "mortal",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "coronis",
+      "wikidata_id": "Q725286",
+      "category": "mortal",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "marsyas",
+      "wikidata_id": "Q599737",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "eurydice",
+      "wikidata_id": "Q208588",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "hades1"
+      ]
+    },
+    {
+      "id": "aegeus",
+      "wikidata_id": "Q191725",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "aethra",
+      "wikidata_id": "Q11921121",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "pittheus",
+      "wikidata_id": "Q750580",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "pasiphae",
+      "wikidata_id": "Q203236",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "phaedra",
+      "wikidata_id": "Q212818",
+      "category": "mortal",
+      "sources": [
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "aeetes",
+      "wikidata_id": "Q241971",
+      "category": "mortal",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "pelias",
+      "wikidata_id": "Q182439",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "laius",
+      "wikidata_id": "Q463898",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "jocasta",
+      "wikidata_id": "Q131445",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "creon",
+      "wikidata_id": "Q732066",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "ismene",
+      "wikidata_id": "Q753902",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "eteocles",
+      "wikidata_id": "Q506550",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "polynices",
+      "wikidata_id": "Q334817",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "procrustes",
+      "wikidata_id": "Q271949",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "sciron",
+      "wikidata_id": "Q1469237",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "sinis",
+      "wikidata_id": "Q843335",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "periphetes",
+      "wikidata_id": "Q582161",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "cercyon",
+      "wikidata_id": "Q1349772",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "penelope",
+      "wikidata_id": "Q165769",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "laertes",
+      "wikidata_id": "Q748296",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "anticlea",
+      "wikidata_id": "Q576170",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "eurycleia",
+      "wikidata_id": "Q615201",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "eumaeus",
+      "wikidata_id": "Q1333846",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "eurymachus",
+      "wikidata_id": "Q61043403",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "elpenor",
+      "wikidata_id": "Q935433",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "nausicaa",
+      "wikidata_id": "Q135224",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "alcinous",
+      "wikidata_id": "Q496595",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "arete",
+      "wikidata_id": "Q3622209",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "helen",
+      "wikidata_id": "Q164061",
+      "category": "mortal",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "clytemnestra",
+      "wikidata_id": "Q131157",
+      "category": "mortal",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "paris",
+      "wikidata_id": "Q167646",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "priam",
+      "wikidata_id": "Q170473",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "hecuba",
+      "wikidata_id": "Q193433",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "andromache",
+      "wikidata_id": "Q19376",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "cassandra",
+      "wikidata_id": "Q170779",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "briseis",
+      "wikidata_id": "Q244318",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "calchas",
+      "wikidata_id": "Q725527",
+      "category": "mortal",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "tiresias",
+      "wikidata_id": "Q656881",
+      "category": "mortal",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "laocoon",
+      "wikidata_id": "Q22878",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "sinon",
+      "wikidata_id": "Q663792",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "chiron",
+      "wikidata_id": "Q183417",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1"
+      ]
+    },
+    {
+      "id": "cerberus",
+      "wikidata_id": "Q83496",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "minotaur",
+      "wikidata_id": "Q129866",
+      "category": "creature",
+      "sources": [
+        "thesee",
+        "hades1"
+      ]
+    },
+    {
+      "id": "polyphemus",
+      "wikidata_id": "Q193567",
+      "category": "creature",
+      "sources": [
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "medusa",
+      "wikidata_id": "Q160730",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "hades1"
+      ]
+    },
+    {
+      "id": "scylla",
+      "wikidata_id": "Q193115",
+      "category": "creature",
+      "sources": [
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "charybdis",
+      "wikidata_id": "Q192082",
+      "category": "creature",
+      "sources": [
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "typhon",
+      "wikidata_id": "Q180237",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "hades2"
+      ]
+    },
+    {
+      "id": "echidna",
+      "wikidata_id": "Q185670",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "thesee"
+      ]
+    },
+    {
+      "id": "python",
+      "wikidata_id": "Q15721",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "argus_panoptes",
+      "wikidata_id": "Q189821",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "pegasus",
+      "wikidata_id": "Q162797",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "chimera",
+      "wikidata_id": "Q182790",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "sphinx",
+      "wikidata_id": "Q151480",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "lernaean_hydra",
+      "wikidata_id": "Q170379",
+      "category": "creature",
+      "sources": [
+        "thesee",
+        "hades1"
+      ]
+    },
+    {
+      "id": "nemean_lion",
+      "wikidata_id": "Q199438",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "erymanthian_boar",
+      "wikidata_id": "Q334456",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "ceryneian_hind",
+      "wikidata_id": "Q466882",
+      "category": "creature",
+      "sources": [
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "calydonian_boar",
+      "wikidata_id": "Q654379",
+      "category": "creature",
+      "sources": [
+        "artemis"
+      ]
+    },
+    {
+      "id": "crommyonian_sow",
+      "wikidata_id": "Q1751992",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "geryon",
+      "wikidata_id": "Q86805",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "argos_dog",
+      "wikidata_id": "Q519334",
+      "category": "creature",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "sirens",
+      "wikidata_id": "Q150986",
+      "category": "creature",
+      "sources": [
+        "ulysse",
+        "hades2"
+      ]
+    },
+    {
+      "id": "cyclopes",
+      "wikidata_id": "Q128430",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "hecatoncheires",
+      "wikidata_id": "Q175255",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "harpies",
+      "wikidata_id": "Q181360",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ]
+    },
+    {
+      "id": "gorgons",
+      "wikidata_id": "Q102059",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "graeae",
+      "wikidata_id": "Q257768",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "deino",
+      "wikidata_id": "Q106468569",
+      "category": "creature",
+      "sources": [
+        "hermes"
+      ]
+    },
+    {
+      "id": "centaurs",
+      "wikidata_id": "Q83203",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "satyrs",
+      "wikidata_id": "Q163709",
+      "category": "creature",
+      "sources": [
+        "hermes",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "amazons",
+      "wikidata_id": "Q134154",
+      "category": "group_place",
+      "sources": [
+        "thesee",
+        "ulysse",
+        "artemis"
+      ]
+    },
+    {
+      "id": "argonauts",
+      "wikidata_id": "Q165510",
+      "category": "group_place",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "lapiths",
+      "wikidata_id": "Q334794",
+      "category": "group_place",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "lotus_eaters",
+      "wikidata_id": "Q596552",
+      "category": "group_place",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "laestrygonians",
+      "wikidata_id": "Q743931",
+      "category": "group_place",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "phaeacians",
+      "wikidata_id": "Q128693",
+      "category": "group_place",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "pleiades",
+      "wikidata_id": "Q922942",
+      "category": "group_place",
+      "sources": [
+        "hermes",
+        "artemis"
+      ]
+    },
+    {
+      "id": "olympus",
+      "wikidata_id": "Q80344",
+      "category": "group_place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "elysium",
+      "wikidata_id": "Q157128",
+      "category": "group_place",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "asphodel_meadows",
+      "wikidata_id": "Q737177",
+      "category": "group_place",
+      "sources": [
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "sarpedon",
+      "wikidata_id": "Q762520",
+      "category": "hero",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "antinous",
+      "wikidata_id": "Q579000",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "olympians",
+      "wikidata_id": "Q101609",
+      "category": "group_place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis",
+        "hades1",
+        "hades2"
+      ]
+    },
+    {
+      "id": "underworld_realm",
+      "wikidata_id": "Q1521549",
+      "category": "group_place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades1",
+        "hades2"
+      ]
+    }
+  ]
+}

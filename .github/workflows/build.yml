@@ -1,0 +1,71 @@
+name: Build & Release Kindle Dictionaries
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Cache kindling-cli binary
+        uses: actions/cache@v4
+        with:
+          path: .cache/bin
+          key: kindling-cli-v0.46.2-${{ runner.os }}-${{ runner.arch }}
+
+      - name: Validate structured data
+        run: python3 scripts/validate_data.py
+
+      - name: Build French and English Kindle dictionaries
+        run: python3 scripts/build_dict.py --lang all
+
+      - name: Run automated test suite
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Upload compiled .mobi dictionaries
+        uses: actions/upload-artifact@v4
+        with:
+          name: kindle-dictionaries
+          path: |
+            dist/greek-mythology-fr.mobi
+            dist/greek-mythology-en.mobi
+          if-no-files-found: error
+
+  release:
+    needs: build-and-test
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download compiled .mobi dictionaries
+        uses: actions/download-artifact@v4
+        with:
+          name: kindle-dictionaries
+          path: dist
+
+      - name: Publish .mobi dictionaries to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/greek-mythology-fr.mobi dist/greek-mythology-en.mobi --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/greek-mythology-fr.mobi dist/greek-mythology-en.mobi --generate-notes
+          fi

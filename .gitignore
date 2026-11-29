@@ -1,0 +1,13 @@
+# Local caches and downloaded binaries
+.cache/
+
+# Generated dictionary build artifacts
+build/
+dist/
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.unittest/

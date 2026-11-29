@@ -1,0 +1,41 @@
+CC0 1.0 Universal — Public Domain Dedication (Data & Compiled Dictionaries)
+
+Statement of Purpose
+====================
+
+All structured dictionary datasets under `data/` (`data/catalog.json` and
+`data/locales/*.json`) and all compiled dictionary files (`.mobi`, `.opf`,
+`.xhtml`) produced from them are dedicated to the public domain under the
+Creative Commons CC0 1.0 Universal Public Domain Dedication.
+
+Nominal identifiers, multilingual labels, and genealogical relationships are
+grounded in Wikidata (https://www.wikidata.org/, CC0 1.0) and ancient Greek
+mythological tradition in the public domain. Entry summaries and factual video
+game comparison notes are original newcomer-oriented syntheses dedicated to the
+public domain under CC0 1.0.
+
+Trademarks and copyrighted works referenced for factual comparison—including
+"Le Feuilleton d'Hermès", "Le Feuilleton de Thésée", "Le Feuilleton d'Ulysse",
+and "Le Feuilleton d'Artémis" (Murielle Szac / Bayard Jeunesse), "Hades" and
+"Hades II" (Supergiant Games), and "Kindle" (Amazon)—remain the property of
+their respective owners. No text, artwork, or proprietary asset from those works
+is reproduced here, and this project is neither affiliated with nor endorsed by
+their rights holders.
+
+Legal Code Summary (CC0 1.0 Universal)
+======================================
+
+To the extent possible under law, the authors and contributors have waived all
+copyright and related or neighboring rights to the structured dictionary data
+and compiled dictionary files in this repository. You may copy, modify,
+distribute, and use the data and compiled dictionaries, even for commercial
+purposes, all without asking permission.
+
+In no way are the patent or trademark rights of any person affected by CC0, nor
+are the rights that other persons may have in the work or in how the work is
+used, such as publicity or privacy rights. Unless expressly stated otherwise,
+the authors make no warranties about the work, and disclaim liability for all
+uses of the work, to the fullest extent permitted by applicable law.
+
+Full Canonical Legal Code:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
