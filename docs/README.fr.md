@@ -10,17 +10,17 @@ Initialement créé pour accompagner la lecture en famille de la tétralogie de 
 
 ## ✨ Ce que contient le dictionnaire
 
-* **Plus de 250 figures, créatures et lieux mythologiques** couvrant les divinités primordiales, les Titans, les Olympiens, les Enfers, *L'Iliade*, *L'Odyssée*, les cycles crétois, athénien et thébain, les Argonautes, l'intégralité des quatre *Feuilletons* de Murielle Szac ainsi que le casting mythologique d'*Hadès* et *Hadès II*.
+* **Plus de 360 entrées de mythologie grecque (dont 83 lieux géographiques réels)** couvrant les divinités primordiales, les Titans, les Olympiens, les Enfers, *L'Iliade*, *L'Odyssée*, les cycles crétois, athénien et thébain, les Argonautes, les cités antiques, montagnes sacrées, îles et régions des quatre *Feuilletons* de Murielle Szac ainsi que le casting mythologique d'*Hadès* et *Hadès II*.
 * **Format pensé pour la fenêtre popup du Kindle :** lecture rapide en quelques secondes dans un registre clair pour néophytes (adultes comme plus jeunes lecteurs), sans ton infantilisant et sans divulgâcher inutilement le dénouement des quêtes :
-  * **Catégorie et domaine/attributs** (Olympien, Titan, Héros, Créature mythique…),
-  * **Filiation directe**,
+  * **Catégorie et domaine/attributs** (Olympien, Titan, Héros, Créature mythique, Lieu géographique…),
+  * **Filiation directe** pour les personnages, ou **repère géographique (`Localisation :`)** + **mini-carte de situation e-ink** (`GIF89a` sans perte 8 niveaux de gris `720×480 px`, ajustée automatiquement par le Kindle dans le popup comme en pleine largeur 300 PPI en mode livre, à cadrage automatique Mer Égée / Méditerranée orientale) pour les lieux réels,
   * **Résumé synthétique** (2 à 3 phrases),
-  * **Encart conditionnel « Dans Hadès » / « In Hades »** dès que le personnage apparaît dans *Hadès* ou *Hadès II* (rôle dans la Maison d'Hadès, aux Croisées ou sur l'Olympe, et différences notables avec le mythe antique).
+  * **Encart conditionnel « Dans Hadès » / « In Hades »** dès que la figure ou région apparaît dans *Hadès* ou *Hadès II* (rôle dans la Maison d'Hadès, aux Croisées, en Thessalie ou sur l'Olympe, et différences notables avec le mythe antique).
 * **Optimisations natives de recherche sur Kindle (FR & EN) :**
-  * **Élisions françaises automatiques** (`d'Hermès`, `l'Olympe`, `qu'Ulysse`, `d'Artémis`, compatibles avec les apostrophes droites `'` comme typographiques `’`),
-  * **Possessifs anglais automatiques** (`Hermes'`, `Hermes's`, `Odysseus'`, `Achilles'`),
-  * **Ligatures, diacritiques et variantes gréco-romaines** (`Œdipe` / `Oedipe`, `Héraclès` / `Hercule`, `Ulysse` / `Odysseus`, `Mélinoé` / `Melinoe`, `Minotaure` / `Astérion`),
-  * **Fiches multi-sens numérotées (`1.`, `2.`)** pour les homonymes mythologiques (`Hippolyte` reine des Amazones et `Hippolyte` fils de Thésée en FR ; `Ajax` le Grand et `Ajax` le Petit en FR et EN).
+  * **Élisions françaises automatiques** (`d'Hermès`, `l'Olympe`, `qu'Ulysse`, `d'Artémis`, `d'Épidaure`, compatibles avec les apostrophes droites `'` comme typographiques `’`),
+  * **Possessifs anglais automatiques** (`Hermes'`, `Hermes's`, `Odysseus'`, `Achilles'`, `Athens'`),
+  * **Ligatures, diacritiques et variantes gréco-romaines** (`Œdipe` / `Oedipe`, `Héraclès` / `Hercule`, `Ulysse` / `Odysseus`, `Mélinoé` / `Melinoe`, `Minotaure` / `Astérion`, `Troie` / `Ilion`, `Sparte` / `Lacédémone`),
+  * **Fiches multi-sens numérotées (`1.`, `2.`)** pour les homonymes mythologiques (`Ajax`, `Talos`, `Nausithoos`, `Ménécée`, `Ida`, `Argos` ; ainsi que `Hippolyte` et `Taygète` en FR, `Megara` en EN).
 
 ---
 
@@ -51,7 +51,7 @@ Aucun paquet Python tiers n'est requis : toute la chaîne repose sur la **biblio
 # 1. Valider catalog.json et toutes les locales complètes (FR & EN)
 python3 scripts/validate_data.py
 
-# 2. Compiler dist/greek-mythology-fr.mobi et dist/greek-mythology-en.mobi
+# 2. Compiler dist/greek-mythology-fr.mobi et dist/greek-mythology-en.mobi (options --map-size WxH ou --no-maps)
 python3 scripts/build_dict.py --lang all
 
 # 3. Exécuter la suite de tests unitaires et de simulation de recherche hors-ligne
@@ -84,6 +84,7 @@ En complément de la suite de tests automatisés (`tests/test_dictionary.py` : s
 | **Homonymes fusionnés multi-sens (`1.`, `2.`)** | `Hippolyte` (2 sens en FR) & `Ajax` (2 sens dans *The Iliad*, EN) | ✅ Validé |
 | **Possessifs anglais (`'s` / `-s'`)** | `Achilles'` (*The Iliad*, EN) | ✅ Validé |
 | **Encart conditionnel *Hadès* & mémoire par langue** | Fiches avec/sans *Dans Hadès* / *In Hades* ; bascule automatique `fr` ↔ `en` selon la langue du livre | ✅ Validé |
+| **Lieux géographiques & mini-cartes GIF e-ink** | Ligne `Localisation :` + rendu des mini-cartes `GIF89a` `720×480` sur Kindle Voyage physique (plafond optimal dans le popup et 100 % largeur en vue livre) | ✅ Validé |
 
 ---
 
@@ -98,7 +99,7 @@ Ajouter une nouvelle langue (par exemple l'espagnol `es`, l'italien `it`, l'alle
    Cette commande interroge l'API SPARQL de Wikidata par lots bornés et génère `data/locales/es.json` (`"complete": false`) pré-rempli avec les vedettes localisées officielles, les alias `skos:altLabel` assainis et les noms traduits des parents.
 
 2. **Traduire progressivement et tester très tôt la compilation `.mobi` :**
-   Éditez `data/locales/es.json` (libellés `metadata`, `epithet`, `lineage`, `summary`, ainsi que `hades_note` pour les entrées dont `sources` contient `hades1` ou `hades2`). Dès qu'**au moins 1 fiche** possède un `summary` non vide, vous pouvez valider et compiler un `.mobi` testable :
+   Éditez `data/locales/es.json` (libellés `metadata`, `epithet`, `lineage`, `location` pour les entrées `place`, `summary`, ainsi que `hades_note` pour les entrées dont `sources` contient `hades1` ou `hades2`). Dès qu'**au moins 1 fiche** possède un `summary` non vide, vous pouvez valider et compiler un `.mobi` testable :
    ```bash
    python3 scripts/validate_data.py --lang es --allow-incomplete
    python3 scripts/build_dict.py --lang es --allow-incomplete
@@ -119,6 +120,6 @@ Ajouter une nouvelle langue (par exemple l'espagnol `es`, l'italien `it`, l'alle
 * **Code et scripts de build (`scripts/`, `tests/`, `.github/`) :** Sous [**licence MIT**](../LICENSE).
 * **Données structurées et dictionnaires compilés (`data/`, fichiers `.mobi`) :** Dédiés au domaine public sous [**CC0 1.0 Universal**](../LICENSE-DATA).
 * **Provenance et méthodologie :**
-  * Les identifiants d'entités (`QID`), vedettes multilingues, variantes orthographiques et liens généalogiques s'appuient sur [**Wikidata**](https://www.wikidata.org/) (`CC0 1.0`) et sur les sources antiques du domaine public (Hésiode, Homère, Pseudo-Apollodore, Ovide).
+  * Les identifiants d'entités (`QID`), vedettes multilingues, variantes orthographiques, liens généalogiques et coordonnées géographiques s'appuient sur [**Wikidata**](https://www.wikidata.org/) (`CC0 1.0`) et sur les sources antiques du domaine public (Hésiode, Homère, Pseudo-Apollodore, Ovide). Les polygones côtiers des mini-cartes e-ink (`data/map_coastlines.json`) sont simplifiés à partir de [**Natural Earth 1:10m**](https://www.naturalearthdata.com/) (Domaine Public).
   * Les résumés et les notes factuelles de comparaison *Hadès* / *Hadès II* sont des synthèses originales concises rédigées avec assistance IA à partir de faits mythologiques et vidéoludiques vérifiés, relues et validées par programme sans copie de texte issu des ouvrages Bayard Jeunesse, de Wikipédia (`CC BY-SA`), du Codex interne des jeux ou de wikis communautaires sous licence `CC BY-NC-SA`.
   * Projet indépendant non affilié : *Le Feuilleton d'Hermès / de Thésée / d'Ulysse / d'Artémis* (Murielle Szac, Bayard Jeunesse), *Hades* / *Hades II* (Supergiant Games) et *Kindle* (Amazon) sont des marques ou œuvres appartenant à leurs titulaires respectifs.

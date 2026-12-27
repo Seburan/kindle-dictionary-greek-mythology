@@ -5,9 +5,12 @@ from __future__ import annotations
 
 import copy
 import hashlib
+import io
 import json
+import math
 from pathlib import Path
 import re
+import struct
 import subprocess
 import sys
 import tempfile
@@ -22,6 +25,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import bootstrap_locale  # noqa: E402
 import build_dict  # noqa: E402
+import render_map  # noqa: E402
 import validate_data  # noqa: E402
 
 LOOKUP_POS_RE = re.compile(r"\bat text position (\d+)\s*$")
@@ -90,7 +94,171 @@ class TestKindleWeightAndValidation(unittest.TestCase):
 
         catalog = validate_data.load_json(validate_data.DEFAULT_CATALOG_PATH)
         count = len(catalog["entries"])
-        self.assertGreaterEqual(count, validate_data.MIN_CATALOG_ENTRIES)
+        self.assertGreaterEqual(count, 360)
+        place_count = sum(1 for e in catalog["entries"] if e["category"] == "place")
+        self.assertGreaterEqual(place_count, 80)
+
+    def test_place_schema_coords_and_location_validation(self) -> None:
+        base_meta = validate_data.load_json(validate_data.DEFAULT_LOCALES_DIR / "fr.json")["metadata"]
+        # 1. Missing coords on 'place', out-of-bounds coords, and coords on non-place are rejected.
+        bad_cat = {
+            "entries": [
+                {"id": "delphi", "wikidata_id": "Q75459", "category": "place", "sources": ["thesee"]},
+                {
+                    "id": "far_place",
+                    "wikidata_id": "Q1234567",
+                    "category": "place",
+                    "coords": [5.0, 90.0],
+                    "sources": ["thesee"],
+                },
+                {
+                    "id": "nan_place",
+                    "wikidata_id": "Q1234568",
+                    "category": "place",
+                    "coords": [math.nan, 23.0],
+                    "sources": ["thesee"],
+                },
+                {
+                    "id": "bool_place",
+                    "wikidata_id": "Q1234569",
+                    "category": "place",
+                    "coords": [True, 23.0],
+                    "sources": ["thesee"],
+                },
+                {
+                    "id": "zeus",
+                    "wikidata_id": "Q34201",
+                    "category": "olympian",
+                    "coords": [38.0, 23.0],
+                    "sources": ["hermes"],
+                },
+            ]
+        }
+        cat_errs = validate_data.validate_catalog_data(bad_cat, min_entries=1)
+        self.assertTrue(any("delphi" in e and "coords" in e for e in cat_errs), msg=str(cat_errs))
+        self.assertTrue(any("far_place" in e and "outside" in e for e in cat_errs), msg=str(cat_errs))
+        self.assertTrue(any("nan_place" in e and "outside" in e for e in cat_errs), msg=str(cat_errs))
+        self.assertTrue(any("bool_place" in e and "coords" in e for e in cat_errs), msg=str(cat_errs))
+        self.assertTrue(any("zeus" in e and "only allowed" in e for e in cat_errs), msg=str(cat_errs))
+
+        # 2. Missing location on complete 'place' & non-empty location on non-'place' (even drafts!) are rejected.
+        good_cat = {
+            "entries": [
+                {
+                    "id": "delphi",
+                    "wikidata_id": "Q75459",
+                    "category": "place",
+                    "coords": [38.48, 22.50],
+                    "sources": ["thesee"],
+                },
+                {"id": "connidas", "wikidata_id": "Q16330640", "category": "mortal", "sources": ["thesee"]},
+            ]
+        }
+        bad_loc = {
+            "language": "fr",
+            "complete": True,
+            "metadata": base_meta,
+            "entries": {
+                "delphi": {
+                    "headword": "Delphes",
+                    "aliases": [],
+                    "epithet": "Sanctuaire d'Apollon",
+                    "lineage": "",
+                    "location": "",
+                    "summary": "Sanctuaire prophétique.",
+                    "hades_note": None,
+                },
+                "connidas": {
+                    "headword": "Connidas",
+                    "aliases": [],
+                    "epithet": "Précepteur",
+                    "lineage": "",
+                    "location": "Trézène",
+                    "summary": "Précepteur de Thésée.",
+                    "hades_note": None,
+                },
+            },
+        }
+        loc_errs = validate_data.validate_locale_data(good_cat, bad_loc, locale_name="test_places.json")
+        self.assertTrue(any("delphi].location" in e for e in loc_errs), msg=str(loc_errs))
+        self.assertTrue(any("connidas].location" in e for e in loc_errs), msg=str(loc_errs))
+
+        # Draft (--allow-incomplete): empty summary with populated location is rejected for both place & non-place.
+        draft_loc = copy.deepcopy(bad_loc)
+        draft_loc["complete"] = False
+        draft_loc["entries"]["delphi"]["summary"] = ""
+        draft_loc["entries"]["delphi"]["location"] = "Phocide"
+        draft_loc["entries"]["connidas"]["summary"] = ""
+        draft_errs = validate_data.validate_locale_data(
+            good_cat, draft_loc, locale_name="draft.json", allow_incomplete=True
+        )
+        self.assertTrue(any("delphi].location" in e for e in draft_errs), msg=str(draft_errs))
+        self.assertTrue(any("connidas].location" in e for e in draft_errs), msg=str(draft_errs))
+
+    def test_wikidata_api_error_payload_and_deprecated_claims_handled(self) -> None:
+        # 1. HTTP-200 MediaWiki {"error": ...} must raise RuntimeError rather than silently returning {}.
+        err_bytes = json.dumps({"error": {"code": "badvalue", "info": "invalid ids"}}).encode("utf-8")
+
+        class _FakeResp(io.BytesIO):
+            def __enter__(self) -> "_FakeResp":
+                return self
+
+            def __exit__(self, *_: object) -> None:
+                return None
+
+        with mock.patch.object(
+            bootstrap_locale.urllib.request, "urlopen", return_value=_FakeResp(err_bytes)
+        ):
+            with self.assertRaisesRegex(RuntimeError, "Wikidata API error"):
+                bootstrap_locale.fetch_wikidata_entities(["Q75459"], max_retries=1)
+
+        # 2. Deprecated P31 & P625 claims are ignored by verify_catalog_against_wikidata().
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            cat_file = tpath / "catalog.json"
+            loc_dir = tpath / "locales"
+            loc_dir.mkdir()
+            cat_file.write_text(
+                json.dumps(
+                    {
+                        "entries": [
+                            {
+                                "id": "delphi",
+                                "wikidata_id": "Q75459",
+                                "category": "place",
+                                "coords": [38.48, 22.50],
+                                "sources": ["thesee"],
+                            }
+                        ]
+                    }
+                ),
+                encoding="utf-8",
+            )
+            fake_entities = {
+                "Q75459": {
+                    "id": "Q75459",
+                    "labels": {"fr": {"value": "Delphes"}, "en": {"value": "Delphi"}},
+                    "descriptions": {"en": {"value": "ancient sanctuary in Greece"}},
+                    "claims": {
+                        "P625": [
+                            {
+                                "rank": "deprecated",
+                                "mainsnak": {
+                                    "snaktype": "value",
+                                    "datavalue": {"value": {"latitude": 38.48, "longitude": 22.50}},
+                                },
+                            }
+                        ]
+                    },
+                }
+            }
+            with mock.patch.object(
+                bootstrap_locale, "validate_catalog_data", return_value=[]
+            ), mock.patch.object(
+                bootstrap_locale, "fetch_wikidata_entities", return_value=(fake_entities, {})
+            ):
+                errs = bootstrap_locale.verify_catalog_against_wikidata(cat_file, loc_dir)
+            self.assertTrue(any("P625=False" in e for e in errs), msg=str(errs))
 
     def test_explicit_alias_foreign_collision_rejected(self) -> None:
         cat = {
@@ -461,9 +629,131 @@ class TestBuilderInflectionsXmlAndAssets(unittest.TestCase):
         self.assertEqual(len(en_by_hw["Hippolyta"].senses), 1)
         self.assertEqual(len(en_by_hw["Hippolytus"].senses), 1)
 
-        # Ajax merged in BOTH FR and EN!
+        # Ajax, Talos, Nausithous, Menoeceus, and Mount Ida merged in BOTH FR and EN!
         self.assertEqual(len(fr_by_hw["Ajax"].senses), 2)
         self.assertEqual(len(en_by_hw["Ajax"].senses), 2)
+        self.assertEqual(len(fr_by_hw["Talos"].senses), 2)
+        self.assertEqual(len(en_by_hw["Talos"].senses), 2)
+        self.assertEqual(len(fr_by_hw["Nausithoos"].senses), 2)
+        self.assertEqual(len(en_by_hw["Nausithous"].senses), 2)
+        self.assertEqual(len(fr_by_hw["Ménécée"].senses), 2)
+        self.assertEqual(len(en_by_hw["Menoeceus"].senses), 2)
+        self.assertEqual(len(fr_by_hw["Ida"].senses), 2)
+        self.assertEqual(len(en_by_hw["Mount Ida"].senses), 2)
+
+        # Asymmetric place homonyms: Argos (3 FR / 2 EN), Taygète (2 FR / distinct EN), Megara (distinct FR / 2 EN).
+        self.assertEqual(len(fr_by_hw["Argos"].senses), 3)
+        self.assertEqual(len(en_by_hw["Argos"].senses), 2)
+        self.assertEqual(len(fr_by_hw["Taygète"].senses), 2)
+        self.assertEqual(len(en_by_hw["Taygete"].senses), 1)
+        self.assertEqual(len(en_by_hw["Mount Taygetus"].senses), 1)
+        self.assertEqual(len(fr_by_hw["Mégara"].senses), 1)
+        self.assertEqual(len(fr_by_hw["Mégare"].senses), 1)
+        self.assertEqual(len(en_by_hw["Megara"].senses), 2)
+
+    def test_render_map_gif_determinism_frames_and_pin(self) -> None:
+        self.assertEqual(render_map.choose_map_frame(38.48, 22.50)[0], "aegean")
+        self.assertEqual(render_map.choose_map_frame(37.57, 14.27)[0], "mediterranean")
+        self.assertEqual(render_map.choose_map_frame(42.27, 42.00)[0], "mediterranean")
+
+        self.assertEqual((render_map.MAP_WIDTH, render_map.MAP_HEIGHT), (720, 480))
+        self.assertEqual(build_dict.parse_map_size("720x480"), (720, 480))
+        self.assertEqual(build_dict.parse_map_size("480X320"), (480, 320))
+        with self.assertRaises(ValueError):
+            build_dict.parse_map_size("invalid")
+        with self.assertRaises(ValueError):
+            build_dict.parse_map_size("2000x1500")
+        with self.assertRaises(ValueError):
+            build_dict.parse_map_size("160x768")
+        with self.assertRaises(ValueError):
+            build_dict.parse_map_size("1024x120")
+
+        # Defensive encode_grayscale_gif edge cases (bad dims, 1x1, non-palette gray mapping).
+        with self.assertRaises(ValueError):
+            render_map.encode_grayscale_gif(bytearray(), 0, 0)
+        with self.assertRaises(ValueError):
+            render_map.encode_grayscale_gif(bytearray([0, 0]), -1, -2)
+        one_px = render_map.encode_grayscale_gif(bytearray([123]), 1, 1)
+        self.assertEqual(render_map.decode_grayscale_gif(one_px)[:2], (1, 1))
+
+        # Every catalog place pin stays strictly inside the canvas across accepted aspect ratios (1:1 to 2:1).
+        catalog = validate_data.load_json(validate_data.DEFAULT_CATALOG_PATH)
+        places = [e for e in catalog["entries"] if e["category"] == "place"]
+        for w_chk, h_chk in ((720, 480), (480, 480), (800, 400)):
+            for pl in places:
+                lat, lon = pl["coords"]
+                _, fr_chk = render_map.choose_map_frame(lat, lon, width=w_chk, height=h_chk)
+                px_chk, py_chk = render_map.project_point(lat, lon, fr_chk, width=w_chk, height=h_chk)
+                self.assertTrue(
+                    0 <= px_chk < w_chk and 0 <= py_chk < h_chk,
+                    msg=f"{pl['id']} projected out of bounds ({px_chk:.1f}, {py_chk:.1f}) for {w_chk}x{h_chk}",
+                )
+
+        gif1 = render_map.render_place_map_gif(38.48, 22.50, lang="fr")
+        gif2 = render_map.render_place_map_gif(38.48, 22.50, lang="fr")
+        self.assertEqual(gif1, gif2)
+        self.assertTrue(gif1.startswith(b"GIF89a"))
+        self.assertTrue(gif1.endswith(b"\x3B"))
+
+        # Verify Logical Screen Descriptor dimensions & lossless LZW round-trip pin pixel.
+        w, h = struct.unpack_from("<HH", gif1, 6)
+        self.assertEqual((w, h), (720, 480))
+        dw, dh, pixels = render_map.decode_grayscale_gif(gif1)
+        self.assertEqual((dw, dh), (720, 480))
+        self.assertEqual(len(pixels), w * h)
+
+        _, frame = render_map.choose_map_frame(38.48, 22.50, width=w, height=h)
+        px, py = render_map.project_point(38.48, 22.50, frame, width=w, height=h)
+        px_i, py_i = int(round(px)), int(round(py))
+        self.assertEqual(pixels[py_i * w + px_i], render_map.COLOR_PIN)
+
+        # Custom resolution rendering also produces valid GIF89a with exact target pin.
+        small_gif = render_map.render_place_map_gif(37.57, 14.27, lang="en", width=360, height=240)
+        sw, sh, spixels = render_map.decode_grayscale_gif(small_gif)
+        self.assertEqual((sw, sh), (360, 240))
+        _, sframe = render_map.choose_map_frame(37.57, 14.27, width=360, height=240)
+        spx, spy = render_map.project_point(37.57, 14.27, sframe, width=360, height=240)
+        self.assertEqual(spixels[int(round(spy)) * sw + int(round(spx))], render_map.COLOR_PIN)
+
+    def test_map_manifest_xhtml_and_no_maps_toggle(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            build_dir = tpath / "build"
+            dist_dir = tpath / "dist"
+            opf_path, _, grouped, _ = build_dict.build_language_dictionary(
+                "fr",
+                build_dir=build_dir,
+                dist_dir=dist_dir,
+                opf_only=True,
+                include_maps=True,
+            )
+            maps_dir = build_dir / "fr" / "maps"
+            expected_maps = sum(1 for g in grouped for s in g.senses if s.category == "place")
+            self.assertEqual(len(list(maps_dir.glob("*.gif"))), expected_maps)
+            opf_text = opf_path.read_text(encoding="utf-8")
+            xhtml_text = (build_dir / "fr" / "entries.xhtml").read_text(encoding="utf-8")
+            self.assertEqual(opf_text.count('media-type="image/gif"'), expected_maps)
+            self.assertIn('href="maps/delphi.gif"', opf_text)
+            self.assertIn('<img src="maps/delphi.gif" alt="Delphes"/>', xhtml_text)
+            self.assertNotIn('width="', xhtml_text)
+            self.assertNotIn('height="', xhtml_text)
+            self.assertIn("<b>Localisation :</b>", xhtml_text)
+
+            # Pre-seed stale .png file to confirm stale cleanup removes both .png and .gif files.
+            (maps_dir / "stale_legacy.png").write_bytes(b"stale")
+            # Rebuild in-place with include_maps=False: stale GIFs/PNGs cleaned & zero <img> emitted.
+            opf_path2, _, _, _ = build_dict.build_language_dictionary(
+                "fr",
+                build_dir=build_dir,
+                dist_dir=dist_dir,
+                opf_only=True,
+                include_maps=False,
+            )
+            self.assertEqual(list(maps_dir.glob("*")), [])
+            self.assertEqual(opf_path2.read_text(encoding="utf-8").count('media-type="image/gif"'), 0)
+            xhtml_no_maps = (build_dir / "fr" / "entries.xhtml").read_text(encoding="utf-8")
+            self.assertNotIn("<img ", xhtml_no_maps)
+            self.assertIn("<b>Localisation :</b>", xhtml_no_maps)
 
     def test_kindling_assets_and_atomic_hash_mismatch_cleanup(self) -> None:
         expected_platforms = {
@@ -697,7 +987,61 @@ class TestEndToEndMobiBuildAndLookup(unittest.TestCase):
         )
         self.assertLookupResolves(self.fr_mobi, "Hippolyte")
 
+        # Phase 1 Theseus characters, peoples, elisions & merged homonyms
+        self.assertSameLookupTarget(self.fr_mobi, "Pholos", "Pholus")
+        self.assertLookupResolves(self.fr_mobi, "Connidas")
+        self.assertSameLookupTarget(self.fr_mobi, "Erginos", "d'Erginos", "Erginus")
+        self.assertSameLookupTarget(self.fr_mobi, "Minyens", "Minyen")
+        self.assertSameLookupTarget(self.fr_mobi, "Pythie", "Oracle de Delphes")
+        self.assertSameLookupTarget(self.fr_mobi, "Augias", "d'Augias")
+        self.assertSameLookupTarget(self.fr_mobi, "Abdéros", "d'Abdéros", "Abderus")
+        self.assertSameLookupTarget(self.fr_mobi, "Hécalé", "d'Hécalé", "Hecale")
+        self.assertSameLookupTarget(self.fr_mobi, "Androgée", "d'Androgée", "Androgeus")
+        self.assertSameLookupTarget(self.fr_mobi, "Nausithoos", "Nausithous")
+        self.assertSameLookupTarget(self.fr_mobi, "Talos", "Perdix", "Géant de bronze")
+        self.assertSameLookupTarget(self.fr_mobi, "Léipéphilé", "Leipephile")
+        self.assertSameLookupTarget(self.fr_mobi, "Cocalos", "Cocalus")
+        self.assertSameLookupTarget(self.fr_mobi, "Ménécée", "Menoeceus")
+        self.assertSameLookupTarget(self.fr_mobi, "Hémon", "d'Hémon", "Haemon")
+        self.assertSameLookupTarget(self.fr_mobi, "Naubolos", "Naubolus")
+        self.assertSameLookupTarget(self.fr_mobi, "Périboée", "Periboea", "Péribée")
+        self.assertSameLookupTarget(self.fr_mobi, "Polybe", "Polybus")
+        self.assertSameLookupTarget(self.fr_mobi, "Adraste", "d'Adraste", "Adrastus")
+
+        # Phase 1 geographic places (requested + anticipated classical atlas)
+        self.assertSameLookupTarget(self.fr_mobi, "Delphes", "Delphi")
+        self.assertSameLookupTarget(self.fr_mobi, "Thèbes", "Thebes")
+        self.assertSameLookupTarget(self.fr_mobi, "Mycènes", "Mycenae")
+        self.assertSameLookupTarget(self.fr_mobi, "Érymanthe", "d'Érymanthe", "Mont Érymanthe")
+        self.assertSameLookupTarget(self.fr_mobi, "Cérynie", "Mont Cérynie")
+        self.assertSameLookupTarget(self.fr_mobi, "Stymphale", "Lac Stymphale")
+        self.assertLookupResolves(self.fr_mobi, "Thrace")
+        self.assertSameLookupTarget(self.fr_mobi, "Trézène", "Troezen")
+        self.assertSameLookupTarget(self.fr_mobi, "Athènes", "d'Athènes", "Acropole")
+        self.assertSameLookupTarget(self.fr_mobi, "Épidaure", "d'Épidaure", "Epidaurus")
+        self.assertSameLookupTarget(self.fr_mobi, "Crommyon", "Krommyon")
+        self.assertLookupResolves(self.fr_mobi, "Marathon")
+        self.assertLookupResolves(self.fr_mobi, "Naxos")
+        self.assertSameLookupTarget(self.fr_mobi, "Délos", "Delos", "Ortygie")
+        self.assertSameLookupTarget(self.fr_mobi, "Corinthe", "Isthme de Corinthe")
+        self.assertSameLookupTarget(self.fr_mobi, "Phicion", "Mont Phicion", "Phikion")
+        self.assertSameLookupTarget(self.fr_mobi, "Argos", "Argos Panoptès", "Cité d'Argos")
+        self.assertSameLookupTarget(self.fr_mobi, "Sparte", "Lacédémone")
+        self.assertSameLookupTarget(self.fr_mobi, "Crète", "Crete")
+        self.assertSameLookupTarget(self.fr_mobi, "Cnossos", "Knossos")
+        self.assertSameLookupTarget(self.fr_mobi, "Ithaque", "d'Ithaque", "Ithaca")
+        self.assertSameLookupTarget(self.fr_mobi, "Troie", "Ilion", "Troade")
+        self.assertSameLookupTarget(self.fr_mobi, "Ida", "Mont Ida", "d'Ida")
+        self.assertSameLookupTarget(self.fr_mobi, "Taygète", "Mont Taygète")
+        self.assertSameLookupTarget(self.fr_mobi, "Sicile", "Trinacrie")
+        self.assertSameLookupTarget(self.fr_mobi, "Colchide", "Colchis")
+        self.assertSameLookupTarget(self.fr_mobi, "Tauride", "Chersonèse Taurique")
+        self.assertSameLookupTarget(self.fr_mobi, "Caucase", "Monts du Caucase")
+
         # Distinct entries must NOT collide onto the same text_pos!
+        megara_person_pos = self.assertLookupResolves(self.fr_mobi, "Mégara")
+        megara_city_pos = self.assertLookupResolves(self.fr_mobi, "Mégare")
+        self.assertNotEqual(megara_person_pos, megara_city_pos)
         dino_pos = self.assertLookupResolves(self.fr_mobi, "Dino")
         ino_pos = self.assertLookupResolves(self.fr_mobi, "Ino")
         self.assertNotEqual(dino_pos, ino_pos)
@@ -740,14 +1084,66 @@ class TestEndToEndMobiBuildAndLookup(unittest.TestCase):
             self.en_mobi, "Ajax", "Ajax the Great", "Ajax the Lesser"
         )
 
-        # Hippolyta and Hippolytus remain distinct in English!
+        # Phase 1 characters & geographic places in English
+        self.assertSameLookupTarget(self.en_mobi, "Connidas", "Connidas'")
+        self.assertSameLookupTarget(self.en_mobi, "Pholus", "Pholus'")
+        self.assertSameLookupTarget(self.en_mobi, "Pythia", "Oracle of Delphi")
+        self.assertSameLookupTarget(self.en_mobi, "Androgeus", "Androgeus'")
+        self.assertSameLookupTarget(self.en_mobi, "Nausithous", "Nausithous'")
+        self.assertSameLookupTarget(self.en_mobi, "Talos", "Perdix", "Bronze Giant")
+        self.assertSameLookupTarget(self.en_mobi, "Periboea", "Periboea's")
+        self.assertSameLookupTarget(self.en_mobi, "Polybus", "Polybus'")
+        self.assertSameLookupTarget(self.en_mobi, "Adrastus", "Adrastus'")
+        self.assertSameLookupTarget(self.en_mobi, "Delphi", "Delphi's")
+        self.assertSameLookupTarget(self.en_mobi, "Thebes", "Thebes'", "Seven-Gated Thebes")
+        self.assertSameLookupTarget(self.en_mobi, "Mycenae", "Mycenae's")
+        self.assertSameLookupTarget(self.en_mobi, "Mount Erymanthus", "Erymanthus")
+        self.assertSameLookupTarget(self.en_mobi, "Ceryneia", "Keryneia")
+        self.assertSameLookupTarget(self.en_mobi, "Stymphalus", "Lake Stymphalia")
+        self.assertSameLookupTarget(self.en_mobi, "Troezen", "Troezen's")
+        self.assertSameLookupTarget(self.en_mobi, "Athens", "Athens'", "Acropolis")
+        self.assertSameLookupTarget(self.en_mobi, "Epidaurus", "Epidaurus'")
+        self.assertSameLookupTarget(self.en_mobi, "Crommyon", "Krommyon")
+        self.assertSameLookupTarget(self.en_mobi, "Delos", "Ortygia")
+        self.assertSameLookupTarget(self.en_mobi, "Corinth", "Corinth's")
+        self.assertSameLookupTarget(self.en_mobi, "Mount Phikion", "Phikion")
+        self.assertSameLookupTarget(self.en_mobi, "Argos", "City of Argos", "Argos the Dog")
+        self.assertSameLookupTarget(self.en_mobi, "Sparta", "Lacedaemon")
+        self.assertSameLookupTarget(self.en_mobi, "Crete", "Crete's")
+        self.assertSameLookupTarget(self.en_mobi, "Ithaca", "Ithaca's")
+        self.assertSameLookupTarget(self.en_mobi, "Troy", "Ilium", "Troad")
+        self.assertSameLookupTarget(self.en_mobi, "Mount Ida", "Ida", "Mount Ida of Troy")
+        self.assertSameLookupTarget(self.en_mobi, "Megara", "Princess of Thebes", "City of Megara")
+        self.assertSameLookupTarget(self.en_mobi, "Sicily", "Thrinacia")
+        self.assertSameLookupTarget(self.en_mobi, "Colchis", "Colchis'")
+        self.assertSameLookupTarget(self.en_mobi, "Tauris", "Tauria")
+
+        # Hippolyta/Hippolytus and Taygete/Mount Taygetus remain distinct in English!
         hippolyta_pos = self.assertLookupResolves(self.en_mobi, "Hippolyta")
         hippolytus_pos = self.assertLookupResolves(self.en_mobi, "Hippolytus")
         self.assertNotEqual(hippolyta_pos, hippolytus_pos)
 
+        taygete_pos = self.assertLookupResolves(self.en_mobi, "Taygete")
+        taygetus_pos = self.assertLookupResolves(self.en_mobi, "Mount Taygetus")
+        self.assertNotEqual(taygete_pos, taygetus_pos)
+
         deino_pos = self.assertLookupResolves(self.en_mobi, "Deino")
         ino_pos = self.assertLookupResolves(self.en_mobi, "Ino")
         self.assertNotEqual(deino_pos, ino_pos)
+
+    def test_end_to_end_no_maps_mobi_builds_with_zero_gif_records(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            _, mobi_no_maps, _, _ = build_dict.build_language_dictionary(
+                "fr",
+                build_dir=tpath / "build",
+                dist_dir=tpath / "dist",
+                include_maps=False,
+                kindling_bin=self.kindling_bin,
+            )
+            assert mobi_no_maps is not None
+            self.assertLookupResolves(mobi_no_maps, "Delphes")
+            self.assertLess(mobi_no_maps.stat().st_size, self.fr_mobi.stat().st_size)
 
 
 if __name__ == "__main__":

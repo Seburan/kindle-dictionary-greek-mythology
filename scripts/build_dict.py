@@ -26,6 +26,12 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+from render_map import (  # noqa: E402
+    DEFAULT_COASTLINES_PATH,
+    MAP_HEIGHT,
+    MAP_WIDTH,
+    render_place_map_gif,
+)
 from validate_data import (  # noqa: E402
     DEFAULT_CATALOG_PATH,
     DEFAULT_LOCALES_DIR,
@@ -77,6 +83,30 @@ DOWNLOAD_MAX_ATTEMPTS = 3
 HTTP_USER_AGENT = "KindleGreekMythologyDictionary/1.0 (Python-urllib)"
 
 FRENCH_ELISION_INITIALS = frozenset({"a", "e", "i", "o", "u", "y", "h"})
+MAP_SIZE_RE = re.compile(r"^(\d+)x(\d+)$", re.IGNORECASE)
+MIN_MAP_WIDTH, MAX_MAP_WIDTH = 160, 1024
+MIN_MAP_HEIGHT, MAX_MAP_HEIGHT = 120, 768
+MIN_MAP_ASPECT, MAX_MAP_ASPECT = 1.0, 2.0
+
+
+def parse_map_size(spec: str) -> tuple[int, int]:
+    """Parse and validate a 'WxH' map resolution string within Kindle Mobi 7 safe bounds."""
+    m = MAP_SIZE_RE.match(spec.strip())
+    if not m:
+        raise ValueError(f"Invalid --map-size {spec!r}: expected 'WxH' (e.g. '720x480')")
+    width, height = int(m.group(1)), int(m.group(2))
+    if not (MIN_MAP_WIDTH <= width <= MAX_MAP_WIDTH and MIN_MAP_HEIGHT <= height <= MAX_MAP_HEIGHT):
+        raise ValueError(
+            f"--map-size {width}x{height} out of safe Kindle bounds "
+            f"(width {MIN_MAP_WIDTH}..{MAX_MAP_WIDTH}, height {MIN_MAP_HEIGHT}..{MAX_MAP_HEIGHT})"
+        )
+    aspect = width / float(height)
+    if not (MIN_MAP_ASPECT <= aspect <= MAX_MAP_ASPECT):
+        raise ValueError(
+            f"--map-size {width}x{height} has unsupported aspect ratio {aspect:.2f} "
+            f"(expected {MIN_MAP_ASPECT:.1f}..{MAX_MAP_ASPECT:.1f}, e.g. '720x480')"
+        )
+    return width, height
 
 
 @dataclass
@@ -87,8 +117,11 @@ class SenseItem:
     aliases: list[str]
     epithet: str
     lineage: str
+    location: str
     summary: str
     hades_note: str
+    coords: tuple[float, float] | None = None
+    map_href: str | None = None
 
 
 @dataclass
@@ -297,6 +330,7 @@ def group_and_expand_entries(
     locale_data: dict[str, Any],
     *,
     warnings_out: list[str] | None = None,
+    include_maps: bool = True,
 ) -> list[GroupedEntry]:
     """Group homonyms by kindle_weight_key(headword) and build collision-safe <idx:iform> lists."""
     warnings = warnings_out if warnings_out is not None else []
@@ -318,6 +352,16 @@ def group_and_expand_entries(
 
         headword = loc_item["headword"].strip()
         gkey = kindle_weight_key(headword)
+        raw_coords = cat_item.get("coords")
+        coords: tuple[float, float] | None = None
+        if (
+            cat_item["category"] == "place"
+            and isinstance(raw_coords, list)
+            and len(raw_coords) == 2
+        ):
+            coords = (float(raw_coords[0]), float(raw_coords[1]))
+        map_href = f"maps/{slug}.gif" if (include_maps and coords is not None) else None
+
         sense = SenseItem(
             slug=slug,
             category=cat_item["category"],
@@ -325,8 +369,11 @@ def group_and_expand_entries(
             aliases=list(loc_item.get("aliases", [])),
             epithet=(loc_item.get("epithet") or "").strip(),
             lineage=(loc_item.get("lineage") or "").strip(),
+            location=(loc_item.get("location") or "").strip(),
             summary=summary,
             hades_note=(loc_item.get("hades_note") or "").strip(),
+            coords=coords,
+            map_href=map_href,
         )
         if gkey not in groups_by_key:
             grp = GroupedEntry(group_key=gkey, headword=headword, senses=[sense])
@@ -417,8 +464,10 @@ def render_xhtml(
     title_esc = html.escape(metadata["title"], quote=True)
     ui_labels = metadata["ui_labels"]
     lineage_label = html.escape(ui_labels["lineage"], quote=True)
+    location_label = html.escape(ui_labels["location"], quote=True)
     hades_label = html.escape(ui_labels["hades"], quote=True)
     cat_labels = metadata["category_labels"]
+    colon_sep = " :" if locale_data["language"].startswith("fr") else ":"
 
     lines: list[str] = [
         '<?xml version="1.0" encoding="utf-8"?>',
@@ -455,23 +504,27 @@ def render_xhtml(
             )
             if s.lineage:
                 lines.append(
-                    f"  <p><b>{lineage_label} :</b> {html.escape(s.lineage, quote=True)}</p>"
-                    if locale_data["language"].startswith("fr")
-                    else f"  <p><b>{lineage_label}:</b> {html.escape(s.lineage, quote=True)}</p>"
+                    f"  <p><b>{lineage_label}{colon_sep}</b> {html.escape(s.lineage, quote=True)}</p>"
+                )
+            if s.location:
+                lines.append(
+                    f"  <p><b>{location_label}{colon_sep}</b> {html.escape(s.location, quote=True)}</p>"
                 )
             lines.append(f"  <p>{html.escape(s.summary, quote=True)}</p>")
             if s.hades_note:
                 lines.append(
-                    f"  <p><b>{hades_label} :</b> {html.escape(s.hades_note, quote=True)}</p>"
-                    if locale_data["language"].startswith("fr")
-                    else f"  <p><b>{hades_label}:</b> {html.escape(s.hades_note, quote=True)}</p>"
+                    f"  <p><b>{hades_label}{colon_sep}</b> {html.escape(s.hades_note, quote=True)}</p>"
+                )
+            if s.map_href:
+                lines.append(
+                    f'  <p><img src="{html.escape(s.map_href, quote=True)}" '
+                    f'alt="{html.escape(s.headword, quote=True)}"/></p>'
                 )
         else:
-            # Merged multi-sense entry (e.g. Hippolyte in FR, Ajax in FR/EN).
+            # Merged multi-sense entry (e.g. Hippolyte in FR, Ajax/Talos/Argos in FR/EN).
             lines.append(
                 f'  <p><idx:orth value="{orth_esc}"><b>{orth_esc}</b>{infl_block}</idx:orth></p>'
             )
-            colon_sep = " :" if locale_data["language"].startswith("fr") else ":"
             for idx, s in enumerate(grp.senses, start=1):
                 cat_str = cat_labels.get(s.category, s.category)
                 subtitle = f"{cat_str} — {s.epithet}" if s.epithet else cat_str
@@ -481,10 +534,19 @@ def render_xhtml(
                     lines.append(
                         f"  <p><b>{lineage_label}{colon_sep}</b> {html.escape(s.lineage, quote=True)}</p>"
                     )
+                if s.location:
+                    lines.append(
+                        f"  <p><b>{location_label}{colon_sep}</b> {html.escape(s.location, quote=True)}</p>"
+                    )
                 lines.append(f"  <p>{html.escape(s.summary, quote=True)}</p>")
                 if s.hades_note:
                     lines.append(
                         f"  <p><b>{hades_label}{colon_sep}</b> {html.escape(s.hades_note, quote=True)}</p>"
+                    )
+                if s.map_href:
+                    lines.append(
+                        f'  <p><img src="{html.escape(s.map_href, quote=True)}" '
+                        f'alt="{html.escape(s.headword, quote=True)}"/></p>'
                     )
 
         lines.append("</idx:entry>")
@@ -507,7 +569,11 @@ def render_xhtml(
     return xhtml_str
 
 
-def render_opf(locale_data: dict[str, Any]) -> str:
+def render_opf(
+    locale_data: dict[str, Any],
+    *,
+    map_hrefs: list[str] | None = None,
+) -> str:
     """Render KDP-compliant OPF 2.0 package descriptor for a monolingual Kindle dictionary."""
     lang = html.escape(locale_data["language"], quote=True)
     meta = locale_data["metadata"]
@@ -515,6 +581,15 @@ def render_opf(locale_data: dict[str, Any]) -> str:
     creator = html.escape(meta["creator"], quote=True)
     description = html.escape(meta["description"], quote=True)
     uid = f"urn:kindle-dictionary-greek-mythology:{lang}:v1"
+
+    manifest_items = [
+        '    <item id="entries" href="entries.xhtml" media-type="application/xhtml+xml"/>'
+    ]
+    for idx, href in enumerate(sorted(set(map_hrefs or [])), start=1):
+        manifest_items.append(
+            f'    <item id="map-{idx:04d}" href="{html.escape(href, quote=True)}" media-type="image/gif"/>'
+        )
+    manifest_block = "\n".join(manifest_items)
 
     opf_str = f"""<?xml version="1.0" encoding="utf-8"?>
 <package unique-identifier="BookId" version="2.0" xmlns="http://www.idpf.org/2007/opf">
@@ -531,7 +606,7 @@ def render_opf(locale_data: dict[str, Any]) -> str:
     </x-metadata>
   </metadata>
   <manifest>
-    <item id="entries" href="entries.xhtml" media-type="application/xhtml+xml"/>
+{manifest_block}
   </manifest>
   <spine>
     <itemref idref="entries"/>
@@ -606,8 +681,10 @@ def verify_compiled_mobi(
     opf_path: Path,
     mobi_path: Path,
     grouped_entries: list[GroupedEntry],
+    *,
+    expected_map_count: int = 0,
 ) -> None:
-    """Run kindling-cli validate and dump to assert INDX distinct text_pos count and headwords."""
+    """Run kindling-cli validate and dump to assert INDX distinct text_pos count, headwords, and maps."""
     _run_kindling(kindling_bin, ["validate", str(opf_path)])
     dump_proc = _run_kindling(kindling_bin, ["dump", str(mobi_path)])
 
@@ -628,6 +705,15 @@ def verify_compiled_mobi(
             f"from INDX dump: {missing_headwords[:10]}"
         )
 
+    gif_records = re.findall(
+        r'\bmagic\s*=\s*(?:"GIF8"|0x47494638)(?!\w)', dump_proc.stdout, re.IGNORECASE
+    )
+    if len(gif_records) != expected_map_count:
+        raise RuntimeError(
+            f"{mobi_path.name}: embedded GIF record count ({len(gif_records)}) "
+            f"!= expected map count ({expected_map_count})"
+        )
+
 
 def build_language_dictionary(
     lang: str,
@@ -638,9 +724,13 @@ def build_language_dictionary(
     dist_dir: Path = DEFAULT_DIST_DIR,
     allow_incomplete: bool = False,
     opf_only: bool = False,
+    include_maps: bool = True,
+    map_width: int = MAP_WIDTH,
+    map_height: int = MAP_HEIGHT,
+    coastlines_path: Path = DEFAULT_COASTLINES_PATH,
     kindling_bin: Path | None = None,
 ) -> tuple[Path, Path | None, list[GroupedEntry], list[str]]:
-    """Validate, generate OPF/XHTML, and optionally compile .mobi for a single language."""
+    """Validate, generate OPF/XHTML (and optional GIF maps), and optionally compile .mobi."""
     catalog_data = load_json(catalog_path)
     cat_errors = validate_catalog_data(catalog_data)
     if cat_errors:
@@ -667,6 +757,7 @@ def build_language_dictionary(
         catalog_data["entries"],
         locale_data,
         warnings_out=warnings,
+        include_maps=include_maps,
     )
     if not grouped:
         raise ValueError(
@@ -675,11 +766,40 @@ def build_language_dictionary(
 
     lang_build_dir = build_dir / lang
     lang_build_dir.mkdir(parents=True, exist_ok=True)
+    maps_dir = lang_build_dir / "maps"
+
+    map_specs: list[tuple[str, tuple[float, float]]] = []
+    for grp in grouped:
+        for sense in grp.senses:
+            if sense.map_href and sense.coords is not None:
+                map_specs.append((sense.map_href, sense.coords))
+
+    expected_map_filenames = {Path(href).name for href, _ in map_specs}
+    if map_specs:
+        maps_dir.mkdir(parents=True, exist_ok=True)
+        for stale in list(maps_dir.glob("*.gif")) + list(maps_dir.glob("*.png")):
+            if stale.name not in expected_map_filenames:
+                stale.unlink()
+        for href, (lat, lon) in map_specs:
+            gif_bytes = render_place_map_gif(
+                lat,
+                lon,
+                lang=lang,
+                coastlines_path=coastlines_path,
+                width=map_width,
+                height=map_height,
+            )
+            (lang_build_dir / href).write_bytes(gif_bytes)
+    elif maps_dir.is_dir():
+        for stale in list(maps_dir.glob("*.gif")) + list(maps_dir.glob("*.png")):
+            stale.unlink()
+
+    map_hrefs = [href for href, _ in map_specs]
     xhtml_path = lang_build_dir / "entries.xhtml"
     opf_path = lang_build_dir / "dictionary.opf"
 
     xhtml_path.write_text(render_xhtml(locale_data, grouped), encoding="utf-8")
-    opf_path.write_text(render_opf(locale_data), encoding="utf-8")
+    opf_path.write_text(render_opf(locale_data, map_hrefs=map_hrefs), encoding="utf-8")
 
     if opf_only:
         return opf_path, None, grouped, warnings
@@ -713,7 +833,13 @@ def build_language_dictionary(
                 f"{build_proc.stdout}\n{build_proc.stderr}"
             )
 
-        verify_compiled_mobi(resolved_bin, opf_path, tmp_mobi_path, grouped)
+        verify_compiled_mobi(
+            resolved_bin,
+            opf_path,
+            tmp_mobi_path,
+            grouped,
+            expected_map_count=len(map_hrefs),
+        )
         tmp_mobi_path.chmod(0o644)
         os.replace(tmp_mobi_path, mobi_path)
     except BaseException:
@@ -777,6 +903,17 @@ def main(argv: list[str] | None = None) -> int:
         help="Generate and validate OPF/XHTML only without invoking kindling-cli",
     )
     parser.add_argument(
+        "--no-maps",
+        action="store_true",
+        help="Omit embedded e-ink GIF locator maps from geographic place entries",
+    )
+    parser.add_argument(
+        "--map-size",
+        type=str,
+        default=f"{MAP_WIDTH}x{MAP_HEIGHT}",
+        help=f"Locator map dimensions as WxH (default: {MAP_WIDTH}x{MAP_HEIGHT})",
+    )
+    parser.add_argument(
         "--verify-upstream-hashes",
         action="store_true",
         help="Verify all 4 pinned kindling-cli v0.46.2 SHA-256 digests against GitHub Releases API",
@@ -801,6 +938,7 @@ def main(argv: list[str] | None = None) -> int:
             target_langs = [args.lang]
             allow_inc = args.allow_incomplete
 
+        map_width, map_height = parse_map_size(args.map_size)
         kbin = None if args.opf_only else ensure_kindling_binary()
         for lang in target_langs:
             opf_path, mobi_path, grouped, warnings = build_language_dictionary(
@@ -811,19 +949,25 @@ def main(argv: list[str] | None = None) -> int:
                 dist_dir=args.dist_dir,
                 allow_incomplete=allow_inc,
                 opf_only=args.opf_only,
+                include_maps=not args.no_maps,
+                map_width=map_width,
+                map_height=map_height,
                 kindling_bin=kbin,
             )
             for warn in warnings:
                 print(f"  [note] {warn}", file=sys.stderr)
             total_iforms = sum(len(g.iforms) for g in grouped)
+            total_maps = sum(1 for g in grouped for s in g.senses if s.map_href)
             if mobi_path is not None:
                 size_kb = mobi_path.stat().st_size / 1024.0
                 print(
-                    f"Built {mobi_path} ({size_kb:.1f} KB, {len(grouped)} entries, {total_iforms} inflections)."
+                    f"Built {mobi_path} ({size_kb:.1f} KB, {len(grouped)} entries, "
+                    f"{total_iforms} inflections, {total_maps} maps)."
                 )
             else:
                 print(
-                    f"Generated {opf_path} ({len(grouped)} entries, {total_iforms} inflections)."
+                    f"Generated {opf_path} ({len(grouped)} entries, "
+                    f"{total_iforms} inflections, {total_maps} maps)."
                 )
         return 0
     except Exception as exc:

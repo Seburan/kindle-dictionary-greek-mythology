@@ -2225,7 +2225,7 @@
     {
       "id": "olympus",
       "wikidata_id": "Q80344",
-      "category": "group_place",
+      "category": "place",
       "sources": [
         "hermes",
         "thesee",
@@ -2233,6 +2233,10 @@
         "artemis",
         "hades1",
         "hades2"
+      ],
+      "coords": [
+        40.08,
+        22.35
       ]
     },
     {
@@ -2295,6 +2299,1264 @@
         "ulysse",
         "hades1",
         "hades2"
+      ]
+    },
+    {
+      "id": "pholus",
+      "wikidata_id": "Q1135152",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "connidas",
+      "wikidata_id": "Q16330640",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "erginus",
+      "wikidata_id": "Q1294873",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "minyans",
+      "wikidata_id": "Q1065225",
+      "category": "group_place",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "pythia",
+      "wikidata_id": "Q220344",
+      "category": "mortal",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ]
+    },
+    {
+      "id": "augeas",
+      "wikidata_id": "Q207663",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "abderus",
+      "wikidata_id": "Q308055",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "hecale",
+      "wikidata_id": "Q1234213",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "androgeus",
+      "wikidata_id": "Q512388",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "nausithous_pilot",
+      "wikidata_id": "Q4311445",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "nausithous_phaeacian",
+      "wikidata_id": "Q80493",
+      "category": "mortal",
+      "sources": [
+        "ulysse"
+      ]
+    },
+    {
+      "id": "talos_nephew",
+      "wikidata_id": "Q608951",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "talos_giant",
+      "wikidata_id": "Q657174",
+      "category": "creature",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "leipephile",
+      "wikidata_id": "Q2393201",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "cocalus",
+      "wikidata_id": "Q1559958",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "menoeceus_elder",
+      "wikidata_id": "Q1178176",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "menoeceus_younger",
+      "wikidata_id": "Q744871",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "haemon",
+      "wikidata_id": "Q733985",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "naubolus",
+      "wikidata_id": "Q110161604",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "periboea_corinth",
+      "wikidata_id": "Q6072423",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "polybus_corinth",
+      "wikidata_id": "Q31954",
+      "category": "mortal",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "adrastus",
+      "wikidata_id": "Q223152",
+      "category": "hero",
+      "sources": [
+        "thesee"
+      ]
+    },
+    {
+      "id": "delphi",
+      "wikidata_id": "Q75459",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        38.48,
+        22.5
+      ]
+    },
+    {
+      "id": "thebes",
+      "wikidata_id": "Q5760",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        38.32,
+        23.32
+      ]
+    },
+    {
+      "id": "mycenae",
+      "wikidata_id": "Q132564",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        37.73,
+        22.76
+      ]
+    },
+    {
+      "id": "mount_erymanthus",
+      "wikidata_id": "Q1363703",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        37.97,
+        21.84
+      ]
+    },
+    {
+      "id": "ceryneia",
+      "wikidata_id": "Q12879058",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        38.16,
+        22.14
+      ]
+    },
+    {
+      "id": "stymphalus",
+      "wikidata_id": "Q1251026",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.85,
+        22.46
+      ]
+    },
+    {
+      "id": "thrace",
+      "wikidata_id": "Q41741",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        41.5,
+        25.5
+      ]
+    },
+    {
+      "id": "troezen",
+      "wikidata_id": "Q581494",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.5,
+        23.36
+      ]
+    },
+    {
+      "id": "athens",
+      "wikidata_id": "Q844930",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        37.97,
+        23.72
+      ]
+    },
+    {
+      "id": "epidaurus",
+      "wikidata_id": "Q233576",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        37.63,
+        23.16
+      ]
+    },
+    {
+      "id": "crommyon",
+      "wikidata_id": "Q1789784",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.95,
+        23.12
+      ]
+    },
+    {
+      "id": "marathon",
+      "wikidata_id": "Q212150",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        38.15,
+        23.96
+      ]
+    },
+    {
+      "id": "naxos",
+      "wikidata_id": "Q188527",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        37.08,
+        25.47
+      ]
+    },
+    {
+      "id": "delos",
+      "wikidata_id": "Q173148",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        37.39,
+        25.27
+      ]
+    },
+    {
+      "id": "corinth",
+      "wikidata_id": "Q1363688",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        37.91,
+        22.88
+      ]
+    },
+    {
+      "id": "mount_phikion",
+      "wikidata_id": "Q106300311",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        38.37,
+        23.19
+      ]
+    },
+    {
+      "id": "argos_city",
+      "wikidata_id": "Q13533353",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        37.63,
+        22.72
+      ]
+    },
+    {
+      "id": "sparta",
+      "wikidata_id": "Q5690",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        37.08,
+        22.42
+      ]
+    },
+    {
+      "id": "olympia",
+      "wikidata_id": "Q38888",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        37.64,
+        21.63
+      ]
+    },
+    {
+      "id": "nemea",
+      "wikidata_id": "Q748108",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.81,
+        22.71
+      ]
+    },
+    {
+      "id": "lerna",
+      "wikidata_id": "Q1236078",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.55,
+        22.72
+      ]
+    },
+    {
+      "id": "tiryns",
+      "wikidata_id": "Q217379",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.6,
+        22.8
+      ]
+    },
+    {
+      "id": "pylos",
+      "wikidata_id": "Q7263152",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        36.91,
+        21.7
+      ]
+    },
+    {
+      "id": "cape_malea",
+      "wikidata_id": "Q1471621",
+      "category": "place",
+      "sources": [
+        "ulysse"
+      ],
+      "coords": [
+        36.44,
+        23.2
+      ]
+    },
+    {
+      "id": "eleusis",
+      "wikidata_id": "Q204905",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        38.04,
+        23.55
+      ]
+    },
+    {
+      "id": "megara_city",
+      "wikidata_id": "Q184864",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.99,
+        23.34
+      ]
+    },
+    {
+      "id": "aulis",
+      "wikidata_id": "Q4821780",
+      "category": "place",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        38.43,
+        23.59
+      ]
+    },
+    {
+      "id": "orchomenus",
+      "wikidata_id": "Q13574822",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        38.49,
+        22.97
+      ]
+    },
+    {
+      "id": "calydon",
+      "wikidata_id": "Q750313",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        38.37,
+        21.53
+      ]
+    },
+    {
+      "id": "iolcus",
+      "wikidata_id": "Q662613",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        39.37,
+        22.97
+      ]
+    },
+    {
+      "id": "dodona",
+      "wikidata_id": "Q382317",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        39.55,
+        20.79
+      ]
+    },
+    {
+      "id": "brauron",
+      "wikidata_id": "Q475497",
+      "category": "place",
+      "sources": [
+        "artemis"
+      ],
+      "coords": [
+        37.93,
+        23.99
+      ]
+    },
+    {
+      "id": "phthia",
+      "wikidata_id": "Q1232814",
+      "category": "place",
+      "sources": [
+        "ulysse"
+      ],
+      "coords": [
+        38.9,
+        22.53
+      ]
+    },
+    {
+      "id": "peloponnese",
+      "wikidata_id": "Q78967",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        37.4,
+        22.3
+      ]
+    },
+    {
+      "id": "attica",
+      "wikidata_id": "Q122443",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        38.0,
+        23.8
+      ]
+    },
+    {
+      "id": "boeotia",
+      "wikidata_id": "Q187570",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        38.43,
+        22.88
+      ]
+    },
+    {
+      "id": "arcadia",
+      "wikidata_id": "Q12898802",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        37.6,
+        22.2
+      ]
+    },
+    {
+      "id": "thessaly",
+      "wikidata_id": "Q166919",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "hades2"
+      ],
+      "coords": [
+        39.6,
+        22.2
+      ]
+    },
+    {
+      "id": "argolis",
+      "wikidata_id": "Q12649101",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        37.67,
+        22.83
+      ]
+    },
+    {
+      "id": "laconia",
+      "wikidata_id": "Q11931074",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        37.0,
+        22.58
+      ]
+    },
+    {
+      "id": "elis",
+      "wikidata_id": "Q6536845",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        37.67,
+        21.5
+      ]
+    },
+    {
+      "id": "aegean_sea",
+      "wikidata_id": "Q34575",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        38.5,
+        25.3
+      ]
+    },
+    {
+      "id": "hellespont",
+      "wikidata_id": "Q6514",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        40.2,
+        26.4
+      ]
+    },
+    {
+      "id": "mount_parnassus",
+      "wikidata_id": "Q105261",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "artemis"
+      ],
+      "coords": [
+        38.53,
+        22.62
+      ]
+    },
+    {
+      "id": "mount_helicon",
+      "wikidata_id": "Q215516",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "artemis"
+      ],
+      "coords": [
+        38.35,
+        22.83
+      ]
+    },
+    {
+      "id": "mount_cithaeron",
+      "wikidata_id": "Q1147780",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        38.18,
+        23.25
+      ]
+    },
+    {
+      "id": "mount_cyllene",
+      "wikidata_id": "Q1232572",
+      "category": "place",
+      "sources": [
+        "hermes"
+      ],
+      "coords": [
+        37.94,
+        22.4
+      ]
+    },
+    {
+      "id": "mount_pelion",
+      "wikidata_id": "Q1334825",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        39.43,
+        23.05
+      ]
+    },
+    {
+      "id": "mount_ida_crete",
+      "wikidata_id": "Q83659",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        35.23,
+        24.77
+      ]
+    },
+    {
+      "id": "mount_ida_troy",
+      "wikidata_id": "Q1127771",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        39.7,
+        26.83
+      ]
+    },
+    {
+      "id": "mount_taygetus",
+      "wikidata_id": "Q515809",
+      "category": "place",
+      "sources": [
+        "artemis"
+      ],
+      "coords": [
+        37.1,
+        22.3
+      ]
+    },
+    {
+      "id": "mount_etna",
+      "wikidata_id": "Q16990",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        37.75,
+        14.99
+      ]
+    },
+    {
+      "id": "caucasus",
+      "wikidata_id": "Q5477",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee"
+      ],
+      "coords": [
+        42.5,
+        45.0
+      ]
+    },
+    {
+      "id": "crete",
+      "wikidata_id": "Q34374",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        35.31,
+        24.89
+      ]
+    },
+    {
+      "id": "knossos",
+      "wikidata_id": "Q173527",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        35.3,
+        25.16
+      ]
+    },
+    {
+      "id": "ithaca",
+      "wikidata_id": "Q187471",
+      "category": "place",
+      "sources": [
+        "ulysse"
+      ],
+      "coords": [
+        38.42,
+        20.67
+      ]
+    },
+    {
+      "id": "salamis",
+      "wikidata_id": "Q202422",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        37.93,
+        23.5
+      ]
+    },
+    {
+      "id": "aegina",
+      "wikidata_id": "Q191082",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        37.73,
+        23.49
+      ]
+    },
+    {
+      "id": "euboea",
+      "wikidata_id": "Q173096",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        38.5,
+        24.0
+      ]
+    },
+    {
+      "id": "lemnos",
+      "wikidata_id": "Q192483",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        39.92,
+        25.25
+      ]
+    },
+    {
+      "id": "skyros",
+      "wikidata_id": "Q208566",
+      "category": "place",
+      "sources": [
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        38.9,
+        24.57
+      ]
+    },
+    {
+      "id": "cythera",
+      "wikidata_id": "Q207239",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        36.26,
+        23.0
+      ]
+    },
+    {
+      "id": "samos",
+      "wikidata_id": "Q156882",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "artemis"
+      ],
+      "coords": [
+        37.75,
+        26.83
+      ]
+    },
+    {
+      "id": "lesbos",
+      "wikidata_id": "Q128087",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        39.21,
+        26.28
+      ]
+    },
+    {
+      "id": "chios",
+      "wikidata_id": "Q160483",
+      "category": "place",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        38.4,
+        26.02
+      ]
+    },
+    {
+      "id": "rhodes",
+      "wikidata_id": "Q43048",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        36.17,
+        27.92
+      ]
+    },
+    {
+      "id": "seriphos",
+      "wikidata_id": "Q217214",
+      "category": "place",
+      "sources": [
+        "hermes"
+      ],
+      "coords": [
+        37.16,
+        24.51
+      ]
+    },
+    {
+      "id": "cyclades",
+      "wikidata_id": "Q171132",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        37.0,
+        25.17
+      ]
+    },
+    {
+      "id": "samothrace",
+      "wikidata_id": "Q203175",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        40.45,
+        25.59
+      ]
+    },
+    {
+      "id": "tenedos",
+      "wikidata_id": "Q211817",
+      "category": "place",
+      "sources": [
+        "ulysse"
+      ],
+      "coords": [
+        39.83,
+        26.07
+      ]
+    },
+    {
+      "id": "troy",
+      "wikidata_id": "Q22647",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        39.96,
+        26.24
+      ]
+    },
+    {
+      "id": "ephesus",
+      "wikidata_id": "Q47611",
+      "category": "place",
+      "sources": [
+        "artemis"
+      ],
+      "coords": [
+        37.94,
+        27.34
+      ]
+    },
+    {
+      "id": "lydia",
+      "wikidata_id": "Q620765",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "artemis"
+      ],
+      "coords": [
+        38.5,
+        28.2
+      ]
+    },
+    {
+      "id": "lycia",
+      "wikidata_id": "Q18927",
+      "category": "place",
+      "sources": [
+        "ulysse",
+        "artemis"
+      ],
+      "coords": [
+        36.73,
+        29.9
+      ]
+    },
+    {
+      "id": "phrygia",
+      "wikidata_id": "Q32579",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        39.0,
+        31.0
+      ]
+    },
+    {
+      "id": "cyprus",
+      "wikidata_id": "Q644636",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "ulysse"
+      ],
+      "coords": [
+        35.0,
+        33.0
+      ]
+    },
+    {
+      "id": "phoenicia",
+      "wikidata_id": "Q41642",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        34.12,
+        35.65
+      ]
+    },
+    {
+      "id": "egypt",
+      "wikidata_id": "Q11768",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        29.8,
+        31.3
+      ]
+    },
+    {
+      "id": "sicily",
+      "wikidata_id": "Q4951156",
+      "category": "place",
+      "sources": [
+        "hermes",
+        "thesee",
+        "ulysse"
+      ],
+      "coords": [
+        37.57,
+        14.27
+      ]
+    },
+    {
+      "id": "strait_of_messina",
+      "wikidata_id": "Q134705",
+      "category": "place",
+      "sources": [
+        "ulysse"
+      ],
+      "coords": [
+        38.25,
+        15.63
+      ]
+    },
+    {
+      "id": "colchis",
+      "wikidata_id": "Q183150",
+      "category": "place",
+      "sources": [
+        "thesee"
+      ],
+      "coords": [
+        42.27,
+        42.0
+      ]
+    },
+    {
+      "id": "tauris",
+      "wikidata_id": "Q1761310",
+      "category": "place",
+      "sources": [
+        "artemis"
+      ],
+      "coords": [
+        45.31,
+        34.09
       ]
     }
   ]

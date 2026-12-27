@@ -18,6 +18,12 @@ DEFAULT_LOCALES_DIR = REPO_ROOT / "data" / "locales"
 MIN_CATALOG_ENTRIES = 230
 MAX_KINDLE_UTF16_UNITS = 127
 
+# Geographic bounds for real-world Greek mythology places (Sicily to Caucasus, Egypt to Tauris).
+MIN_PLACE_LAT = 28.0
+MAX_PLACE_LAT = 46.5
+MIN_PLACE_LON = 10.0
+MAX_PLACE_LON = 46.0
+
 VALID_CATEGORIES = frozenset(
     {
         "primordial",
@@ -29,6 +35,7 @@ VALID_CATEGORIES = frozenset(
         "mortal",
         "creature",
         "group_place",
+        "place",
     }
 )
 
@@ -221,6 +228,28 @@ def validate_catalog_data(
                 f"catalog[{slug}]: invalid 'category' {category!r} (expected one of {sorted(VALID_CATEGORIES)})"
             )
 
+        coords = entry.get("coords")
+        if category == "place":
+            if (
+                not isinstance(coords, list)
+                or len(coords) != 2
+                or any(isinstance(v, bool) or not isinstance(v, (int, float)) for v in coords)
+            ):
+                errors.append(
+                    f"catalog[{slug}]: 'place' entry requires numeric 'coords': [lat, lon]"
+                )
+            else:
+                lat, lon = float(coords[0]), float(coords[1])
+                if not (MIN_PLACE_LAT <= lat <= MAX_PLACE_LAT and MIN_PLACE_LON <= lon <= MAX_PLACE_LON):
+                    errors.append(
+                        f"catalog[{slug}]: 'coords' {[lat, lon]} outside Mediterranean mythology bounds "
+                        f"(lat {MIN_PLACE_LAT}..{MAX_PLACE_LAT}, lon {MIN_PLACE_LON}..{MAX_PLACE_LON})"
+                    )
+        elif coords is not None:
+            errors.append(
+                f"catalog[{slug}]: 'coords' is only allowed when category is 'place'"
+            )
+
         sources = entry.get("sources")
         if not isinstance(sources, list) or not sources:
             errors.append(f"catalog[{slug}]: 'sources' must be a non-empty list")
@@ -277,7 +306,7 @@ def validate_locale_data(
         if not isinstance(ui_labels, dict):
             errors.append(f"{locale_name}: metadata.ui_labels must be an object")
         else:
-            for ui_key in ("lineage", "hades"):
+            for ui_key in ("lineage", "location", "hades"):
                 uval = ui_labels.get(ui_key)
                 if not isinstance(uval, str) or not uval.strip():
                     errors.append(f"{locale_name}: metadata.ui_labels.{ui_key} must be non-empty")
@@ -361,7 +390,7 @@ def validate_locale_data(
                 clean_aliases.append(alias)
             valid_aliases_by_id[slug] = clean_aliases
 
-        for opt_str_field in ("epithet", "lineage", "summary"):
+        for opt_str_field in ("epithet", "lineage", "location", "summary"):
             fval = loc_item.get(opt_str_field, "")
             if fval is None:
                 fval = ""
@@ -385,15 +414,26 @@ def validate_locale_data(
 
         summary_str = loc_item.get("summary") if isinstance(loc_item.get("summary"), str) else ""
         epithet_str = loc_item.get("epithet") if isinstance(loc_item.get("epithet"), str) else ""
+        location_str = loc_item.get("location") if isinstance(loc_item.get("location"), str) else ""
         is_translated = bool(summary_str.strip())
         has_hades = bool(set(cat_item.get("sources", [])) & HADES_SOURCES)
+        is_place = cat_item.get("category") == "place"
 
         if complete and not is_translated:
             errors.append(f"{ctx}.summary: must be non-empty when locale 'complete' is true")
 
+        if not is_place and location_str.strip():
+            errors.append(
+                f"{ctx}.location: must be empty for non-'place' entries (category={cat_item.get('category')!r})"
+            )
+
         if is_translated:
             if complete and not epithet_str.strip():
                 errors.append(f"{ctx}.epithet: must be non-empty when locale 'complete' is true")
+            if complete and is_place and not location_str.strip():
+                errors.append(
+                    f"{ctx}.location: must be non-empty for 'place' entries when locale 'complete' is true"
+                )
             if has_hades and not hades_note_str.strip():
                 errors.append(
                     f"{ctx}.hades_note: required because catalog sources include Hades ({cat_item.get('sources')})"
@@ -407,6 +447,10 @@ def validate_locale_data(
             if hades_note_str.strip():
                 errors.append(
                     f"{ctx}.hades_note: cannot populate hades_note while summary is still empty"
+                )
+            if is_place and location_str.strip():
+                errors.append(
+                    f"{ctx}.location: cannot populate location while summary is still empty"
                 )
 
     # Second pass: cross-entry collision checks across DISTINCT non-merged headword groups.

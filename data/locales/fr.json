@@ -8,7 +8,8 @@
     "description": "Dictionnaire Kindle open source de la mythologie grecque accompagnant les quatre Feuilletons (Hermès, Thésée, Ulysse, Artémis) avec parallèles Hadès I et Hadès II.",
     "ui_labels": {
       "lineage": "Filiation",
-      "hades": "Dans Hadès"
+      "hades": "Dans Hadès",
+      "location": "Localisation"
     },
     "category_labels": {
       "primordial": "Divinité primordiale",
@@ -19,7 +20,8 @@
       "hero": "Héros / Héroïne",
       "mortal": "Figure mortelle",
       "creature": "Créature mythique",
-      "group_place": "Groupe / Lieu mythique"
+      "group_place": "Groupe / Royaume mythique",
+      "place": "Lieu géographique"
     }
   },
   "entries": {
@@ -2666,9 +2668,10 @@
         "mont Olympe"
       ],
       "epithet": "Plus haute montagne de Grèce et demeure céleste des dieux olympiens",
-      "lineage": "Sommet sacré entre la Thessalie et la Macédoine",
+      "lineage": "",
       "summary": "Baigné d'un éther sans nuage ni tempête où les immortels banquettent au nectar et à l'ambroisie autour du palais de Zeus, l'Olympe est le théâtre permanent des conseils divins dans les quatre Feuilletons.",
-      "hades_note": "Objectif ultime de la route de surface dans Hadès II : Mélinoé gravit les flancs du mont Olympe assiégé par les légions de Chronos et par Typhon."
+      "hades_note": "Objectif ultime de la route de surface dans Hadès II : Mélinoé gravit les flancs du mont Olympe assiégé par les légions de Chronos et par Typhon.",
+      "location": "Nord de la Grèce (entre Thessalie et Macédoine), près de la côte nord-ouest de la mer Égée (~260 km au nord d'Athènes)"
     },
     "elysium": {
       "headword": "Élysée",
@@ -2738,6 +2741,1216 @@
       "lineage": "Divisé entre l'Érèbe, le Pré de l'Asphodèle, les Champs Élysées et l'abîme du Tartare",
       "summary": "Contrairement à l'enfer chrétien, les Enfers grecs accueillent la totalité des âmes humaines après la mort : traversés par cinq fleuves (Styx, Achéron, Léthé, Cocyte, Phlégéthon), ils sont gardés par Charon et Cerbère.",
       "hades_note": "Cadre principal d'Hadès I (tentative d'évasion de bas en haut par Zagreus) et de la route descendante d'Hadès II (reconquête du royaume usurpé par Chronos)."
+    },
+    "pholus": {
+      "headword": "Pholos",
+      "aliases": [
+        "Pholus"
+      ],
+      "epithet": "Centaure sage et hospitalier d'Arcadie",
+      "lineage": "Fils de Silène et d'une nymphe méliade",
+      "location": "",
+      "summary": "Centaure pacifique qui accueille généreusement Héraclès dans sa grotte durant la chasse au sanglier d'Érymanthe et ouvre pour lui une jarre de vin offerte par Dionysos. L'arôme du vin attire les autres Centaures et déclenche un combat tragique au cours duquel Pholos périt accidentellement blessé par une flèche empoisonnée du héros.",
+      "hades_note": null
+    },
+    "connidas": {
+      "headword": "Connidas",
+      "aliases": [
+        "Konidas"
+      ],
+      "epithet": "Précepteur et maître d'armes du jeune Thésée",
+      "lineage": "Éducateur attaché à la cour du roi Pitthée à Trézène",
+      "location": "",
+      "summary": "Sage précepteur chargé de former Thésée durant son enfance à Trézène, lui transmettant aussi bien la maîtrise du corps que le sens de la mesure et de la justice. Les Athéniens lui rendaient hommage en sacrifiant un bélier la veille des fêtes des Théséies.",
+      "hades_note": null
+    },
+    "erginus": {
+      "headword": "Erginos",
+      "aliases": [
+        "Erginus"
+      ],
+      "epithet": "Roi des Minyens d'Orchomène",
+      "lineage": "Fils de Clyménos ; père des architectes Trophonios et Agamède",
+      "location": "",
+      "summary": "Souverain belliqueux d'Orchomène qui impose à Thèbes un lourd tribut annuel de cent bœufs pour venger la mort de son père. Le jeune Héraclès intercepte ses hérauts, mène les Thébains à la victoire et met fin à la domination d'Erginos, gagnant ainsi la main de Mégara.",
+      "hades_note": null
+    },
+    "minyans": {
+      "headword": "Minyens",
+      "aliases": [
+        "Minyen",
+        "Minyennes"
+      ],
+      "epithet": "Peuple antique d'Orchomène et de Thessalie",
+      "lineage": "Descendants légendaires du roi Minyas",
+      "location": "",
+      "summary": "Peuple riche et puissant établi autour d'Orchomène en Béotie ainsi qu'en Thessalie, célèbre pour ses trésors et ses grands navigateurs. Sous le roi Erginos, ils soumettent Thèbes avant d'être vaincus par Héraclès ; le nom de Minyens désigne aussi fréquemment les Argonautes.",
+      "hades_note": null
+    },
+    "pythia": {
+      "headword": "Pythie",
+      "aliases": [
+        "Pythia",
+        "Oracle de Delphes"
+      ],
+      "epithet": "Prêtresse prophétique d'Apollon à Delphes",
+      "lineage": "Servante du sanctuaire d'Apollon, nommée d'après le serpent Python",
+      "location": "",
+      "summary": "Prêtresse installée sur un trépied sacré au cœur du temple de Delphes, par la bouche de laquelle Apollon délivre ses oracles souvent énigmatiques. Rois et héros — d'Égée à Œdipe, Laïos ou Héraclès — viennent l'interroger aux tournants décisifs de leur destin.",
+      "hades_note": null
+    },
+    "augeas": {
+      "headword": "Augias",
+      "aliases": [
+        "Augeas",
+        "Augéas"
+      ],
+      "epithet": "Roi d'Élide aux troupeaux innombrables",
+      "lineage": "Fils d'Hélios (ou de Poséidon) ; père de Phylée",
+      "location": "",
+      "summary": "Roi d'Élide possédant d'immenses troupeaux dont les étables n'avaient pas été nettoyées depuis trente ans, sujet du cinquième Travail d'Héraclès. Après que le héros les a purifiées en un seul jour en détournant deux fleuves, Augias refuse de lui verser le salaire promis.",
+      "hades_note": null
+    },
+    "abderus": {
+      "headword": "Abdéros",
+      "aliases": [
+        "Abderus",
+        "Abdère"
+      ],
+      "epithet": "Jeune compagnon d'Héraclès en Thrace",
+      "lineage": "Fils d'Hermès",
+      "location": "",
+      "summary": "Jeune écuyer et ami cher d'Héraclès qui l'accompagne en Thrace lors du huitième Travail visant à capturer les juments carnivores du roi Diomède. Chargé de garder les cavales pendant qu'Héraclès repousse les Bistoniens, il est dévoré par elles ; en son honneur, le héros fonde la cité d'Abdère.",
+      "hades_note": null
+    },
+    "hecale": {
+      "headword": "Hécalé",
+      "aliases": [
+        "Hecale"
+      ],
+      "epithet": "Vieille paysanne hospitalière d'Attique",
+      "lineage": "Habitante modeste d'un bourg rural près de Marathon",
+      "location": "",
+      "summary": "Vieille femme au cœur généreux qui abrite Thésée durant un violent orage alors qu'il part affronter le redoutable taureau de Marathon, et promet un sacrifice à Zeus s'il revient sain et sauf. À son retour victorieux, Thésée la trouve décédée de vieillesse et institue en son honneur des fêtes d'hospitalité.",
+      "hades_note": null
+    },
+    "androgeus": {
+      "headword": "Androgée",
+      "aliases": [
+        "Androgeus",
+        "Androgéos"
+      ],
+      "epithet": "Prince crétois vainqueur aux jeux d'Athènes",
+      "lineage": "Fils du roi Minos et de Pasiphaé ; frère d'Ariane et de Phèdre",
+      "location": "",
+      "summary": "Fils athlétique de Minos qui remporte toutes les épreuves des Panathénées à Athènes, mais trouve la mort en Attique — soit assassiné par jalousie, soit envoyé contre le taureau de Marathon par le roi Égée. Sa mort déclenche la guerre de Minos contre Athènes et l'instauration du tribut de jeunes gens livrés au Minotaure.",
+      "hades_note": null
+    },
+    "nausithous_pilot": {
+      "headword": "Nausithoos",
+      "aliases": [
+        "Nausithous",
+        "Nausithoüs"
+      ],
+      "epithet": "Pilote du navire de Thésée vers la Crète",
+      "lineage": "Marin de Salamine prêté par le roi Scyros (ou choisi par Thésée)",
+      "location": "",
+      "summary": "Timonier expérimenté originaire de Salamine qui tient la barre du navire aux voiles noires conduisant Thésée et les jeunes Athéniens jusqu'en Crète. Athènes lui consacra plus tard un sanctuaire sur la côte de Phalère en mémoire de cette traversée.",
+      "hades_note": null
+    },
+    "nausithous_phaeacian": {
+      "headword": "Nausithoos",
+      "aliases": [],
+      "epithet": "Roi fondateur des Phéaciens sur l'île de Schérie",
+      "lineage": "Fils de Poséidon et de Péribée ; père du roi Alcinoos et de Rhexénor",
+      "location": "",
+      "summary": "Souverain qui conduit le peuple des Phéaciens loin des Cyclopes turbulents pour fonder une cité paisible sur l'île de Schérie, où il érige remparts et temples. Il est le père d'Alcinoos, qui accueillera plus tard Ulysse naufragé dans L'Odyssée.",
+      "hades_note": null
+    },
+    "talos_nephew": {
+      "headword": "Talos",
+      "aliases": [
+        "Perdix",
+        "Calos"
+      ],
+      "epithet": "Neveu et apprenti surdoué de Dédale",
+      "lineage": "Fils de Perdix (sœur de Dédale)",
+      "location": "",
+      "summary": "Jeune inventeur athénien si ingénieux qu'il crée la scie (inspirée d'une mâchoire de serpent ou d'une arête de poisson) et le compas, suscitant la jalousie mortelle de son oncle Dédale. Précipité du haut de l'Acropole, il est selon certains récits changé en perdrix par Athéna, causant l'exil de Dédale en Crète.",
+      "hades_note": null
+    },
+    "talos_giant": {
+      "headword": "Talos",
+      "aliases": [
+        "Géant de bronze"
+      ],
+      "epithet": "Automate géant de bronze gardien de la Crète",
+      "lineage": "Forgé par Héphaïstos (ou offert par Zeus à Europe et Minos)",
+      "location": "",
+      "summary": "Colosse d'airain qui parcourt trois fois par jour le littoral de la Crète pour repousser les intrus à coups de rochers ou par sa chaleur brûlante. Son unique point faible est une veine contenant son fluide vital, refermée par un clou de bronze à sa cheville, dont les Argonautes et Médée tireront parti.",
+      "hades_note": null
+    },
+    "leipephile": {
+      "headword": "Léipéphilé",
+      "aliases": [
+        "Leipephile",
+        "Leipéphile",
+        "Léipéphilène"
+      ],
+      "epithet": "Princesse thébaine à la beauté comparable aux déesses",
+      "lineage": "Fille d'Iolaos (neveu d'Héraclès) et de Mégara ; épouse de Phylas",
+      "location": "",
+      "summary": "Fille d'Iolaos et de Mégara, célébrée dans les généalogies héroïques pour sa grâce lumineuse. Par son mariage avec Phylas, elle devient la mère d'Hippotès et de Théro, assurant la descendance d'une branche célèbre liée à Héraclès.",
+      "hades_note": null
+    },
+    "cocalus": {
+      "headword": "Cocalos",
+      "aliases": [
+        "Cocalus",
+        "Kokalos"
+      ],
+      "epithet": "Roi de Sicile protecteur de Dédale",
+      "lineage": "Roi des Sicanes, souverain de la cité fortifiée de Camicos en Sicile",
+      "location": "",
+      "summary": "Souverain sicilien qui offre l'asile à l'inventeur Dédale après son évasion de Crète et profite de son génie architectural. Lorsque le roi Minos retrouve la trace de Dédale grâce à l'énigme du coquillage et réclame son extradition, Cocalos feint d'accueillir Minos mais ses filles le tuent dans un bain brûlant.",
+      "hades_note": null
+    },
+    "menoeceus_elder": {
+      "headword": "Ménécée",
+      "aliases": [
+        "Menoeceus",
+        "Ménoecée"
+      ],
+      "epithet": "Noble Thébain, père de Créon et de Jocaste",
+      "lineage": "Fils d'Oclasos, descendant des Spartes (guerriers nés des dents du dragon) ; père de Créon et Jocaste",
+      "location": "",
+      "summary": "Aristocrate de la lignée fondatrice de Thèbes, père de la reine Jocaste et de son frère Créon. Il sert de lien généalogique entre les premiers rois descendants de Cadmos et la famille tragique d'Œdipe.",
+      "hades_note": null
+    },
+    "menoeceus_younger": {
+      "headword": "Ménécée",
+      "aliases": [],
+      "epithet": "Jeune prince thébain qui se sacrifie pour sauver sa cité",
+      "lineage": "Fils de Créon ; frère d'Hémon et petit-fils de Ménécée l'Ancien",
+      "location": "",
+      "summary": "Jeune fils de Créon pendant le siège des Sept contre Thèbes : le devin Tirésias révèle que la cité ne sera sauvée que par le sacrifice d'un descendant des Spartes. Malgré la tentative de son père pour le faire fuir, Ménécée s'immole volontairement depuis les remparts afin d'apaiser Arès et d'assurer la victoire de Thèbes.",
+      "hades_note": null
+    },
+    "haemon": {
+      "headword": "Hémon",
+      "aliases": [
+        "Haemon"
+      ],
+      "epithet": "Fils de Créon et fiancé d'Antigone",
+      "lineage": "Fils de Créon et d'Eurydice de Thèbes ; frère de Ménécée",
+      "location": "",
+      "summary": "Prince thébain épris de sa cousine Antigone, qui ose plaider avec mesure devant son père Créon pour que la jeune femme ne soit pas condamnée à mort pour avoir enterré Polynice. Selon certaines traditions plus anciennes, un Hémon figure aussi parmi les victimes du Sphinx de Thèbes.",
+      "hades_note": null
+    },
+    "naubolus": {
+      "headword": "Naubolos",
+      "aliases": [
+        "Naubolus"
+      ],
+      "epithet": "Roi de Phocide lié aux routes de Delphes et de Thèbes",
+      "lineage": "Fils d'Ornytos (ou de Lernos) ; père d'Iphitos",
+      "location": "",
+      "summary": "Figure royale de Phocide — région située entre Delphes et Thèbes — parfois associée aux récits entourant le voyage fatal du roi Laïos sur la route de Delphes, où le nom désigne aussi dans certaines versions le cocher ou serviteur accompagnant le souverain thébain.",
+      "hades_note": null
+    },
+    "periboea_corinth": {
+      "headword": "Périboée",
+      "aliases": [
+        "Periboea",
+        "Péribée",
+        "Périboéa"
+      ],
+      "epithet": "Reine de Corinthe et mère adoptive d'Œdipe",
+      "lineage": "Épouse du roi Polybe de Corinthe (parfois nommée Mérope)",
+      "location": "",
+      "summary": "Reine sans enfant qui recueille avec tendresse Œdipe nourrisson lorsqu'un berger le remet à la cour de Corinthe après l'avoir trouvé exposé sur le mont Cithéron. Elle l'élève comme son propre fils sans lui révéler ses véritables origines thébaines.",
+      "hades_note": null
+    },
+    "polybus_corinth": {
+      "headword": "Polybe",
+      "aliases": [
+        "Polybus",
+        "Polybos"
+      ],
+      "epithet": "Roi de Corinthe et père adoptif d'Œdipe",
+      "lineage": "Époux de Périboée (ou Mérope), souverain de Corinthe",
+      "location": "",
+      "summary": "Roi bienveillant de Corinthe qui adopte Œdipe bébé après son sauvetage sur le mont Cithéron et l'élève comme l'héritier de son trône. C'est pour éviter d'accomplir l'oracle qui lui prédit le meurtre de son père qu'Œdipe fuit Corinthe — ignorant que Polybe n'est pas son père biologique.",
+      "hades_note": null
+    },
+    "adrastus": {
+      "headword": "Adraste",
+      "aliases": [
+        "Adrastus",
+        "Adrastos"
+      ],
+      "epithet": "Roi d'Argos et chef de l'expédition des Sept contre Thèbes",
+      "lineage": "Fils de Talaos ; beau-père de Polynice et de Tydée",
+      "location": "",
+      "summary": "Roi d'Argos qui accueille Polynice exilé et prend la tête des sept chefs argiens marchant sur Thèbes pour lui rendre son trône. Seul survivant de la déroute grâce à son cheval divin Arion, il obtient ensuite l'aide de Thésée à Athènes pour récupérer les corps des guerriers tombés.",
+      "hades_note": null
+    },
+    "delphi": {
+      "headword": "Delphes",
+      "aliases": [
+        "Delphi",
+        "Sanctuaire de Delphes"
+      ],
+      "epithet": "Sanctuaire panhellénique et oracle d'Apollon",
+      "lineage": "",
+      "location": "Grèce centrale (Phocide), sur le flanc sud du mont Parnasse au nord du golfe de Corinthe (~120 km au NO d'Athènes)",
+      "summary": "Considérée comme le nombril du monde (l'omphalos) où deux aigles lancés par Zeus se seraient rencontrés, Delphes abrite le plus célèbre oracle de l'Antiquité. Apollon y fonde son sanctuaire après avoir vaincu le serpent Python, et la Pythie y guide rois et héros.",
+      "hades_note": null
+    },
+    "thebes": {
+      "headword": "Thèbes",
+      "aliases": [
+        "Thebes",
+        "Cadmée"
+      ],
+      "epithet": "Cité aux sept portes de Béotie, fondée par Cadmos",
+      "lineage": "",
+      "location": "Grèce centrale (Béotie), dans une plaine intérieure à ~55 km au NO d'Athènes",
+      "summary": "Grande cité rivale d'Athènes, fondée par le Phénicien Cadmos après avoir semé les dents d'un dragon d'Arès. Patrie de Dionysos et d'Héraclès, elle est surtout le théâtre du cycle tragique de Laïos, Œdipe, Antigone et des Sept contre Thèbes.",
+      "hades_note": null
+    },
+    "mycenae": {
+      "headword": "Mycènes",
+      "aliases": [
+        "Mycenae"
+      ],
+      "epithet": "Citadelle « riche en or » de Persée et d'Agamemnon",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse (Argolide), entre Corinthe au nord et Argos au sud (~90 km au SO d'Athènes)",
+      "summary": "Puissante forteresse aux remparts cyclopéens fondée selon le mythe par Persée, puis siège du roi Eurysthée qui impose ses douze Travaux à Héraclès. Elle devient ensuite le royaume des Atrides, d'où Agamemnon rassemble les Grecs pour la guerre de Troie.",
+      "hades_note": null
+    },
+    "mount_erymanthus": {
+      "headword": "Érymanthe",
+      "aliases": [
+        "Mont Érymanthe",
+        "mont Érymanthe",
+        "Erymanthe"
+      ],
+      "epithet": "Massif montagneux sauvage du nord-ouest du Péloponnèse",
+      "lineage": "",
+      "location": "Nord-ouest du Péloponnèse (entre Arcadie et Achaïe), ~165 km à l'ouest d'Athènes",
+      "summary": "Chaîne montagneuse enneigée et boisée, hantée par les Centaures et repaire du gigantesque sanglier qu'Héraclès doit capturer vivant lors de son quatrième Travail. Ses pentes comptent aussi parmi les terrains de chasse favoris d'Artémis.",
+      "hades_note": null
+    },
+    "ceryneia": {
+      "headword": "Cérynie",
+      "aliases": [
+        "Mont Cérynie",
+        "Cérynée",
+        "Kérynie"
+      ],
+      "epithet": "Cité et collines d'Achaïe célèbres pour la biche d'Artémis",
+      "lineage": "",
+      "location": "Nord du Péloponnèse (Achaïe), sur la rive sud du golfe de Corinthe face à Delphes",
+      "summary": "Petite cité perchée sur les hauteurs dominant le golfe de Corinthe, dont les bois abritent la biche aux bois d'or et aux sabots d'airain consacrée à Artémis. Capturer cet animal rapide sans le blesser constitue le troisième Travail d'Héraclès.",
+      "hades_note": null
+    },
+    "stymphalus": {
+      "headword": "Stymphale",
+      "aliases": [
+        "Lac Stymphale",
+        "Lac de Stymphale",
+        "Stymphalia"
+      ],
+      "epithet": "Lac marécageux d'Arcadie repaire des oiseaux de bronze",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse (Arcadie), cuvette de montagne à ~40 km à l'ouest de Corinthe",
+      "summary": "Lac entouré de marais et de forêts épaisses où nichent de redoutables oiseaux carnivores aux plumes acérées comme des flèches. Pour son sixième Travail, Héraclès les fait s'envoler grâce à des crotales de bronze offerts par Athéna puis les abat à l'arc.",
+      "hades_note": null
+    },
+    "thrace": {
+      "headword": "Thrace",
+      "aliases": [
+        "Thrakè"
+      ],
+      "epithet": "Vaste région sauvage au nord de la mer Égée",
+      "lineage": "",
+      "location": "Extrême nord-est du monde grec, au nord de la mer Égée (entre Macédoine et mer Noire)",
+      "summary": "Terre montagneuse et froide associée au dieu guerrier Arès et au vent du Nord Borée, mais aussi patrie du musicien Orphée. Héraclès s'y rend pour dompter les juments carnivores du roi Diomède, et des alliés thraces combattent aux côtés de Troie.",
+      "hades_note": null
+    },
+    "troezen": {
+      "headword": "Trézène",
+      "aliases": [
+        "Troezen",
+        "Trœzène"
+      ],
+      "epithet": "Cité côtière d'Argolide, berceau de l'enfance de Thésée",
+      "lineage": "",
+      "location": "Sud-est de l'Argolide (Péloponnèse), face au golfe Saronique (~60 km au SO d'Athènes par la mer)",
+      "summary": "Royaume du sage roi Pitthée, où sa fille Éthra donne naissance à Thésée et l'élève en secret. C'est là que le jeune héros soulève le rocher dissimulant l'épée et les sandales d'Égée avant de partir vers Athènes, et là aussi que se déroule plus tard la tragédie de Phèdre et d'Hippolyte.",
+      "hades_note": null
+    },
+    "athens": {
+      "headword": "Athènes",
+      "aliases": [
+        "Athens",
+        "Athènes antique",
+        "Acropole"
+      ],
+      "epithet": "Cité d'Athéna et royaume unifié par Thésée",
+      "lineage": "",
+      "location": "Grèce centrale (Attique), sur le golfe Saronique — point de repère central entre Péloponnèse et Béotie",
+      "summary": "Grande cité de l'Attique placée sous la protection d'Athéna après que la déesse eut offert l'olivier aux habitants face à Poséidon. Gouvernée par Égée puis par Thésée, qui unifie les bourgades d'Attique autour de son Acropole, elle joue un rôle majeur dans le cycle de Thésée et la protection des suppliants.",
+      "hades_note": null
+    },
+    "epidaurus": {
+      "headword": "Épidaure",
+      "aliases": [
+        "Epidaurus",
+        "Épidauros"
+      ],
+      "epithet": "Cité d'Argolide, grand sanctuaire guérisseur d'Asclépios",
+      "lineage": "",
+      "location": "Côte est de l'Argolide (golfe Saronique), entre Trézène au SE et Corinthe au NO (~60 km au SO d'Athènes)",
+      "summary": "Cité côtière célèbre dans tout le monde grec pour son sanctuaire médical consacré au dieu Asclépios. C'est aussi près d'Épidaure que le jeune Thésée affronte son premier brigand, Périphétès le porteur de massue, sur la route terrestre de Trézène à Athènes.",
+      "hades_note": null
+    },
+    "crommyon": {
+      "headword": "Crommyon",
+      "aliases": [
+        "Krommyon"
+      ],
+      "epithet": "Bourgade de l'isthme de Corinthe terrorisée par une laie monstrueuse",
+      "lineage": "",
+      "location": "Isthme de Corinthe, rive nord du golfe Saronique entre Corinthe et Mégare (~55 km à l'ouest d'Athènes)",
+      "summary": "Village côtier situé sur la route reliant le Péloponnèse à Athènes, ravagé par une gigantesque truie sauvage nommée Phéa, fille de Typhon et d'Échidna. En chemin vers Athènes, le jeune Thésée abat la bête et libère la région.",
+      "hades_note": null
+    },
+    "marathon": {
+      "headword": "Marathon",
+      "aliases": [
+        "Plaine de Marathon"
+      ],
+      "epithet": "Plaine côtière d'Attique ravagée par le taureau de Crète",
+      "lineage": "",
+      "location": "Côte nord-est de l'Attique, face à l'île d'Eubée (~35 km au NE d'Athènes)",
+      "summary": "Vaste plaine côtière au nord-est d'Athènes où erre le redoutable taureau blanc autrefois ramené de Crète par Héraclès. Thésée s'y rend après avoir reçu l'hospitalité de la vieille Hécalé, maîtrise le taureau vivant et le ramène en triomphe à Athènes.",
+      "hades_note": null
+    },
+    "naxos": {
+      "headword": "Naxos",
+      "aliases": [
+        "Dia"
+      ],
+      "epithet": "Plus grande île des Cyclades, île d'Ariane et de Dionysos",
+      "lineage": "",
+      "location": "Mer Égée, au cœur des Cyclades, à mi-chemin entre la Crète au sud et Athènes au NO (~175 km au SE d'Athènes)",
+      "summary": "Île fertile de la mer Égée où le navire de Thésée fait escale en revenant de Crète après la victoire sur le Minotaure. C'est sur ses rivages que Thésée abandonne Ariane endormie et que le dieu Dionysos la découvre pour en faire son épouse.",
+      "hades_note": null
+    },
+    "delos": {
+      "headword": "Délos",
+      "aliases": [
+        "Delos",
+        "Ortygie"
+      ],
+      "epithet": "Île sacrée des Cyclades, lieu de naissance d'Artémis et d'Apollon",
+      "lineage": "",
+      "location": "Mer Égée, petite île au centre des Cyclades, juste au NO de Naxos (~145 km au SE d'Athènes)",
+      "summary": "Ancienne île flottante fixée au fond de la mer pour offrir un refuge à Léto poursuivie par la jalousie d'Héra, elle voit naître les jumeaux Artémis et Apollon sous un palmier. En revenant de Crète, Thésée y fait escale pour consacrer la danse de la grue à Apollon.",
+      "hades_note": null
+    },
+    "corinth": {
+      "headword": "Corinthe",
+      "aliases": [
+        "Corinth",
+        "Corinthe antique",
+        "Isthme de Corinthe"
+      ],
+      "epithet": "Cité marchande de l'isthme reliant Péloponnèse et Grèce centrale",
+      "lineage": "",
+      "location": "Isthme de Corinthe, entre le golfe de Corinthe (ouest) et le golfe Saronique (est), ~75 km à l'ouest d'Athènes",
+      "summary": "Carrefour maritime et terrestre stratégique fondé par le rusé Sisyphe et patrie du héros Bellérophon (dompteur de Pégase). C'est à la cour de Corinthe que le roi Polybe et la reine Périboée élèvent Œdipe, et là aussi que Jason et Médée se réfugient plus tard.",
+      "hades_note": null
+    },
+    "mount_phikion": {
+      "headword": "Phicion",
+      "aliases": [
+        "Mont Phicion",
+        "mont Phicion",
+        "Phikion",
+        "Mont Phikion"
+      ],
+      "epithet": "Éperon rocheux de Béotie où se tient le Sphinx de Thèbes",
+      "lineage": "",
+      "location": "Grèce centrale (Béotie), crête rocheuse à ~12 km au NO de Thèbes sur la route venant de Delphes",
+      "summary": "Colline escarpée surplombant la plaine thébaine, traditionnellement nommée d'après le Sphinx (Phix en dialecte béotien) qui s'y perchait pour arrêter les voyageurs et leur poser sa célèbre énigme. C'est sur ce rocher qu'Œdipe affronte le monstre et délivre Thèbes.",
+      "hades_note": null
+    },
+    "argos_city": {
+      "headword": "Argos",
+      "aliases": [
+        "Cité d'Argos"
+      ],
+      "epithet": "Très ancienne cité d'Argolide consacrée à Héra",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse (Argolide), juste au sud de Mycènes (~100 km au SO d'Athènes)",
+      "summary": "L'une des plus anciennes cités de Grèce, chère à la déesse Héra, d'où sont issus Persée, les Danaïdes et le héros Diomède. Sous le roi Adraste, elle arme l'expédition des Sept contre Thèbes, et son nom désigne souvent chez Homère l'ensemble des Grecs (les Argiens).",
+      "hades_note": null
+    },
+    "sparta": {
+      "headword": "Sparte",
+      "aliases": [
+        "Sparta",
+        "Lacédémone"
+      ],
+      "epithet": "Royaume de Ménélas et d'Hélène au pied du mont Taygète",
+      "lineage": "",
+      "location": "Sud-est du Péloponnèse (Laconie), dans la vallée de l'Eurotas au pied du Taygète (~150 km au SO d'Athènes)",
+      "summary": "Cité royale gouvernée par Tyndare et Léda, patrie d'Hélène, de Clytemnestre et des jumeaux Dioscures (Castor et Pollux). C'est de son palais, sous le règne de Ménélas, que Pâris enlève Hélène, déclenchant la guerre de Troie ; Télémaque s'y rend aussi dans L'Odyssée.",
+      "hades_note": null
+    },
+    "olympia": {
+      "headword": "Olympie",
+      "aliases": [
+        "Olympia"
+      ],
+      "epithet": "Grand sanctuaire de Zeus et berceau des Jeux olympiques",
+      "lineage": "",
+      "location": "Ouest du Péloponnèse (Élide), dans une vallée verdoyante près du fleuve Alphée (~185 km à l'ouest d'Athènes)",
+      "summary": "Sanctuaire panhellénique consacré à Zeus — à ne pas confondre avec le mont Olympe au nord de la Grèce — où la légende situe la course de chars de Pélops contre le roi Œnomaos. Selon le mythe, Héraclès y institua les Jeux olympiques après sa victoire sur le roi Augias.",
+      "hades_note": null
+    },
+    "nemea": {
+      "headword": "Némée",
+      "aliases": [
+        "Nemea"
+      ],
+      "epithet": "Vallée d'Argolide repaire du lion invincible",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse, vallée entre Corinthe et Mycènes (~90 km à l'ouest d'Athènes)",
+      "summary": "Vallée boisée où rôdait le lion à la peau impénétrable que le jeune Héraclès étouffe à mains nues lors de son premier Travail. Elle devient ensuite le site des Jeux néméens, fondés selon la tradition par les Sept chefs en marche contre Thèbes.",
+      "hades_note": null
+    },
+    "lerna": {
+      "headword": "Lerne",
+      "aliases": [
+        "Lerna",
+        "Marais de Lerne"
+      ],
+      "epithet": "Marais côtiers d'Argolide abritant l'Hydre aux têtes multiples",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse (Argolide), bord du golfe d'Argos juste au sud d'Argos",
+      "summary": "Sources et marécages réputés ouvrir un passage vers les Enfers, où vivait la monstrueuse Hydre venimeuse dont les têtes repoussaient une fois coupées. Héraclès, aidé de son neveu Iolaos, l'y terrasse lors de son deuxième Travail.",
+      "hades_note": null
+    },
+    "tiryns": {
+      "headword": "Tirynthe",
+      "aliases": [
+        "Tiryns"
+      ],
+      "epithet": "Forteresse cyclopéenne liée à Héraclès et Eurysthée",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse (Argolide), plaine d'Argos juste à l'est d'Argos et au sud de Mycènes",
+      "summary": "Citadelle aux murailles gigantesques bâties selon la légende par les Cyclopes pour le roi Proétos. Souvent associée à Mycènes comme résidence d'Eurysthée et d'Héraclès, elle accueille aussi Bellérophon avant son exil en Lycie.",
+      "hades_note": null
+    },
+    "pylos": {
+      "headword": "Pylos",
+      "aliases": [
+        "Pýlos"
+      ],
+      "epithet": "Royaume côtier du sage roi Nestor",
+      "lineage": "",
+      "location": "Sud-ouest du Péloponnèse (Messénie), sur la côte de la mer Ionienne (~210 km au SO d'Athènes)",
+      "summary": "Port sablonneux gouverné par le vieux et sage roi Nestor, conseiller respecté des Grecs devant Troie et premier hôte de Télémaque parti à la recherche d'Ulysse. C'est aussi près de Pylos que le bébé Hermès cache les vaches dérobées à Apollon.",
+      "hades_note": null
+    },
+    "cape_malea": {
+      "headword": "Cap Malée",
+      "aliases": [
+        "Malée",
+        "Cap Maléas"
+      ],
+      "epithet": "Promontoire redouté aux vents furieux au sud du Péloponnèse",
+      "lineage": "",
+      "location": "Extrémité sud-est du Péloponnèse (Laconie), face à l'île de Cythère",
+      "summary": "Cap battu par des courants et des bourrasques imprévisibles que les marins grecs craignaient plus que tout. Dans L'Odyssée, une tempête y dévie les navires d'Ulysse au moment où il contournait la Grèce vers Ithaque, le projetant pour dix ans dans des mers inconnues.",
+      "hades_note": null
+    },
+    "eleusis": {
+      "headword": "Éleusis",
+      "aliases": [
+        "Eleusis"
+      ],
+      "epithet": "Sanctuaire des Mystères de Déméter et Perséphone",
+      "lineage": "",
+      "location": "Attique, côte du golfe Saronique face à Salamine (~20 km à l'ouest d'Athènes)",
+      "summary": "Cité sacrée où Déméter, endeuillée par l'enlèvement de Perséphone, trouve accueil chez le roi Céléos et fonde les célèbres Mystères célébrant le cycle des saisons et la vie après la mort. Sur son chemin vers Athènes, Thésée y vainc aussi le lutteur cruel Cercyon.",
+      "hades_note": null
+    },
+    "megara_city": {
+      "headword": "Mégare",
+      "aliases": [
+        "Cité de Mégare"
+      ],
+      "epithet": "Cité côtière entre Corinthe et Athènes",
+      "lineage": "",
+      "location": "Entre l'isthme de Corinthe et l'Attique, face à Salamine (~35 km à l'ouest d'Athènes)",
+      "summary": "Cité maritime gouvernée par le roi Nisos (frère d'Égée), dont la fille Scylla trahit le père par amour pour Minos lors de l'invasion crétoise. Les falaises voisines abritaient aussi le brigand Sciron, précipité dans la mer par Thésée.",
+      "hades_note": null
+    },
+    "aulis": {
+      "headword": "Aulis",
+      "aliases": [
+        "Port d'Aulis"
+      ],
+      "epithet": "Port de Béotie où se rassemble la flotte grecque vers Troie",
+      "lineage": "",
+      "location": "Côte est de la Béotie, sur le détroit séparant le continent de l'Eubée (~55 km au nord d'Athènes)",
+      "summary": "Rade abritée où les mille navires d'Agamemnon se réunissent avant d'appareiller pour Troie, mais restent paralysés par des vents contraires envoyés par Artémis. C'est là qu'Agamemnon consent au sacrifice de sa fille Iphigénie pour débloquer la flotte.",
+      "hades_note": null
+    },
+    "orchomenus": {
+      "headword": "Orchomène",
+      "aliases": [
+        "Orchomenus",
+        "Orchomène de Béotie"
+      ],
+      "epithet": "Riche cité des Minyens et sanctuaire des Charites",
+      "lineage": "",
+      "location": "Grèce centrale (nord-ouest de la Béotie), entre Thèbes et Delphes (~90 km au NO d'Athènes)",
+      "summary": "Ancienne cité opulente célèbre pour le culte des Charites (Grâces), gouvernée par Athamas (père de Phrixos et Hellé) puis par le roi Erginos. Rivale historique de Thèbes, elle perd son hégémonie lorsque le jeune Héraclès repousse les Minyens.",
+      "hades_note": null
+    },
+    "calydon": {
+      "headword": "Calydon",
+      "aliases": [
+        "Kalydon"
+      ],
+      "epithet": "Cité d'Étolie théâtre de la grande chasse au sanglier",
+      "lineage": "",
+      "location": "Ouest de la Grèce centrale (Étolie), près de l'entrée ouest du golfe de Corinthe (~195 km à l'ouest d'Athènes)",
+      "summary": "Royaume du roi Œnée et de son fils Méléagre, ravagé par un sanglier gigantesque qu'Artémis envoie après avoir été oubliée lors d'un sacrifice. La chasse au sanglier de Calydon réunit les plus grands héros de Grèce, dont Atalante, Thésée, Jason et Pélée.",
+      "hades_note": null
+    },
+    "iolcus": {
+      "headword": "Iolcos",
+      "aliases": [
+        "Iolcus",
+        "Iolkos"
+      ],
+      "epithet": "Port de Thessalie d'où partent Jason et les Argonautes",
+      "lineage": "",
+      "location": "Est de la Thessalie, au fond du golfe Pagasétique au pied du mont Pélion (~170 km au NNO d'Athènes)",
+      "summary": "Cité côtière dont le trône est usurpé par Pélias aux dépens de son demi-frère Éson, père de Jason. C'est de son port que l'Argo appareille avec les Argonautes à la conquête de la Toison d'or en Colchide.",
+      "hades_note": null
+    },
+    "dodona": {
+      "headword": "Dodone",
+      "aliases": [
+        "Dodona"
+      ],
+      "epithet": "Plus ancien oracle de Zeus en Épire",
+      "lineage": "",
+      "location": "Nord-ouest de la Grèce (Épire), vallée de montagne à ~310 km au NO d'Athènes",
+      "summary": "Sanctuaire vénérable où les prêtres interprétaient la volonté de Zeus dans le bruissement des feuilles d'un chêne sacré. Athéna tailla la proue parlante du navire Argo dans l'un de ses rameaux, et Ulysse évoque son oracle dans L'Odyssée.",
+      "hades_note": null
+    },
+    "brauron": {
+      "headword": "Brauron",
+      "aliases": [
+        "Braurôn"
+      ],
+      "epithet": "Grand sanctuaire attique d'Artémis et des jeunes filles",
+      "lineage": "",
+      "location": "Côte est de l'Attique, face à la mer Égée (~25 km à l'est d'Athènes)",
+      "summary": "Sanctuaire rural d'Artémis où les jeunes Athéniennes participaient à des rites initiatiques surnommés « les Ourses » pour honorer la déesse. Selon la tradition tragique, Iphigénie devint prêtresse à Brauron après son retour de Tauride.",
+      "hades_note": null
+    },
+    "phthia": {
+      "headword": "Phthie",
+      "aliases": [
+        "Phthia",
+        "Phthiotide"
+      ],
+      "epithet": "Royaume de Pélée, patrie d'Achille et des Myrmidons",
+      "lineage": "",
+      "location": "Sud de la Thessalie, au nord du golfe Maliaque (~150 km au NO d'Athènes)",
+      "summary": "Terre fertile du nord de la Grèce gouvernée par le roi Pélée et patrie de son fils Achille ainsi que de ses guerriers myrmidons. Dans L'Iliade, Achille évoque avec nostalgie son retour possible à Phthie plutôt qu'une gloire brève devant Troie.",
+      "hades_note": null
+    },
+    "peloponnese": {
+      "headword": "Péloponnèse",
+      "aliases": [
+        "Peloponnese",
+        "Île de Pélops"
+      ],
+      "epithet": "Grande presqu'île du sud de la Grèce (« île de Pélops »)",
+      "lineage": "",
+      "location": "Sud de la Grèce continentale, reliée au reste du pays par l'étroit isthme de Corinthe",
+      "summary": "Immense péninsule montagneuse qui tire son nom du héros Pélops, ancêtre des Atrides. Elle rassemble la plupart des grands théâtres mythologiques du sud — Mycènes, Argos, Sparte, Corinthe, Olympie, Trézène, Némée, Lerne et l'Arcadie.",
+      "hades_note": null
+    },
+    "attica": {
+      "headword": "Attique",
+      "aliases": [
+        "Attica"
+      ],
+      "epithet": "Péninsule d'Athènes unifiée par Thésée",
+      "lineage": "",
+      "location": "Est de la Grèce centrale, presqu'île triangulaire s'avançant dans la mer Égée autour d'Athènes",
+      "summary": "Territoire entourant Athènes et comprenant Éleusis, Marathon et Brauron. Autrefois divisée en bourgs rivaux, l'Attique est politiquement unifiée par Thésée autour d'Athènes et accueille de nombreux récits liés à Athéna, Déméter et Artémis.",
+      "hades_note": null
+    },
+    "boeotia": {
+      "headword": "Béotie",
+      "aliases": [
+        "Boeotia"
+      ],
+      "epithet": "Région fertile de Thèbes, d'Orchomène et du mont Hélicon",
+      "lineage": "",
+      "location": "Grèce centrale, immédiatement au nord-ouest de l'Attique entre le golfe de Corinthe et l'Eubée",
+      "summary": "Région de plaines et de montagnes sacrées dominée par Thèbes et Orchomène, et bordée par les monts Hélicon et Cithéron ainsi que le port d'Aulis. Elle est au cœur des légendes de Cadmos, d'Œdipe, d'Héraclès, des Muses et de Narcisse.",
+      "hades_note": null
+    },
+    "arcadia": {
+      "headword": "Arcadie",
+      "aliases": [
+        "Arcadia"
+      ],
+      "epithet": "Hauts plateaux pastoraux et boisés au cœur du Péloponnèse",
+      "lineage": "",
+      "location": "Centre montagneux du Péloponnèse, sans accès à la mer, encadré par l'Argolide, la Laconie et l'Élide",
+      "summary": "Région sauvage de montagnes et de forêts profondes, berceau du dieu Hermès (au mont Cyllène) et domaine du dieu berger Pan. Elle est aussi le cadre des mythes du roi Lycaon, de la nymphe Callisto, de la chasseresse Atalante et de plusieurs Travaux d'Héraclès.",
+      "hades_note": null
+    },
+    "thessaly": {
+      "headword": "Thessalie",
+      "aliases": [
+        "Thessaly"
+      ],
+      "epithet": "Grande plaine du nord de la Grèce, terre des Centaures et d'Achille",
+      "lineage": "",
+      "location": "Nord-est de la Grèce continentale, vaste plaine bordée par l'Olympe au nord et le mont Pélion à l'est",
+      "summary": "Terre réputée pour ses chevaux, ses magiciennes et ses grands héros, englobant Iolcos (Jason), Phthie (Achille) et les montagnes des Centaures et des Lapithes. Le mont Olympe s'élève à sa frontière septentrionale.",
+      "hades_note": "Dans Hadès II, la Faille de Thessalie constitue la deuxième grande région de la route de surface, traversée de navire en navire par Mélinoé en route vers le mont Olympe."
+    },
+    "argolis": {
+      "headword": "Argolide",
+      "aliases": [
+        "Argolis"
+      ],
+      "epithet": "Terre des grandes citadelles du nord-est du Péloponnèse",
+      "lineage": "",
+      "location": "Nord-est du Péloponnèse, presqu'île entre le golfe d'Argos et le golfe Saronique",
+      "summary": "Région clé de l'âge héroïque concentrant Argos, Mycènes, Tirynthe, Épidaure, Trézène, Némée et Lerne. Elle forme le berceau des cycles de Persée, d'Héraclès, de Thésée enfant et des Atrides.",
+      "hades_note": null
+    },
+    "laconia": {
+      "headword": "Laconie",
+      "aliases": [
+        "Laconia",
+        "Lacédémone (région)"
+      ],
+      "epithet": "Région de Sparte et du mont Taygète",
+      "lineage": "",
+      "location": "Sud-est du Péloponnèse, autour de Sparte jusqu'au cap Malée et au cap Ténare",
+      "summary": "Territoire entourant le royaume de Sparte, encadré par le mont Taygète et prolongé au sud par les caps Malée et Ténare (où se trouvait l'une des entrées mythiques des Enfers). Patrie d'Hélène, des Dioscures et d'Hyacinthe.",
+      "hades_note": null
+    },
+    "elis": {
+      "headword": "Élide",
+      "aliases": [
+        "Elis"
+      ],
+      "epithet": "Région fertile d'Olympie et du roi Augias",
+      "lineage": "",
+      "location": "Nord-ouest du Péloponnèse, donnant sur la mer Ionienne (~190 km à l'ouest d'Athènes)",
+      "summary": "Plaine occidentale arrosée par les fleuves Alphée et Pénée, célèbre à la fois pour le sanctuaire d'Olympie et pour le royaume d'Augias. C'est en Élide qu'Héraclès accomplit le nettoyage des écuries d'Augias et fonde selon le mythe les Jeux olympiques.",
+      "hades_note": null
+    },
+    "aegean_sea": {
+      "headword": "Mer Égée",
+      "aliases": [
+        "Aegean Sea"
+      ],
+      "epithet": "Mer parsemée d'îles entre la Grèce et l'Asie Mineure",
+      "lineage": "",
+      "location": "Bassin maritime entre la Grèce à l'ouest, la côte d'Asie Mineure (Troie) à l'est et la Crète au sud",
+      "summary": "Grande mer intérieure constellée d'archipels (Cyclades, Sporades, Dodécanèse) qui relie toutes les cités grecques à la Crète et à Troie. Selon le mythe, elle doit son nom au roi d'Athènes Égée, qui s'y précipita du haut du cap Sounion en apercevant la voile noire du navire de Thésée.",
+      "hades_note": null
+    },
+    "hellespont": {
+      "headword": "Hellespont",
+      "aliases": [
+        "Dardanelles",
+        "Détroit des Dardanelles"
+      ],
+      "epithet": "Détroit étroit entre l'Égée et la mer de Marmara (« mer d'Hellé »)",
+      "lineage": "",
+      "location": "Nord-est de la mer Égée, bras de mer séparant l'Europe (Thrace) de l'Asie Mineure juste au nord de Troie",
+      "summary": "Passage maritime stratégique reliant la mer Égée à la mer de Marmara puis à la mer Noire (route des Argonautes), tout proche de Troie. Il tient son nom de la princesse Hellé, tombée dans ses eaux alors qu'elle fuyait sur le bélier ailé à la Toison d'or avec son frère Phrixos.",
+      "hades_note": null
+    },
+    "mount_parnassus": {
+      "headword": "Parnasse",
+      "aliases": [
+        "Mont Parnasse",
+        "mont Parnasse"
+      ],
+      "epithet": "Montagne sacrée d'Apollon et des Muses dominant Delphes",
+      "lineage": "",
+      "location": "Grèce centrale (Phocide), immédiatement au-dessus du sanctuaire de Delphes (~115 km au NO d'Athènes)",
+      "summary": "Haut massif consacré à Apollon, à Dionysos et aux Muses, symbole de l'inspiration poétique. Selon la légende du Déluge, c'est sur son sommet que s'échoue l'arche de Deucalion et Pyrrha pour repeupler la terre.",
+      "hades_note": null
+    },
+    "mount_helicon": {
+      "headword": "Hélicon",
+      "aliases": [
+        "Mont Hélicon",
+        "mont Hélicon",
+        "Helicon"
+      ],
+      "epithet": "Montagne de Béotie, séjour privilégié des neuf Muses",
+      "lineage": "",
+      "location": "Grèce centrale (Béotie), entre Thèbes à l'est et Delphes à l'ouest (~90 km au NO d'Athènes)",
+      "summary": "Massif boisé célébré par le poète Hésiode comme la demeure favorite des neuf Muses, qui dansent autour de ses sources sacrées. C'est sur ses flancs que le cheval ailé Pégase fait jaillir d'un coup de sabot la source poétique d'Hippocrène.",
+      "hades_note": null
+    },
+    "mount_cithaeron": {
+      "headword": "Cithéron",
+      "aliases": [
+        "Mont Cithéron",
+        "mont Cithéron",
+        "Cithaeron"
+      ],
+      "epithet": "Chaîne montagneuse sauvage entre l'Attique et Thèbes",
+      "lineage": "",
+      "location": "Frontière naturelle entre l'Attique (sud) et la Béotie/Thèbes (nord), ~45 km au NO d'Athènes",
+      "summary": "Massif forestier consacré à Dionysos et lieu de nombreux épisodes du cycle thébain : Œdipe nourrisson y est exposé puis sauvé par un berger, le roi Penthée y est déchiré par les Bacchantes, Actéon y surprend Artémis au bain et le jeune Héraclès y abat son premier lion.",
+      "hades_note": null
+    },
+    "mount_cyllene": {
+      "headword": "Cyllène",
+      "aliases": [
+        "Mont Cyllène",
+        "mont Cyllène",
+        "Cyllene"
+      ],
+      "epithet": "Sommet d'Arcadie où naît le dieu Hermès",
+      "lineage": "",
+      "location": "Nord de l'Arcadie (Péloponnèse), juste au nord du lac Stymphale (~115 km à l'ouest d'Athènes)",
+      "summary": "Haute montagne péloponnésienne abritant la grotte secrète de la nymphe Maïa, où Hermès voit le jour avant de fabriquer sa première lyre avec une carapace de tortue. C'est le point de départ absolu du Feuilleton d'Hermès.",
+      "hades_note": null
+    },
+    "mount_pelion": {
+      "headword": "Pélion",
+      "aliases": [
+        "Mont Pélion",
+        "mont Pélion",
+        "Pelion"
+      ],
+      "epithet": "Montagne boisée de Thessalie, domaine du centaure Chiron",
+      "lineage": "",
+      "location": "Côte est de la Thessalie, dominant le port d'Iolcos face à la mer Égée (~170 km au nord d'Athènes)",
+      "summary": "Massif couvert de forêts où le sage centaure Chiron instruit dans sa grotte les plus grands héros (Achille, Jason, Asclépios). Ses pentes accueillent aussi les noces de Pélée et Thétis (avec la pomme d'Éris) et fournissent les pins servant à bâtir le navire Argo.",
+      "hades_note": null
+    },
+    "mount_ida_crete": {
+      "headword": "Ida",
+      "aliases": [
+        "Mont Ida",
+        "mont Ida",
+        "Psiloritis"
+      ],
+      "epithet": "Plus haut sommet de Crète, refuge de Zeus enfant",
+      "lineage": "",
+      "location": "Centre de l'île de Crète, au sud-ouest de Cnossos (~315 km au sud d'Athènes)",
+      "summary": "Massif montagneux culminant au cœur de la Crète, dans une grotte duquel la Titanide Rhéa cache Zeus nouveau-né pour le soustraire à l'appétit de Cronos. Il y est nourri par la chèvre Amalthée tandis que les Courètes couvrent ses pleurs en entrechoquant leurs boucliers.",
+      "hades_note": null
+    },
+    "mount_ida_troy": {
+      "headword": "Ida",
+      "aliases": [
+        "Ida de Troade"
+      ],
+      "epithet": "Massif de Troade surplombant la plaine de Troie",
+      "lineage": "",
+      "location": "Nord-ouest de l'Asie Mineure (Troade), juste au sud-est de Troie face à l'île de Lesbos",
+      "summary": "Montagne aux mille sources où le prince troyen Pâris garde ses troupeaux lorsqu'il est choisi pour juger la beauté d'Héra, Athéna et Aphrodite, et d'où Zeus enlève Ganymède. Dans L'Iliade, Zeus siège sur ses cimes pour observer les batailles autour de Troie.",
+      "hades_note": null
+    },
+    "mount_taygetus": {
+      "headword": "Taygète",
+      "aliases": [
+        "Mont Taygète",
+        "mont Taygète"
+      ],
+      "epithet": "Chaîne montagneuse escarpée dominant Sparte",
+      "lineage": "",
+      "location": "Sud du Péloponnèse, chaîne séparant la Laconie (Sparte à l'est) de la Messénie (à l'ouest)",
+      "summary": "Imposant massif enneigé nommé d'après la Pléiade Taygète, que la déesse Artémis affectionne particulièrement pour courir les bois avec sa suite de nymphes. Il forme le décor majestueux du royaume de Sparte.",
+      "hades_note": null
+    },
+    "mount_etna": {
+      "headword": "Etna",
+      "aliases": [
+        "Mont Etna",
+        "mont Etna",
+        "Aetna"
+      ],
+      "epithet": "Grand volcan de Sicile abritant les forges d'Héphaïstos",
+      "lineage": "",
+      "location": "Côte est de la Sicile (Méditerranée centrale), ~780 km à l'ouest d'Athènes",
+      "summary": "Volcan actif sous lequel Zeus aurait enseveli le monstre Typhon (ou le Géant Encelade), expliquant ses grondements et ses coulées de lave. La tradition y place aussi les forges souterraines d'Héphaïstos et des Cyclopes forgeant la foudre.",
+      "hades_note": null
+    },
+    "caucasus": {
+      "headword": "Caucase",
+      "aliases": [
+        "Monts du Caucase",
+        "Mont Caucase"
+      ],
+      "epithet": "Chaîne montagneuse aux confins nord-est du monde antique",
+      "lineage": "",
+      "location": "Aux confins nord-est du monde grec, entre la mer Noire (Colchide) et la mer Caspienne",
+      "summary": "Montagnes glacées et inaccessibles marquant l'extrémité orientale de la terre connue des Grecs. C'est sur l'un de ses rochers escarpés que Zeus fait enchaîner le Titan Prométhée pour avoir dérobé le feu aux dieux, avant qu'Héraclès ne vienne le délivrer.",
+      "hades_note": null
+    },
+    "crete": {
+      "headword": "Crète",
+      "aliases": [
+        "Crete"
+      ],
+      "epithet": "Grande île méridionale de Zeus enfant et du roi Minos",
+      "lineage": "",
+      "location": "Sud de la mer Égée, grande île allongée d'ouest en est fermant le bassin égéen (~300 km au sud d'Athènes)",
+      "summary": "Île puissante et prospère où Zeus est élevé en secret et où il emporte la princesse Europe sous forme de taureau. Gouvernée par Minos depuis Cnossos, la Crète est le théâtre des mythes du Labyrinthe, du Minotaure, de Dédale et Icare, d'Ariane et du géant Talos.",
+      "hades_note": null
+    },
+    "knossos": {
+      "headword": "Cnossos",
+      "aliases": [
+        "Knossos",
+        "Palais de Cnossos"
+      ],
+      "epithet": "Capitale palatiale du roi Minos en Crète",
+      "lineage": "",
+      "location": "Côte nord-centrale de la Crète, à quelques kilomètres de la mer Égée (~315 km au SSE d'Athènes)",
+      "summary": "Immense palais minoen aux couloirs enchevêtrés ayant inspiré le mythe du Labyrinthe conçu par l'architecte Dédale pour enfermer le Minotaure. C'est à la cour de Cnossos que Thésée rencontre Ariane et affronte le monstre.",
+      "hades_note": null
+    },
+    "ithaca": {
+      "headword": "Ithaque",
+      "aliases": [
+        "Ithaca"
+      ],
+      "epithet": "Île ionienne escarpée, royaume d'Ulysse",
+      "lineage": "",
+      "location": "Mer Ionienne, à l'ouest de la Grèce continentale face à l'entrée du golfe de Corinthe (~270 km à l'ouest d'Athènes)",
+      "summary": "Petite île rocailleuse mais chérie par son roi Ulysse, qui met dix ans à la regagner après la chute de Troie tout au long de L'Odyssée. Durant son absence, son épouse Pénélope et son fils Télémaque y résistent aux prétendants qui occupent le palais.",
+      "hades_note": null
+    },
+    "salamis": {
+      "headword": "Salamine",
+      "aliases": [
+        "Salamis"
+      ],
+      "epithet": "Île du golfe Saronique, royaume de Télamon et d'Ajax",
+      "lineage": "",
+      "location": "Golfe Saronique, tout près de la côte d'Athènes et d'Éleusis (~20 km à l'ouest d'Athènes)",
+      "summary": "Île voisine d'Athènes gouvernée par le héros Télamon, compagnon d'Héraclès et père d'Ajax le Grand et de Teucros. Elle fournit également à Thésée son pilote Nausithoos pour l'expédition vers la Crète.",
+      "hades_note": null
+    },
+    "aegina": {
+      "headword": "Égine",
+      "aliases": [
+        "Aegina"
+      ],
+      "epithet": "Île du golfe Saronique, royaume du juste roi Éaque",
+      "lineage": "",
+      "location": "Centre du golfe Saronique, à mi-chemin entre Athènes au nord et Trézène au sud (~35 km au SO d'Athènes)",
+      "summary": "Île nommée d'après la nymphe Égine aimée de Zeus et gouvernée par leur fils le roi Éaque, grand-père d'Achille et d'Ajax. Après une peste qui décima l'île, Zeus la repeupla à la prière d'Éaque en changeant des fourmis en hommes — les premiers Myrmidons.",
+      "hades_note": null
+    },
+    "euboea": {
+      "headword": "Eubée",
+      "aliases": [
+        "Euboea"
+      ],
+      "epithet": "Longue île longeant la côte est de l'Attique et de la Béotie",
+      "lineage": "",
+      "location": "Ouest de la mer Égée, séparée de la Béotie (Aulis) et de l'Attique (Marathon) par un étroit chenal",
+      "summary": "Deuxième plus grande île de Grèce, célèbre dans les mythes pour ses dangereux récifs du cap Capharée où Nauplios fait échouer une partie de la flotte grecque au retour de Troie. Héraclès y assiège aussi la cité d'Œchalie, et Artémis y est honorée au cap Artémision.",
+      "hades_note": null
+    },
+    "lemnos": {
+      "headword": "Lemnos",
+      "aliases": [
+        "Île de Lemnos"
+      ],
+      "epithet": "Île volcanique d'Héphaïstos au nord de la mer Égée",
+      "lineage": "",
+      "location": "Nord de la mer Égée, entre la Thrace et la côte de Troie (~250 km au NE d'Athènes)",
+      "summary": "Île où tombe Héphaïstos lorsqu'il est précipité de l'Olympe et où il installe l'une de ses forges légendaires. Elle accueille ensuite les Argonautes chez la reine Hypsipyle, puis sert de lieu d'exil solitaire pendant dix ans à l'archer Philoctète durant la guerre de Troie.",
+      "hades_note": null
+    },
+    "skyros": {
+      "headword": "Scyros",
+      "aliases": [
+        "Skyros"
+      ],
+      "epithet": "Île égéenne du roi Lycomède, refuge d'Achille et dernier exil de Thésée",
+      "lineage": "",
+      "location": "Mer Égée (Sporades), à l'est de l'île d'Eubée (~130 km au NE d'Athènes)",
+      "summary": "Île escarpée où la nymphe Thétis cache le jeune Achille déguisé en jeune fille à la cour de Lycomède jusqu'à ce que la ruse d'Ulysse le démasque. C'est également sur les falaises de Scyros que Thésée, exilé d'Athènes, trouve la mort trahi par le même roi.",
+      "hades_note": null
+    },
+    "cythera": {
+      "headword": "Cythère",
+      "aliases": [
+        "Cythera",
+        "Kythira"
+      ],
+      "epithet": "Île consacrée à Aphrodite au sud du Péloponnèse",
+      "lineage": "",
+      "location": "Extrémité sud-ouest de la mer Égée, juste au sud du cap Malée entre Péloponnèse et Crète",
+      "summary": "Île balayée par les vents que la tradition hésiodique associe à la naissance d'Aphrodite — souvent surnommée « Cythérée » — sortie de l'écume marine avant d'aborder à Chypre. Elle abritait l'un des plus anciens temples de la déesse de l'amour.",
+      "hades_note": null
+    },
+    "samos": {
+      "headword": "Samos",
+      "aliases": [
+        "Île de Samos"
+      ],
+      "epithet": "Île orientale de l'Égée, lieu de naissance et grand sanctuaire d'Héra",
+      "lineage": "",
+      "location": "Est de la mer Égée, tout près de la côte d'Asie Mineure et d'Éphèse (~275 km à l'est d'Athènes)",
+      "summary": "Grande île boisée considérée par de nombreux Grecs comme le lieu de naissance d'Héra, au bord du fleuve Imbrasos. Elle abritait l'Héraion, l'un des temples les plus vastes et les plus vénérés de la reine des dieux.",
+      "hades_note": null
+    },
+    "lesbos": {
+      "headword": "Lesbos",
+      "aliases": [
+        "Île de Lesbos"
+      ],
+      "epithet": "Grande île du nord-est de l'Égée face à Troie",
+      "lineage": "",
+      "location": "Nord-est de la mer Égée, juste au sud de Troie et du mont Ida de Troade (~260 km au NE d'Athènes)",
+      "summary": "Île célèbre pour sa tradition poétique et musicale : selon le mythe, la tête et la lyre d'Orphée, emportées par les flots depuis la Thrace, s'y échouèrent en chantant encore. Pendant la guerre de Troie, Achille y mène aussi des raids contre les alliés troyens.",
+      "hades_note": null
+    },
+    "chios": {
+      "headword": "Chios",
+      "aliases": [
+        "Chíos"
+      ],
+      "epithet": "Île de l'Égée orientale liée au chasseur Orion et à Homère",
+      "lineage": "",
+      "location": "Est de la mer Égée, entre Lesbos au nord et Samos au sud (~205 km à l'est d'Athènes)",
+      "summary": "Île réputée pour ses vins et revendiquée comme la patrie du poète Homère. Dans le mythe du géant chasseur Orion, c'est à Chios que le roi Œnopion l'aveugle avant qu'Hélios ne lui rende la vue.",
+      "hades_note": null
+    },
+    "rhodes": {
+      "headword": "Rhodes",
+      "aliases": [
+        "Île de Rhodes"
+      ],
+      "epithet": "Île ensoleillée du sud-est de l'Égée consacrée à Hélios",
+      "lineage": "",
+      "location": "Sud-est de la mer Égée, face à la côte sud-ouest d'Asie Mineure (~420 km au SE d'Athènes)",
+      "summary": "Île que le dieu solaire Hélios, absent lors du partage du monde entre les Olympiens, obtient de Zeus en la voyant émerger des eaux. Il s'y unit à la nymphe Rhodé, et ses habitants (dont le héros Tlépolème à Troie) y honoraient particulièrement le Soleil.",
+      "hades_note": null
+    },
+    "seriphos": {
+      "headword": "Sérifos",
+      "aliases": [
+        "Sériphos",
+        "Seriphos"
+      ],
+      "epithet": "Île des Cyclades où grandit le héros Persée",
+      "lineage": "",
+      "location": "Mer Égée (Cyclades occidentales), à l'ouest de Naxos (~115 km au SE d'Athènes)",
+      "summary": "Petite île rocheuse où échoue le coffre en bois contenant Danaé et son bébé Persée, recueillis par le pêcheur Dictys. Son roi tyrannique Polydecte envoie Persée conquérir la tête de la Gorgone Méduse, avant d'être lui-même pétrifié au retour du héros.",
+      "hades_note": null
+    },
+    "cyclades": {
+      "headword": "Cyclades",
+      "aliases": [
+        "Archipel des Cyclades"
+      ],
+      "epithet": "Archipel formant un cercle sacré autour de Délos",
+      "lineage": "",
+      "location": "Centre-sud de la mer Égée, entre Athènes au nord-ouest et la Crète au sud",
+      "summary": "Ensemble d'îles grecques dont le nom (« en cercle ») évoque la couronne qu'elles forment autour de l'île sacrée de Délos. Naxos, Délos et Sérifos comptent parmi ses étapes les plus célèbres dans les récits de Thésée, d'Artémis et de Persée.",
+      "hades_note": null
+    },
+    "samothrace": {
+      "headword": "Samothrace",
+      "aliases": [
+        "Samothraki"
+      ],
+      "epithet": "Île montagneuse du nord de l'Égée, observatoire de Poséidon",
+      "lineage": "",
+      "location": "Extrême nord-est de la mer Égée, au large de la Thrace et face à Troie",
+      "summary": "Île dominée par un pic abrupt d'où, dans L'Iliade, Poséidon observe la plaine de Troie et décide d'intervenir auprès des Grecs. Réputée pour ses mystères protecteurs des marins, elle est aussi liée au mariage de Cadmos et d'Harmonie ainsi qu'à Dardanos, ancêtre des Troyens.",
+      "hades_note": null
+    },
+    "tenedos": {
+      "headword": "Ténédos",
+      "aliases": [
+        "Tenedos"
+      ],
+      "epithet": "Petite île face à Troie où se cache la flotte grecque",
+      "lineage": "",
+      "location": "Nord-est de la mer Égée, à quelques kilomètres à peine de la côte de Troie",
+      "summary": "Île consacrée à Apollon, toute proche du rivage troyen : lors de la ruse du cheval de bois, les navires grecs feignent de lever le siège et se dissimulent derrière Ténédos avant de revenir la nuit prendre Troie. C'est aussi de ses eaux que surgissent les deux serpents étouffant le prêtre Laocoon.",
+      "hades_note": null
+    },
+    "troy": {
+      "headword": "Troie",
+      "aliases": [
+        "Troy",
+        "Ilion",
+        "Troade"
+      ],
+      "epithet": "Cité fortifiée du roi Priam, théâtre de la guerre de dix ans",
+      "lineage": "",
+      "location": "Nord-ouest de l'Asie Mineure (Troade), près de l'entrée de l'Hellespont face à la Grèce (~305 km au NE d'Athènes)",
+      "summary": "Puissante cité aux remparts élevés par Apollon et Poséidon, gouvernée par Priam et défendue par Hector. Assiégée pendant dix ans par les Grecs venus reprendre Hélène (L'Iliade), elle tombe finalement grâce au stratagème du cheval de bois imaginé par Ulysse.",
+      "hades_note": null
+    },
+    "ephesus": {
+      "headword": "Éphèse",
+      "aliases": [
+        "Ephesus"
+      ],
+      "epithet": "Grande cité d'Ionie abritant le célèbre temple d'Artémis",
+      "lineage": "",
+      "location": "Côte ouest de l'Asie Mineure (Ionie), face à l'île de Samos (~315 km à l'est d'Athènes)",
+      "summary": "Cité maritime dont la fondation légendaire est souvent attribuée aux Amazones, célèbre dans toute l'Antiquité pour l'Artémision — monumental temple consacré à Artémis et compté parmi les Sept Merveilles du monde.",
+      "hades_note": null
+    },
+    "lydia": {
+      "headword": "Lydie",
+      "aliases": [
+        "Lydia"
+      ],
+      "epithet": "Riche royaume d'Asie Mineure, terre de Tantale, d'Arachné et d'Omphale",
+      "lineage": "",
+      "location": "Ouest de l'Asie Mineure, à l'intérieur des terres derrière Éphèse et Chios",
+      "summary": "Royaume célèbre pour les paillettes d'or de son fleuve Pactole et pour la reine Omphale, auprès de laquelle Héraclès sert en esclave pour expier un meurtre. La Lydie est aussi la patrie de la tisserande Arachné, du roi Tantale et de sa fille Niobé.",
+      "hades_note": null
+    },
+    "lycia": {
+      "headword": "Lycie",
+      "aliases": [
+        "Lycia"
+      ],
+      "epithet": "Région côtière du sud-ouest de l'Asie Mineure, terre de Bellérophon et de Sarpédon",
+      "lineage": "",
+      "location": "Sud-ouest de l'Asie Mineure, côte méditerranéenne à l'est de Rhodes",
+      "summary": "Pays montagneux où Bellérophon, monté sur Pégase, terrasse la Chimère cracheuse de feu, et où la déesse Léto trouve refuge avec Artémis et Apollon enfants. Ses guerriers, menés par Sarpédon et Glaucos, comptent parmi les plus vaillants alliés de Troie.",
+      "hades_note": null
+    },
+    "phrygia": {
+      "headword": "Phrygie",
+      "aliases": [
+        "Phrygia"
+      ],
+      "epithet": "Royaume d'Asie Mineure du roi Midas et du satyre Marsyas",
+      "lineage": "",
+      "location": "Centre-ouest de l'Asie Mineure, hauts plateaux à l'est de la Lydie et de Troie",
+      "summary": "Ancien royaume anatolien associé au roi Midas (au toucher d'or et aux oreilles d'âne), au joueur de flûte Marsyas et au couple hospitalier Philémon et Baucis. Les poètes grecs emploient souvent le terme « Phrygiens » comme synonyme poétique de Troyens.",
+      "hades_note": null
+    },
+    "cyprus": {
+      "headword": "Chypre",
+      "aliases": [
+        "Cyprus",
+        "Paphos"
+      ],
+      "epithet": "Grande île orientale, rivage natal d'Aphrodite",
+      "lineage": "",
+      "location": "Méditerranée orientale, au sud de l'Asie Mineure et à l'ouest de la Phénicie (~900 km au SE d'Athènes)",
+      "summary": "Île au cuivre abondant sur les rivages de laquelle (à Paphos) aborde Aphrodite juste après sa naissance dans l'écume marine, d'où son surnom de « Cypris ». Elle abrite aussi le mythe du sculpteur Pygmalion et de sa statue animée par la déesse.",
+      "hades_note": null
+    },
+    "phoenicia": {
+      "headword": "Phénicie",
+      "aliases": [
+        "Phoenicia",
+        "Tyr",
+        "Sidon"
+      ],
+      "epithet": "Côte maritime du Levant, patrie d'Europe et de Cadmos",
+      "lineage": "",
+      "location": "Extrémité est de la Méditerranée (actuel Liban / cités de Tyr et Sidon), face à Chypre",
+      "summary": "Contrée de grands navigateurs et marchands de pourpre gouvernée par le roi Agénor. C'est sur ses plages que Zeus en taureau blanc enlève la princesse Europe, lançant son frère Cadmos dans la quête qui le mènera à fonder Thèbes et à introduire l'alphabet en Grèce.",
+      "hades_note": null
+    },
+    "egypt": {
+      "headword": "Égypte",
+      "aliases": [
+        "Egypt",
+        "Égypte antique"
+      ],
+      "epithet": "Terre antique du Nil, refuge d'Io et escale de Ménélas",
+      "lineage": "",
+      "location": "Nord-est de l'Afrique, vallée et delta du Nil au sud-est de la Crète",
+      "summary": "Contrée lointaine et mystérieuse où la nymphe Io retrouve forme humaine au terme de son errance et donne naissance à Épaphos, ancêtre d'Héraclès et des Danaïdes. Ménélas y est retenu par les vents au retour de Troie (rencontrant le devin Protée), et Héraclès y défait le roi cruel Busiris.",
+      "hades_note": null
+    },
+    "sicily": {
+      "headword": "Sicile",
+      "aliases": [
+        "Sicily",
+        "Trinacrie"
+      ],
+      "epithet": "Grande île occidentale de Cocalos, de Perséphone et des Cyclopes",
+      "lineage": "",
+      "location": "Méditerranée centrale, au bout de la péninsule italienne (~840 km à l'ouest d'Athènes)",
+      "summary": "Grande île triangulaire (parfois identifiée à la Trinacrie de L'Odyssée) où Dédale se réfugie chez le roi Cocalos en fuyant Minos. La mythologie y situe aussi les prairies d'Enna où Hadès enlève Perséphone, les troupeaux d'Hélios, le volcan Etna et les Cyclopes.",
+      "hades_note": null
+    },
+    "strait_of_messina": {
+      "headword": "Détroit de Messine",
+      "aliases": [
+        "Messine",
+        "Strait of Messina"
+      ],
+      "epithet": "Bras de mer étroit associé au passage de Charybde et Scylla",
+      "lineage": "",
+      "location": "Méditerranée centrale, étroit couloir maritime séparant la Sicile de la pointe de l'Italie",
+      "summary": "Passage aux courants violents et aux tourbillons impressionnants que les Anciens identifiaient au détroit mortel gardé par les deux monstres Charybde (le gouffre marin) et Scylla (le rocher aux six têtes). Ulysse et les Argonautes doivent le franchir au péril de leurs équipages.",
+      "hades_note": null
+    },
+    "colchis": {
+      "headword": "Colchide",
+      "aliases": [
+        "Colchis"
+      ],
+      "epithet": "Royaume lointain de la Toison d'or et de la magicienne Médée",
+      "lineage": "",
+      "location": "Extrême rive orientale de la mer Noire (actuelle Géorgie), au pied du Caucase",
+      "summary": "Contrée aux confins du monde connu, au bord du fleuve Phase, gouvernée par le roi Éétès (fils d'Hélios) et patrie de sa fille Médée. C'est là que Phrixos apporte la Toison d'or et que Jason et les Argonautes mènent leur célèbre expédition pour la conquérir.",
+      "hades_note": null
+    },
+    "tauris": {
+      "headword": "Tauride",
+      "aliases": [
+        "Chersonèse Taurique",
+        "Taurique",
+        "Tauris"
+      ],
+      "epithet": "Contrée lointaine de la mer Noire où Artémis emporte Iphigénie",
+      "lineage": "",
+      "location": "Rive nord de la mer Noire (actuelle péninsule de Crimée), loin au nord-est de la Grèce",
+      "summary": "Terre sauvage du peuple des Taures où Artémis transporte miraculeusement Iphigénie pour la sauver du sacrifice d'Aulis et en faire la prêtresse de son temple. Des années plus tard, son frère Oreste et Pylade y abordent pour la retrouver et la ramener en Grèce.",
+      "hades_note": null
     }
   }
 }

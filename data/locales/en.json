@@ -8,7 +8,8 @@
     "description": "Open-source Kindle dictionary of Greek mythology covering classical epics, Murielle Szac's Feuilletons, and parallels with Hades and Hades II.",
     "ui_labels": {
       "lineage": "Lineage",
-      "hades": "In Hades"
+      "hades": "In Hades",
+      "location": "Location"
     },
     "category_labels": {
       "primordial": "Primordial Deity",
@@ -19,7 +20,8 @@
       "hero": "Hero / Heroine",
       "mortal": "Mortal Figure",
       "creature": "Mythical Creature",
-      "group_place": "Mythical Group / Place"
+      "group_place": "Mythical Group / Realm",
+      "place": "Geographical Place"
     }
   },
   "entries": {
@@ -2617,9 +2619,10 @@
         "Olympus"
       ],
       "epithet": "Highest peak in Greece and heavenly palace-home of the Olympian gods",
-      "lineage": "Sacred mountain rising above Thessaly and Macedonia",
+      "lineage": "",
       "summary": "Bathed in cloudless radiance where the gods feast on nectar and ambrosia around Zeus's hall, Olympus serves as the divine seat throughout Greek myth.",
-      "hades_note": "Climactic surface destination in Hades II, where Melinoë ascends the besieged mountain slopes to help the Olympians repel Chronos's forces and Typhon."
+      "hades_note": "Climactic surface destination in Hades II, where Melinoë ascends the besieged mountain slopes to help the Olympians repel Chronos's forces and Typhon.",
+      "location": "Northern Greece (between Thessaly and Macedonia), near the northwestern Aegean coast (~260 km N of Athens)"
     },
     "elysium": {
       "headword": "Elysium",
@@ -2686,6 +2689,1175 @@
       "lineage": "Bounded by five rivers—Styx, Acheron, Lethe, Cocytus, and Phlegethon",
       "summary": "Unlike later concepts of hell, the Greek Underworld receives nearly all mortal shades—spanning Erebus, Asphodel, Elysium, and deep Tartarus—under the watch of Charon and Cerberus.",
       "hades_note": "Primary setting of Hades (Zagreus's upward escape) and of Melinoë's downward campaign to liberate the House of Hades from Chronos in Hades II."
+    },
+    "pholus": {
+      "headword": "Pholus",
+      "aliases": [
+        "Pholos"
+      ],
+      "epithet": "Wise and hospitable centaur of Arcadia",
+      "lineage": "Son of Silenus and a Melian nymph",
+      "location": "",
+      "summary": "Gentle centaur who welcomes Heracles into his cave during the hunt for the Erymanthian Boar and opens a sacred jar of wine gifted by Dionysus. The scent provokes a melee with wild centaurs, after which Pholus dies by accidentally dropping one of Heracles's poisoned arrows onto his own foot.",
+      "hades_note": null
+    },
+    "connidas": {
+      "headword": "Connidas",
+      "aliases": [
+        "Konidas"
+      ],
+      "epithet": "Childhood tutor and mentor of Theseus",
+      "lineage": "Educator at King Pittheus's court in Troezen",
+      "location": "",
+      "summary": "Respected mentor who guided Theseus's education during his youth in Troezen, teaching him discipline, combat, and wisdom. In historical Athens, citizens honored him with a ram sacrifice on the eve of the Theseia festival.",
+      "hades_note": null
+    },
+    "erginus": {
+      "headword": "Erginus",
+      "aliases": [
+        "Erginos"
+      ],
+      "epithet": "King of the Minyans of Orchomenus",
+      "lineage": "Son of Clymenus; father of the master builders Trophonius and Agamedes",
+      "location": "",
+      "summary": "Powerful king of Orchomenus who forces Thebes to pay a yearly tribute of one hundred cattle to avenge his father's death. Young Heracles intercepts his envoys and defeats the Minyans, freeing Thebes and winning Princess Megara's hand in marriage.",
+      "hades_note": null
+    },
+    "minyans": {
+      "headword": "Minyans",
+      "aliases": [
+        "Minyan"
+      ],
+      "epithet": "Ancient people of Orchomenus and Thessaly",
+      "lineage": "Legendary descendants of King Minyas",
+      "location": "",
+      "summary": "Wealthy, seafaring people centered on Orchomenus in Boeotia and parts of Thessaly. Under King Erginus they exact tribute from Thebes until defeated by Heracles, and many of the Argonauts are also known collectively as Minyans.",
+      "hades_note": null
+    },
+    "pythia": {
+      "headword": "Pythia",
+      "aliases": [
+        "Oracle of Delphi",
+        "Delphic Oracle"
+      ],
+      "epithet": "Prophetic priestess of Apollo at Delphi",
+      "lineage": "Servant of Apollo's sanctuary, named after the slain serpent Python",
+      "location": "",
+      "summary": "High priestess seated upon a sacred tripod in the temple of Delphi, through whom Apollo delivers cryptic prophecies. Kings and heroes—including Aegeus, Laius, Oedipus, and Heracles—consult her at pivotal moments in their fates.",
+      "hades_note": null
+    },
+    "augeas": {
+      "headword": "Augeas",
+      "aliases": [
+        "Augeias",
+        "Augias"
+      ],
+      "epithet": "King of Elis and owner of vast herds",
+      "lineage": "Son of Helios (or Poseidon); father of Phyleus",
+      "location": "",
+      "summary": "King of Elis whose immense cattle stables had gone uncleaned for thirty years, setting the stage for Heracles's fifth Labor. When Heracles cleanses them in a single day by diverting two rivers, Augeas breaks his oath and refuses to pay the promised reward.",
+      "hades_note": null
+    },
+    "abderus": {
+      "headword": "Abderus",
+      "aliases": [
+        "Abderos"
+      ],
+      "epithet": "Young companion of Heracles in Thrace",
+      "lineage": "Son of Hermes",
+      "location": "",
+      "summary": "Devoted young squire who accompanies Heracles to Thrace on the eighth Labor to capture the man-eating mares of King Diomedes. Left guarding the horses while Heracles battles the Thracians, he is killed by the mares, and Heracles founds the city of Abdera beside his tomb.",
+      "hades_note": null
+    },
+    "hecale": {
+      "headword": "Hecale",
+      "aliases": [
+        "Hekale"
+      ],
+      "epithet": "Hospitable elderly woman of rural Attica",
+      "lineage": "Humble villager living along the road to Marathon",
+      "location": "",
+      "summary": "Kind elderly woman who shelters Theseus from a fierce storm on his way to capture the Marathonian Bull, vowing a sacrifice to Zeus for his safe return. Finding that she has passed away before he returns victorious, Theseus honors her memory with a local Attic festival.",
+      "hades_note": null
+    },
+    "androgeus": {
+      "headword": "Androgeus",
+      "aliases": [
+        "Androgeos"
+      ],
+      "epithet": "Cretan prince victorious at the Athenian games",
+      "lineage": "Son of King Minos and Pasiphaë; brother of Ariadne and Phaedra",
+      "location": "",
+      "summary": "Gifted athlete who wins every contest at the Athenian festival, only to be killed in Attica—either ambushed by jealous rivals or sent against the Marathonian Bull by King Aegeus. His death sparks Minos's war on Athens and the grim tribute of youths sent to the Minotaur.",
+      "hades_note": null
+    },
+    "nausithous_pilot": {
+      "headword": "Nausithous",
+      "aliases": [
+        "Nausithoos"
+      ],
+      "epithet": "Helmsman of Theseus's ship to Crete",
+      "lineage": "Experienced sailor from Salamis",
+      "location": "",
+      "summary": "Skilled steersman from Salamis who guides the black-sailed vessel carrying Theseus and the Athenian youths to Crete. Athenians later honored him with a hero-shrine at Phalerum to commemorate the voyage.",
+      "hades_note": null
+    },
+    "nausithous_phaeacian": {
+      "headword": "Nausithous",
+      "aliases": [],
+      "epithet": "Founding king of the Phaeacians on Scheria",
+      "lineage": "Son of Poseidon and Periboea; father of King Alcinous and Rhexenor",
+      "location": "",
+      "summary": "King who led the Phaeacians away from the predatory Cyclopes to establish a peaceful walled city on the island of Scheria. He is the father of Alcinous, who later welcomes the shipwrecked Odysseus in the Odyssey.",
+      "hades_note": null
+    },
+    "talos_nephew": {
+      "headword": "Talos",
+      "aliases": [
+        "Perdix",
+        "Calus"
+      ],
+      "epithet": "Prodigious nephew and apprentice of Daedalus",
+      "lineage": "Son of Daedalus's sister Perdix",
+      "location": "",
+      "summary": "Brilliant Athenian youth who invents the saw and the drafting compass, provoking the deadly envy of his uncle Daedalus. Pushed from the Acropolis (and in some versions transformed into a partridge by Athena), his fall leads to Daedalus's exile to Crete.",
+      "hades_note": null
+    },
+    "talos_giant": {
+      "headword": "Talos",
+      "aliases": [
+        "Bronze Giant"
+      ],
+      "epithet": "Giant bronze automaton guarding Crete",
+      "lineage": "Forged by Hephaestus (or gifted by Zeus to Europa and Minos)",
+      "location": "",
+      "summary": "Colossal bronze guardian that patrols Crete's shores three times each day, hurling boulders at approaching ships and scorching intruders. His sole vulnerability is a bronze nail sealing a single vein at his ankle, later exploited by Medea and the Argonauts.",
+      "hades_note": null
+    },
+    "leipephile": {
+      "headword": "Leipephile",
+      "aliases": [
+        "Leipephilene"
+      ],
+      "epithet": "Theban princess praised for her goddess-like beauty",
+      "lineage": "Daughter of Iolaus (Heracles's nephew) and Megara; wife of Phylas",
+      "location": "",
+      "summary": "Daughter of Iolaus and Megara, remembered in Greek heroic genealogies for beauty rivaling the Olympian goddesses. Through her marriage to Phylas, she becomes the mother of Hippotes and Thero.",
+      "hades_note": null
+    },
+    "cocalus": {
+      "headword": "Cocalus",
+      "aliases": [
+        "Kokalos",
+        "Cocalos"
+      ],
+      "epithet": "King of Sicily who sheltered Daedalus",
+      "lineage": "Ruler of the Sicanians at the fortress of Camicus in Sicily",
+      "location": "",
+      "summary": "Sicilian king who grants refuge to Daedalus after his escape from Crete and commissions great engineering works from him. When King Minos tracks Daedalus down using the spiral-shell riddle, Cocalus receives Minos warmly while his daughters fatally scald the Cretan king in his bath.",
+      "hades_note": null
+    },
+    "menoeceus_elder": {
+      "headword": "Menoeceus",
+      "aliases": [
+        "Menoikeus"
+      ],
+      "epithet": "Theban nobleman, father of Creon and Jocasta",
+      "lineage": "Descendant of the Spartoi (dragon's-teeth warriors); father of Creon and Jocasta",
+      "location": "",
+      "summary": "Highborn citizen of Thebes descended from the city's founding warriors, best known as the father of Queen Jocasta and her brother Creon. His house stands at the center of the tragic Oedipus cycle.",
+      "hades_note": null
+    },
+    "menoeceus_younger": {
+      "headword": "Menoeceus",
+      "aliases": [],
+      "epithet": "Young Theban prince who sacrifices himself for Thebes",
+      "lineage": "Son of Creon; brother of Haemon and grandson of the elder Menoeceus",
+      "location": "",
+      "summary": "Son of Creon during the siege of the Seven against Thebes, when Tiresias prophesies that only the death of a dragon-born descendant can save the city. Defying his father's plea to flee, he gives his life from the city walls to appease Ares and secure Thebes's survival.",
+      "hades_note": null
+    },
+    "haemon": {
+      "headword": "Haemon",
+      "aliases": [
+        "Haimon"
+      ],
+      "epithet": "Son of Creon and betrothed of Antigone",
+      "lineage": "Son of Creon and Eurydice of Thebes; brother of Menoeceus",
+      "location": "",
+      "summary": "Theban prince engaged to Antigone who calmly pleads with his father Creon to spare her after she defies the decree forbidding Polynices's burial. In some older traditions, Haemon is also counted among the youths claimed by the Theban Sphinx.",
+      "hades_note": null
+    },
+    "naubolus": {
+      "headword": "Naubolus",
+      "aliases": [
+        "Naubolos"
+      ],
+      "epithet": "King of Phocis along the road between Delphi and Thebes",
+      "lineage": "Son of Ornytus; father of the Argonaut Iphitus",
+      "location": "",
+      "summary": "Mythical ruler of Phocis, the mountain region linking Delphi and Thebes; his name also appears in versions of the Oedipus cycle linked to King Laius's ill-fated journey along the Delphic road.",
+      "hades_note": null
+    },
+    "periboea_corinth": {
+      "headword": "Periboea",
+      "aliases": [
+        "Periboia",
+        "Merope of Corinth"
+      ],
+      "epithet": "Queen of Corinth and adoptive mother of Oedipus",
+      "lineage": "Wife of King Polybus of Corinth",
+      "location": "",
+      "summary": "Childless queen of Corinth who warmly adopts the infant Oedipus after a shepherd brings him from Mount Cithaeron. Together with King Polybus, she raises him as their own prince, keeping the secret of his Theban birth.",
+      "hades_note": null
+    },
+    "polybus_corinth": {
+      "headword": "Polybus",
+      "aliases": [
+        "Polybos"
+      ],
+      "epithet": "King of Corinth and adoptive father of Oedipus",
+      "lineage": "Husband of Periboea (or Merope), ruler of Corinth",
+      "location": "",
+      "summary": "Kindly king of Corinth who adopts the rescued infant Oedipus and raises him as heir to the throne. Believing Polybus to be his true father, Oedipus flees Corinth to escape the Delphic prophecy—unknowingly walking straight toward his real parents in Thebes.",
+      "hades_note": null
+    },
+    "adrastus": {
+      "headword": "Adrastus",
+      "aliases": [
+        "Adrastos"
+      ],
+      "epithet": "King of Argos and leader of the Seven against Thebes",
+      "lineage": "Son of Talaus; father-in-law of Polynices and Tydeus",
+      "location": "",
+      "summary": "King of Argos who shelters the exiled Polynices and commands the Seven against Thebes in a fateful bid to reclaim the Theban throne. The lone surviving commander thanks to his immortal steed Arion, he appeals to Theseus of Athens to secure honorable burial for the fallen.",
+      "hades_note": null
+    },
+    "delphi": {
+      "headword": "Delphi",
+      "aliases": [
+        "Sanctuary of Delphi"
+      ],
+      "epithet": "Panhellenic sanctuary and prophetic oracle of Apollo",
+      "lineage": "",
+      "location": "Central Greece (Phocis), on the southern slopes of Mount Parnassus north of the Gulf of Corinth (~120 km NW of Athens)",
+      "summary": "Revered as the navel of the world (omphalos) where two eagles sent by Zeus met, Delphi housed the ancient world's foremost oracle. Apollo established his shrine here after slaying the serpent Python, speaking through his priestess, the Pythia.",
+      "hades_note": null
+    },
+    "thebes": {
+      "headword": "Thebes",
+      "aliases": [
+        "Seven-Gated Thebes",
+        "Cadmea"
+      ],
+      "epithet": "Seven-gated Boeotian city founded by Cadmus",
+      "lineage": "",
+      "location": "Central Greece (Boeotia), on an inland plain ~55 km northwest of Athens",
+      "summary": "Major rival of Athens founded by the Phoenician prince Cadmus after sowing the teeth of Ares's dragon. Birthplace of Dionysus and Heracles, it is the central stage for the tragic legends of Laius, Oedipus, Antigone, and the Seven against Thebes.",
+      "hades_note": null
+    },
+    "mycenae": {
+      "headword": "Mycenae",
+      "aliases": [
+        "Mykene"
+      ],
+      "epithet": "Citadel 'rich in gold' of Perseus and Agamemnon",
+      "lineage": "",
+      "location": "Northeastern Peloponnese (Argolis), between Corinth and Argos (~90 km SW of Athens)",
+      "summary": "Fortified hilltop kingdom founded in myth by Perseus and later ruled by King Eurystheus, who assigns Heracles his Twelve Labors. Under the House of Atreus, it becomes King Agamemnon's seat and the rallying center for the Trojan War.",
+      "hades_note": null
+    },
+    "mount_erymanthus": {
+      "headword": "Mount Erymanthus",
+      "aliases": [
+        "Erymanthus",
+        "Mount Erymanthos"
+      ],
+      "epithet": "Rugged mountain range of the northwestern Peloponnese",
+      "lineage": "",
+      "location": "Northwestern Peloponnese (border of Arcadia and Achaea), ~165 km west of Athens",
+      "summary": "Snow-capped, forested massif haunted by centaurs and home to the monstrous wild boar that Heracles captures alive as his fourth Labor. Its slopes are also celebrated as one of Artemis's favorite hunting grounds.",
+      "hades_note": null
+    },
+    "ceryneia": {
+      "headword": "Ceryneia",
+      "aliases": [
+        "Keryneia",
+        "Mount Ceryneia"
+      ],
+      "epithet": "Achaean town and hills famed for Artemis's golden hind",
+      "lineage": "",
+      "location": "Northern Peloponnese (Achaea), on the southern shore of the Gulf of Corinth opposite Delphi",
+      "summary": "Hilltop town overlooking the Gulf of Corinth whose woodlands shelter the swift, golden-antlered hind sacred to Artemis. Capturing this tireless creature unharmed forms the third of Heracles's Twelve Labors.",
+      "hades_note": null
+    },
+    "stymphalus": {
+      "headword": "Stymphalus",
+      "aliases": [
+        "Lake Stymphalia",
+        "Lake Stymphalus",
+        "Stymphalia"
+      ],
+      "epithet": "Marshy Arcadian lake haunted by bronze-feathered birds",
+      "lineage": "",
+      "location": "Northeastern Peloponnese (Arcadia), mountain basin ~40 km west of Corinth",
+      "summary": "Wooded mountain lake and marsh infested with ferocious man-eating birds whose sharp feathers fly like arrows. For his sixth Labor, Heracles flushes them out with bronze castanets from Athena and shoots them down.",
+      "hades_note": null
+    },
+    "thrace": {
+      "headword": "Thrace",
+      "aliases": [
+        "Thracia"
+      ],
+      "epithet": "Wild northern frontier region above the Aegean Sea",
+      "lineage": "",
+      "location": "Far northeastern edge of the Greek world, north of the Aegean Sea toward the Black Sea",
+      "summary": "Rugged, wintry land associated with the war god Ares and the North Wind Boreas, yet also the homeland of the poet Orpheus. Heracles journeys here for the man-eating mares of King Diomedes, and Thracian warriors later fight as allies of Troy.",
+      "hades_note": null
+    },
+    "troezen": {
+      "headword": "Troezen",
+      "aliases": [
+        "Troizen"
+      ],
+      "epithet": "Coastal Argolid city where Theseus grew up",
+      "lineage": "",
+      "location": "Southeastern Argolis (Peloponnese), across the Saronic Gulf ~60 km southwest of Athens",
+      "summary": "Kingdom of wise King Pittheus, where his daughter Aethra raises young Theseus in secret. Here Theseus lifts the great boulder hiding Aegeus's sword and sandals before setting out for Athens, and here the later tragedy of Phaedra and Hippolytus unfolds.",
+      "hades_note": null
+    },
+    "athens": {
+      "headword": "Athens",
+      "aliases": [
+        "Classical Athens",
+        "Acropolis"
+      ],
+      "epithet": "City of Athena and kingdom united by Theseus",
+      "lineage": "",
+      "location": "Central Greece (Attica), on the Saronic Gulf — central landmark between the Peloponnese and Boeotia",
+      "summary": "Foremost city of Attica, named for Athena after her gift of the olive tree won the citizens' favor over Poseidon. Ruled by Aegeus and unified by Theseus around the Acropolis, it anchors the Theseus cycle and serves as a sanctuary for suppliants.",
+      "hades_note": null
+    },
+    "epidaurus": {
+      "headword": "Epidaurus",
+      "aliases": [
+        "Epidauros"
+      ],
+      "epithet": "Argolid city famed for Asclepius's healing sanctuary",
+      "lineage": "",
+      "location": "Eastern coast of Argolis (Saronic Gulf), between Troezen and Corinth (~60 km SW of Athens)",
+      "summary": "Coastal city renowned across the Greek world for its healing shrine dedicated to the physician-god Asclepius. Near Epidaurus, young Theseus also defeats his first highwayman, the club-wielding Periphetes, on his road from Troezen to Athens.",
+      "hades_note": null
+    },
+    "crommyon": {
+      "headword": "Crommyon",
+      "aliases": [
+        "Krommyon"
+      ],
+      "epithet": "Village on the Isthmus of Corinth plagued by a monstrous sow",
+      "lineage": "",
+      "location": "Isthmus of Corinth, northern shore of the Saronic Gulf between Corinth and Megara (~55 km W of Athens)",
+      "summary": "Coastal settlement along the highway from the Peloponnese to Athens, terrorized by the giant wild sow Phaea, offspring of Typhon and Echidna. Passing through on his journey to Athens, young Theseus slays the beast.",
+      "hades_note": null
+    },
+    "marathon": {
+      "headword": "Marathon",
+      "aliases": [
+        "Plain of Marathon"
+      ],
+      "epithet": "Coastal plain of Attica ravaged by the Cretan Bull",
+      "lineage": "",
+      "location": "Northeastern coast of Attica, facing Euboea (~35 km NE of Athens)",
+      "summary": "Broad coastal plain northeast of Athens terrorized by the fierce white bull earlier brought from Crete by Heracles. Sheltered nearby by elderly Hecale, Theseus captures the bull alive and leads it back to Athens.",
+      "hades_note": null
+    },
+    "naxos": {
+      "headword": "Naxos",
+      "aliases": [
+        "Naxos Island",
+        "Dia"
+      ],
+      "epithet": "Largest island of the Cyclades, island of Ariadne and Dionysus",
+      "lineage": "",
+      "location": "Aegean Sea, heart of the Cyclades, midway between Crete and Athens (~175 km SE of Athens)",
+      "summary": "Fertile Aegean island where Theseus's ship pauses while sailing home from Crete after defeating the Minotaur. Here Theseus leaves Ariadne asleep on the shore, where the god Dionysus finds and marries her.",
+      "hades_note": null
+    },
+    "delos": {
+      "headword": "Delos",
+      "aliases": [
+        "Ortygia"
+      ],
+      "epithet": "Sacred Cycladic island, birthplace of Artemis and Apollo",
+      "lineage": "",
+      "location": "Aegean Sea, small sacred island at the center of the Cyclades, just NW of Naxos (~145 km SE of Athens)",
+      "summary": "Once a floating island anchored to the seabed to shelter Leto from Hera's wrath, it became the birthplace of the twins Artemis and Apollo. Returning from Crete, Theseus pauses here to perform the Crane Dance in Apollo's honor.",
+      "hades_note": null
+    },
+    "corinth": {
+      "headword": "Corinth",
+      "aliases": [
+        "Ancient Corinth",
+        "Isthmus of Corinth"
+      ],
+      "epithet": "Wealthy trading city on the land bridge to the Peloponnese",
+      "lineage": "",
+      "location": "Isthmus of Corinth, between the Gulf of Corinth and the Saronic Gulf (~75 km W of Athens)",
+      "summary": "Strategic crossroads city founded by clever Sisyphus and home to Bellerophon, tamer of Pegasus. King Polybus and Queen Periboea raise young Oedipus at its court, and Jason and Medea later settle here in exile.",
+      "hades_note": null
+    },
+    "mount_phikion": {
+      "headword": "Mount Phikion",
+      "aliases": [
+        "Phikion",
+        "Phikion Mt.",
+        "Phicium",
+        "Phicion"
+      ],
+      "epithet": "Rocky Boeotian ridge where the Theban Sphinx perched",
+      "lineage": "",
+      "location": "Central Greece (Boeotia), rocky ridge ~12 km northwest of Thebes along the road from Delphi",
+      "summary": "Steep hill overlooking the plain of Thebes, named for the Sphinx (Phix in local Boeotian dialect) who perched there to ambush travelers with her deadly riddle. On these slopes Oedipus answers the riddle and frees Thebes.",
+      "hades_note": null
+    },
+    "argos_city": {
+      "headword": "Argos",
+      "aliases": [
+        "City of Argos"
+      ],
+      "epithet": "Ancient Argolid city sacred to Hera",
+      "lineage": "",
+      "location": "Northeastern Peloponnese (Argolis), just south of Mycenae (~100 km SW of Athens)",
+      "summary": "One of Greece's oldest cities and Hera's favored stronghold, home to Perseus, the Danaids, and the warrior Diomedes. Under King Adrastus it launches the Seven against Thebes, and Homer frequently calls all Greeks Argives.",
+      "hades_note": null
+    },
+    "sparta": {
+      "headword": "Sparta",
+      "aliases": [
+        "Lacedaemon"
+      ],
+      "epithet": "Kingdom of Menelaus and Helen beneath Mount Taygetus",
+      "lineage": "",
+      "location": "Southeastern Peloponnese (Laconia), in the Eurotas valley beneath Mount Taygetus (~150 km SW of Athens)",
+      "summary": "Royal city of Tyndareus and Leda, birthplace of Helen, Clytemnestra, and the twin Dioscuri (Castor and Pollux). Paris's abduction of Helen from King Menelaus's palace sparks the Trojan War, and Telemachus later visits its halls in the Odyssey.",
+      "hades_note": null
+    },
+    "olympia": {
+      "headword": "Olympia",
+      "aliases": [
+        "Sanctuary of Olympia"
+      ],
+      "epithet": "Great sanctuary of Zeus and birthplace of the Olympic Games",
+      "lineage": "",
+      "location": "Western Peloponnese (Elis), in a green valley beside the Alpheus river (~185 km W of Athens)",
+      "summary": "Panhellenic sanctuary of Zeus—distinct from Mount Olympus in northern Greece—associated with Pelops's chariot race against King Oenomaus. Myth credits Heracles with founding the Olympic Games here after defeating King Augeas.",
+      "hades_note": null
+    },
+    "nemea": {
+      "headword": "Nemea",
+      "aliases": [
+        "Valley of Nemea"
+      ],
+      "epithet": "Peloponnesian valley haunted by the invulnerable lion",
+      "lineage": "",
+      "location": "Northeastern Peloponnese, valley between Corinth and Mycenae (~90 km W of Athens)",
+      "summary": "Secluded valley prowled by the invulnerable lion that Heracles strangles bare-handed in his first Labor. It later hosted the Nemean Games, said to have been founded by the Seven leaders marching toward Thebes.",
+      "hades_note": null
+    },
+    "lerna": {
+      "headword": "Lerna",
+      "aliases": [
+        "Marshes of Lerna"
+      ],
+      "epithet": "Coastal Argolid marshes home to the many-headed Hydra",
+      "lineage": "",
+      "location": "Northeastern Peloponnese (Argolis), along the Gulf of Argos just south of Argos",
+      "summary": "Springs and marshlands rumored to hide an entrance to the Underworld, lair of the venomous Hydra whose severed heads grew back. Heracles and his nephew Iolaus defeat the monster here as the hero's second Labor.",
+      "hades_note": null
+    },
+    "tiryns": {
+      "headword": "Tiryns",
+      "aliases": [
+        "Tiryns Citadel"
+      ],
+      "epithet": "Cyclopean fortress tied to Heracles and Eurystheus",
+      "lineage": "",
+      "location": "Northeastern Peloponnese (Argolis), on the Argive plain just east of Argos and south of Mycenae",
+      "summary": "Hilltop citadel whose massive walls were said to have been built by the Cyclopes for King Proetus. Closely linked to Heracles's service under Eurystheus, it is also where Bellerophon stays before his exile to Lycia.",
+      "hades_note": null
+    },
+    "pylos": {
+      "headword": "Pylos",
+      "aliases": [
+        "Sandy Pylos"
+      ],
+      "epithet": "Coastal kingdom of wise King Nestor",
+      "lineage": "",
+      "location": "Southwestern Peloponnese (Messenia), on the Ionian Sea coast (~210 km SW of Athens)",
+      "summary": "Sandy coastal kingdom ruled by elderly King Nestor, revered counselor at Troy and Telemachus's first stop when seeking news of Odysseus. Nearby, infant Hermes also hides the cattle he steals from Apollo.",
+      "hades_note": null
+    },
+    "cape_malea": {
+      "headword": "Cape Malea",
+      "aliases": [
+        "Cape Maleas",
+        "Malea"
+      ],
+      "epithet": "Storm-lashed southern headland of the Peloponnese",
+      "lineage": "",
+      "location": "Southeastern tip of the Peloponnese (Laconia), opposite the island of Cythera",
+      "summary": "Notorious sea cape plagued by sudden gales and treacherous currents feared by ancient sailors. In the Odyssey, a fierce storm here blows Odysseus off course just as he rounds southern Greece for Ithaca, launching his ten-year wanderings.",
+      "hades_note": null
+    },
+    "eleusis": {
+      "headword": "Eleusis",
+      "aliases": [
+        "Elefsina"
+      ],
+      "epithet": "Sanctuary of the Eleusinian Mysteries of Demeter and Persephone",
+      "lineage": "",
+      "location": "Attica, on the Saronic Gulf opposite Salamis (~20 km W of Athens)",
+      "summary": "Sacred town where grieving Demeter is welcomed by King Celeus during her search for Persephone and establishes the famed Mysteries celebrating harvest and rebirth. Traveling to Athens, young Theseus also defeats the cruel wrestler Cercyon here.",
+      "hades_note": null
+    },
+    "megara_city": {
+      "headword": "Megara",
+      "aliases": [
+        "City of Megara"
+      ],
+      "epithet": "Coastal city between Corinth and Athens",
+      "lineage": "",
+      "location": "Between the Isthmus of Corinth and Attica, facing Salamis (~35 km W of Athens)",
+      "summary": "Coastal city ruled by King Nisus (brother of Aegeus), whose daughter Scylla betrays him out of passion for the besieging King Minos. Along its sheer sea-cliffs, young Theseus also overthrows the bandit Sciron.",
+      "hades_note": null
+    },
+    "aulis": {
+      "headword": "Aulis",
+      "aliases": [
+        "Port of Aulis"
+      ],
+      "epithet": "Boeotian harbor where the Greek fleet gathered for Troy",
+      "lineage": "",
+      "location": "Eastern coast of Boeotia, along the narrow strait facing Euboea (~55 km N of Athens)",
+      "summary": "Sheltered harbor where Agamemnon's thousand ships assemble for the Trojan War but are trapped by opposing winds sent by Artemis. To appease the goddess and set sail, Agamemnon prepares to sacrifice his daughter Iphigenia.",
+      "hades_note": null
+    },
+    "orchomenus": {
+      "headword": "Orchomenus",
+      "aliases": [
+        "Orchomenos"
+      ],
+      "epithet": "Wealthy Minyan city and shrine of the Graces",
+      "lineage": "",
+      "location": "Central Greece (northwestern Boeotia), between Thebes and Delphi (~90 km NW of Athens)",
+      "summary": "Rich ancient city famed for its worship of the Charites (Graces), ruled by King Athamas (father of Phrixus and Helle) and later King Erginus. Long a rival of Thebes, its dominance ends when young Heracles defeats the Minyans.",
+      "hades_note": null
+    },
+    "calydon": {
+      "headword": "Calydon",
+      "aliases": [
+        "Kalydon"
+      ],
+      "epithet": "Aetolian city famous for the great boar hunt",
+      "lineage": "",
+      "location": "Western central Greece (Aetolia), near the western mouth of the Gulf of Corinth (~195 km W of Athens)",
+      "summary": "Kingdom of King Oeneus and his son Meleager, devastated by a monstrous wild boar sent by Artemis after she is slighted at a harvest sacrifice. The Calydonian Boar Hunt gathers Greece's foremost heroes, including Atalanta, Theseus, Jason, and Peleus.",
+      "hades_note": null
+    },
+    "iolcus": {
+      "headword": "Iolcus",
+      "aliases": [
+        "Iolkos",
+        "Iolcos"
+      ],
+      "epithet": "Thessalian port from which Jason and the Argonauts sailed",
+      "lineage": "",
+      "location": "Eastern Thessaly, at the head of the Pagasetic Gulf below Mount Pelion (~170 km NNW of Athens)",
+      "summary": "Coastal kingdom seized by King Pelias from his half-brother Aeson, the father of Jason. From its harbor the ship Argo launches with the Argonauts to seek the Golden Fleece in distant Colchis.",
+      "hades_note": null
+    },
+    "dodona": {
+      "headword": "Dodona",
+      "aliases": [
+        "Oracle of Dodona"
+      ],
+      "epithet": "Oldest prophetic oracle of Zeus in Epirus",
+      "lineage": "",
+      "location": "Northwestern Greece (Epirus), inland mountain valley ~310 km NW of Athens",
+      "summary": "Ancient sanctuary where priests interpreted Zeus's will from the rustling leaves of a sacred oak tree. Athena carved the speaking prow of the ship Argo from its timber, and Odysseus cites its oracle in the Odyssey.",
+      "hades_note": null
+    },
+    "brauron": {
+      "headword": "Brauron",
+      "aliases": [
+        "Vravrona"
+      ],
+      "epithet": "Major Attic sanctuary of Artemis and young maidens",
+      "lineage": "",
+      "location": "Eastern coast of Attica, facing the Aegean Sea (~25 km E of Athens)",
+      "summary": "Coastal sanctuary of Artemis where young Athenian girls took part in coming-of-age rites known as 'playing the bear.' Greek tragedy also makes Brauron the final home where Iphigenia serves as Artemis's priestess after returning from Tauris.",
+      "hades_note": null
+    },
+    "phthia": {
+      "headword": "Phthia",
+      "aliases": [
+        "Phthiotis"
+      ],
+      "epithet": "Kingdom of Peleus, homeland of Achilles and the Myrmidons",
+      "lineage": "",
+      "location": "Southern Thessaly, north of the Malian Gulf (~150 km NW of Athens)",
+      "summary": "Fertile northern Greek kingdom ruled by King Peleus and home to Achilles and his fierce Myrmidon warriors. Throughout the Iliad, Phthia represents the long, peaceful life Achilles would gain if he abandoned the war at Troy.",
+      "hades_note": null
+    },
+    "peloponnese": {
+      "headword": "Peloponnese",
+      "aliases": [
+        "Peloponnesus"
+      ],
+      "epithet": "Great southern peninsula of Greece ('Island of Pelops')",
+      "lineage": "",
+      "location": "Southern mainland Greece, joined to central Greece by the narrow Isthmus of Corinth",
+      "summary": "Mountainous southern peninsula named after the hero Pelops, ancestor of the House of Atreus. It encompasses many of Greek myth's core settings, including Mycenae, Argos, Sparta, Corinth, Olympia, Troezen, Nemea, Lerna, and Arcadia.",
+      "hades_note": null
+    },
+    "attica": {
+      "headword": "Attica",
+      "aliases": [
+        "Attike"
+      ],
+      "epithet": "Peninsula of Athens unified by Theseus",
+      "lineage": "",
+      "location": "Eastern central Greece, triangular peninsula jutting into the Aegean Sea around Athens",
+      "summary": "Historic region surrounding Athens and encompassing Eleusis, Marathon, and Brauron. Once divided into rival townships, Attica was united under Athens by Theseus and hosts key myths of Athena, Demeter, and Artemis.",
+      "hades_note": null
+    },
+    "boeotia": {
+      "headword": "Boeotia",
+      "aliases": [
+        "Boiotia"
+      ],
+      "epithet": "Fertile central Greek region of Thebes, Orchomenus, and Mount Helicon",
+      "lineage": "",
+      "location": "Central Greece, directly northwest of Attica between the Gulf of Corinth and Euboea",
+      "summary": "Region of rich plains and sacred peaks anchored by Thebes, Orchomenus, Aulis, and Mounts Helicon and Cithaeron. It is the backdrop for the myths of Cadmus, Oedipus, Heracles, Narcissus, and the Muses.",
+      "hades_note": null
+    },
+    "arcadia": {
+      "headword": "Arcadia",
+      "aliases": [
+        "Arkadia"
+      ],
+      "epithet": "Pastoral mountain highlands at the heart of the Peloponnese",
+      "lineage": "",
+      "location": "Landlocked mountainous center of the Peloponnese, bordered by Argolis, Laconia, and Elis",
+      "summary": "Rugged highland region of forests and pastures, birthplace of Hermes on Mount Cyllene and home of the shepherd god Pan. It is also the setting for King Lycaon, Callisto, the huntress Atalanta, and several of Heracles's Labors.",
+      "hades_note": null
+    },
+    "thessaly": {
+      "headword": "Thessaly",
+      "aliases": [
+        "Thessalia"
+      ],
+      "epithet": "Broad northern Greek plain, homeland of Centaurs and Achilles",
+      "lineage": "",
+      "location": "Northeastern mainland Greece, wide basin framed by Mount Olympus to the north and Mount Pelion to the east",
+      "summary": "Land famed for horses, sorceresses, and legendary heroes, containing Iolcus (Jason), Phthia (Achilles), and the mountain haunts of the Centaurs and Lapiths. Mount Olympus rises directly along its northern border.",
+      "hades_note": "In Hades II, the Rift of Thessaly forms the second major region on Melinoë's surface route, fought across a ghostly fleet sailing toward Mount Olympus."
+    },
+    "argolis": {
+      "headword": "Argolis",
+      "aliases": [
+        "Argolida"
+      ],
+      "epithet": "Citadel-studded heartland of the northeastern Peloponnese",
+      "lineage": "",
+      "location": "Northeastern Peloponnese, peninsula between the Gulf of Argos and the Saronic Gulf",
+      "summary": "Heroic-age heartland encompassing Argos, Mycenae, Tiryns, Epidaurus, Troezen, Nemea, and Lerna. It serves as the primary stage for the legends of Perseus, Heracles, young Theseus, and the House of Atreus.",
+      "hades_note": null
+    },
+    "laconia": {
+      "headword": "Laconia",
+      "aliases": [
+        "Lakonia"
+      ],
+      "epithet": "Southeastern Peloponnesian homeland of Sparta and Mount Taygetus",
+      "lineage": "",
+      "location": "Southeastern Peloponnese, stretching from Sparta south to Cape Malea and Cape Taenarum",
+      "summary": "Region surrounding the kingdom of Sparta, framed by Mount Taygetus and ending at Cape Malea and Cape Taenarum (famed for a mythical entrance to the Underworld). Homeland of Helen, the Dioscuri, and Hyacinthus.",
+      "hades_note": null
+    },
+    "elis": {
+      "headword": "Elis",
+      "aliases": [
+        "Ancient Elis",
+        "Ilia"
+      ],
+      "epithet": "Fertile western Peloponnesian region of Olympia and King Augeas",
+      "lineage": "",
+      "location": "Northwestern Peloponnese, facing the Ionian Sea (~190 km W of Athens)",
+      "summary": "River-fed plain watered by the Alpheus and Peneus, renowned for both the sanctuary of Olympia and the kingdom of Augeas. Here Heracles cleans the Augean Stables and, in legend, institutes the Olympic Games.",
+      "hades_note": null
+    },
+    "aegean_sea": {
+      "headword": "Aegean Sea",
+      "aliases": [
+        "The Aegean"
+      ],
+      "epithet": "Island-studded sea between Greece and Asia Minor",
+      "lineage": "",
+      "location": "Sea between mainland Greece to the west, Asia Minor (Troy) to the east, and Crete to the south",
+      "summary": "Island-rich sea connecting Greek cities with Crete and the Trojan coast. According to myth, it took its name from King Aegeus of Athens, who cast himself into its waves upon spotting the black sail of Theseus's returning ship.",
+      "hades_note": null
+    },
+    "hellespont": {
+      "headword": "Hellespont",
+      "aliases": [
+        "Dardanelles"
+      ],
+      "epithet": "Narrow strait linking the Aegean to the Sea of Marmara ('Sea of Helle')",
+      "lineage": "",
+      "location": "Northeastern Aegean, narrow waterway separating Europe (Thrace) from Asia Minor just north of Troy",
+      "summary": "Strategic strait leading from the Aegean toward the Black Sea—sailed by the Argonauts and bordering the plain of Troy. Myth derives its name from Princess Helle, who fell into its waters while fleeing on the winged golden-fleeced ram with her brother Phrixus.",
+      "hades_note": null
+    },
+    "mount_parnassus": {
+      "headword": "Mount Parnassus",
+      "aliases": [
+        "Parnassus"
+      ],
+      "epithet": "Sacred mountain of Apollo and the Muses towering above Delphi",
+      "lineage": "",
+      "location": "Central Greece (Phocis), rising directly above the sanctuary of Delphi (~115 km NW of Athens)",
+      "summary": "Lofty limestone massif sacred to Apollo, Dionysus, and the Muses, long symbolic of poetic inspiration. In the Greek flood myth, the ark of Deucalion and Pyrrha comes to rest upon its peaks.",
+      "hades_note": null
+    },
+    "mount_helicon": {
+      "headword": "Mount Helicon",
+      "aliases": [
+        "Helicon"
+      ],
+      "epithet": "Boeotian mountain, beloved home of the nine Muses",
+      "lineage": "",
+      "location": "Central Greece (Boeotia), between Thebes to the east and Delphi to the west (~90 km NW of Athens)",
+      "summary": "Wooded mountain celebrated by Hesiod as the favored haunt of the nine Muses. On its slopes the winged horse Pegasus struck the rock with his hoof to create Hippocrene, the spring of poetic inspiration.",
+      "hades_note": null
+    },
+    "mount_cithaeron": {
+      "headword": "Mount Cithaeron",
+      "aliases": [
+        "Cithaeron",
+        "Kithairon"
+      ],
+      "epithet": "Wild mountain ridge dividing Attica from Thebes",
+      "lineage": "",
+      "location": "Natural border between Attica (south) and Boeotia/Thebes (north), ~45 km NW of Athens",
+      "summary": "Forested range sacred to Dionysus and central to Theban myth: infant Oedipus is exposed and rescued on its slopes, King Pentheus is torn apart by the Bacchae, Actaeon stumbles upon Artemis bathing, and young Heracles slays his first lion here.",
+      "hades_note": null
+    },
+    "mount_cyllene": {
+      "headword": "Mount Cyllene",
+      "aliases": [
+        "Cyllene",
+        "Mount Kyllini"
+      ],
+      "epithet": "Arcadian peak where the god Hermes was born",
+      "lineage": "",
+      "location": "Northern Arcadia (Peloponnese), just north of Lake Stymphalus (~115 km W of Athens)",
+      "summary": "High Peloponnesian mountain hiding the secluded cave of the nymph Maia, where Hermes is born and invents the first lyre from a tortoise shell on his very first day of life.",
+      "hades_note": null
+    },
+    "mount_pelion": {
+      "headword": "Mount Pelion",
+      "aliases": [
+        "Pelion"
+      ],
+      "epithet": "Forested Thessalian mountain, home of the wise centaur Chiron",
+      "lineage": "",
+      "location": "Eastern coast of Thessaly, towering above Iolcus beside the Aegean Sea (~170 km N of Athens)",
+      "summary": "Wooded coastal peak where the centaur Chiron tutors heroes such as Achilles, Jason, and Asclepius in his cave. Its slopes also host the fateful wedding of Peleus and Thetis and yield the timber used to build the ship Argo.",
+      "hades_note": null
+    },
+    "mount_ida_crete": {
+      "headword": "Mount Ida",
+      "aliases": [
+        "Ida",
+        "Psiloritis"
+      ],
+      "epithet": "Highest mountain of Crete, secret nursery of infant Zeus",
+      "lineage": "",
+      "location": "Center of the island of Crete, southwest of Knossos (~315 km S of Athens)",
+      "summary": "Crete's loftiest peak, containing the sacred cave where Rhea hides newborn Zeus from Cronus. There the goat Amalthea nurses him while the Curetes clash spears and shields to drown out his cries.",
+      "hades_note": null
+    },
+    "mount_ida_troy": {
+      "headword": "Mount Ida",
+      "aliases": [
+        "Mount Ida of Troy"
+      ],
+      "epithet": "Many-fountained mountain overlooking the plain of Troy",
+      "lineage": "",
+      "location": "Northwestern Asia Minor (Troad), just southeast of Troy opposite Lesbos",
+      "summary": "Forested Anatolian massif where Trojan prince Paris tends flocks when asked to judge between Hera, Athena, and Aphrodite, and where Zeus abducts Ganymede. Throughout the Iliad, Zeus watches the fighting at Troy from its peaks.",
+      "hades_note": null
+    },
+    "mount_taygetus": {
+      "headword": "Mount Taygetus",
+      "aliases": [
+        "Taygetus"
+      ],
+      "epithet": "Towering Peloponnesian mountain range above Sparta",
+      "lineage": "",
+      "location": "Southern Peloponnese, steep range dividing Laconia (Sparta) from Messenia",
+      "summary": "Dramatic snow-capped ridge named after the Pleiad Taygete, famed as one of Artemis's favored hunting mountains with her band of nymphs. Its sheer peaks rise directly behind Sparta.",
+      "hades_note": null
+    },
+    "mount_etna": {
+      "headword": "Mount Etna",
+      "aliases": [
+        "Etna",
+        "Aetna"
+      ],
+      "epithet": "Great Sicilian volcano housing Hephaestus's forges",
+      "lineage": "",
+      "location": "Eastern coast of Sicily (central Mediterranean), ~780 km west of Athens",
+      "summary": "Towering active volcano beneath which Zeus pinned the monster Typhon (or the Giant Enceladus), explaining its eruptions and tremors. Myth also locates the subterranean forges of Hephaestus and the Cyclopes within its fires.",
+      "hades_note": null
+    },
+    "caucasus": {
+      "headword": "Caucasus",
+      "aliases": [
+        "Caucasus Mountains"
+      ],
+      "epithet": "Remote mountain range at the northeastern edge of the ancient world",
+      "lineage": "",
+      "location": "Far northeastern frontier beyond the Black Sea and Colchis, stretching toward the Caspian Sea",
+      "summary": "Forbidding high peaks marking the eastern boundary of the Greeks' known world. Here Zeus chains the Titan Prometheus to a crag as punishment for stealing fire, until Heracles eventually frees him.",
+      "hades_note": null
+    },
+    "crete": {
+      "headword": "Crete",
+      "aliases": [
+        "Krete"
+      ],
+      "epithet": "Great southern island of infant Zeus and King Minos",
+      "lineage": "",
+      "location": "Southern edge of the Aegean Sea, long east-west island ~300 km south of Athens",
+      "summary": "Powerful island kingdom where infant Zeus is hidden and where he carries Princess Europa in the form of a bull. Ruled by Minos from Knossos, Crete is the setting for the Labyrinth, the Minotaur, Daedalus and Icarus, Ariadne, and the bronze giant Talos.",
+      "hades_note": null
+    },
+    "knossos": {
+      "headword": "Knossos",
+      "aliases": [
+        "Cnossus",
+        "Palace of Knossos"
+      ],
+      "epithet": "Palace capital of King Minos on Crete",
+      "lineage": "",
+      "location": "North-central Crete, just inland from the Aegean coast (~315 km SSE of Athens)",
+      "summary": "Vast Minoan palace complex whose winding corridors inspired the legend of Daedalus's Labyrinth built to confine the Minotaur. At Knossos, Theseus meets Ariadne and confronts the monster.",
+      "hades_note": null
+    },
+    "ithaca": {
+      "headword": "Ithaca",
+      "aliases": [
+        "Ithaka"
+      ],
+      "epithet": "Rocky Ionian island kingdom of Odysseus",
+      "lineage": "",
+      "location": "Ionian Sea, off western mainland Greece near the entrance to the Gulf of Corinth (~270 km W of Athens)",
+      "summary": "Small, rugged island dearly loved by its king Odysseus, who endures a ten-year voyage to return home throughout the Odyssey. In his absence, Queen Penelope and Prince Telemachus fend off the suitors occupying his hall.",
+      "hades_note": null
+    },
+    "salamis": {
+      "headword": "Salamis",
+      "aliases": [
+        "Salamis Island"
+      ],
+      "epithet": "Saronic Gulf island kingdom of Telamon and Ajax",
+      "lineage": "",
+      "location": "Saronic Gulf, right off the coast of Athens and Eleusis (~20 km W of Athens)",
+      "summary": "Island just off Athens ruled by the hero Telamon—comrade of Heracles and father of Ajax the Great and Teucer. It is also the home of Nausithous, the helmsman who steers Theseus's ship to Crete.",
+      "hades_note": null
+    },
+    "aegina": {
+      "headword": "Aegina",
+      "aliases": [
+        "Aigina"
+      ],
+      "epithet": "Saronic Gulf island kingdom of righteous King Aeacus",
+      "lineage": "",
+      "location": "Center of the Saronic Gulf, halfway between Athens and Troezen (~35 km SW of Athens)",
+      "summary": "Island named for the nymph Aegina loved by Zeus and ruled by their son Aeacus, grandfather of Achilles and Ajax. After a plague wiped out its people, Zeus answered Aeacus's prayer by transforming ants into men—the first Myrmidons.",
+      "hades_note": null
+    },
+    "euboea": {
+      "headword": "Euboea",
+      "aliases": [
+        "Evia"
+      ],
+      "epithet": "Long island bordering the eastern coast of Attica and Boeotia",
+      "lineage": "",
+      "location": "Western Aegean Sea, separated from Boeotia (Aulis) and Attica (Marathon) by a narrow channel",
+      "summary": "Greece's second-largest island, famed in myth for the treacherous reefs of Cape Caphereus where Nauplius lures returning Greek ships from Troy to wreck. Heracles also sacks Oechalia here, and Artemis was honored at Cape Artemisium.",
+      "hades_note": null
+    },
+    "lemnos": {
+      "headword": "Lemnos",
+      "aliases": [
+        "Limnos"
+      ],
+      "epithet": "Volcanic northern Aegean island of Hephaestus",
+      "lineage": "",
+      "location": "Northern Aegean Sea, between Thrace and the Trojan coast (~250 km NE of Athens)",
+      "summary": "Island where Hephaestus lands after being hurled from Olympus and establishes one of his famed forges. The Argonauts later pause here under Queen Hypsipyle, and the wounded archer Philoctetes is marooned on its shores for ten years during the Trojan War.",
+      "hades_note": null
+    },
+    "skyros": {
+      "headword": "Skyros",
+      "aliases": [
+        "Scyros"
+      ],
+      "epithet": "Aegean island of King Lycomedes, Achilles's hiding place and Theseus's final exile",
+      "lineage": "",
+      "location": "Aegean Sea (Sporades), east of Euboea (~130 km NE of Athens)",
+      "summary": "Rugged island where Thetis hides young Achilles disguised among King Lycomedes's daughters until Odysseus exposes him with a trick. Exiled from Athens in his later years, Theseus also meets his end on its cliffs after Lycomedes betrays him.",
+      "hades_note": null
+    },
+    "cythera": {
+      "headword": "Cythera",
+      "aliases": [
+        "Kythira"
+      ],
+      "epithet": "Island sacred to Aphrodite off the southern Peloponnese",
+      "lineage": "",
+      "location": "Southwestern Aegean Sea, just south of Cape Malea between the Peloponnese and Crete",
+      "summary": "Wind-swept island linked by Hesiod to Aphrodite's birth from the sea foam before she drifted onward to Cyprus—earning her the poetic title 'Cytherea.' It housed one of the oldest shrines of the goddess of love.",
+      "hades_note": null
+    },
+    "samos": {
+      "headword": "Samos",
+      "aliases": [
+        "Island of Samos"
+      ],
+      "epithet": "Eastern Aegean island, legendary birthplace and chief shrine of Hera",
+      "lineage": "",
+      "location": "Eastern Aegean Sea, just off the coast of Asia Minor near Ephesus (~275 km E of Athens)",
+      "summary": "Lush island widely revered as Hera's birthplace beside the Imbrasus river. It was home to the Heraion, one of the grandest temples ever dedicated to the queen of the gods.",
+      "hades_note": null
+    },
+    "lesbos": {
+      "headword": "Lesbos",
+      "aliases": [
+        "Island of Lesbos"
+      ],
+      "epithet": "Large northeastern Aegean island opposite Troy",
+      "lineage": "",
+      "location": "Northeastern Aegean Sea, just south of Troy and Mount Ida (~260 km NE of Athens)",
+      "summary": "Island renowned for lyric poetry and music; myth relates that the severed head and lyre of Orpheus drifted here from Thrace, still singing. During the Trojan War, Achilles also raids its cities while isolating Troy.",
+      "hades_note": null
+    },
+    "chios": {
+      "headword": "Chios",
+      "aliases": [
+        "Island of Chios"
+      ],
+      "epithet": "Eastern Aegean island tied to the hunter Orion and Homer",
+      "lineage": "",
+      "location": "Eastern Aegean Sea, between Lesbos to the north and Samos to the south (~205 km E of Athens)",
+      "summary": "Island celebrated for its wine and widely claimed as the birthplace of Homer. In the legend of the giant hunter Orion, King Oenopion blinds him on Chios before the sun god Helios restores his sight.",
+      "hades_note": null
+    },
+    "rhodes": {
+      "headword": "Rhodes",
+      "aliases": [
+        "Island of Rhodes"
+      ],
+      "epithet": "Sunlit southeastern Aegean island sacred to Helios",
+      "lineage": "",
+      "location": "Southeastern Aegean Sea, off the southwestern coast of Asia Minor (~420 km SE of Athens)",
+      "summary": "Island claimed by the sun god Helios after he missed the gods' division of the earth and spotted it rising from the waves. Wedded to the nymph Rhodos, Helios became the island's patron, and its warriors later sailed to Troy under Tlepolemus.",
+      "hades_note": null
+    },
+    "seriphos": {
+      "headword": "Seriphos",
+      "aliases": [
+        "Serifos"
+      ],
+      "epithet": "Cycladic island where the hero Perseus grew up",
+      "lineage": "",
+      "location": "Aegean Sea (western Cyclades), west of Naxos (~115 km SE of Athens)",
+      "summary": "Rocky island where the wooden chest carrying Danaë and infant Perseus washes ashore and is rescued by the fisherman Dictys. Its scheming king Polydectes dispatches Perseus for Medusa's head, only to be turned to stone upon the hero's return.",
+      "hades_note": null
+    },
+    "cyclades": {
+      "headword": "Cyclades",
+      "aliases": [
+        "Cyclades Islands"
+      ],
+      "epithet": "Aegean archipelago forming a sacred ring around Delos",
+      "lineage": "",
+      "location": "South-central Aegean Sea, between Athens to the northwest and Crete to the south",
+      "summary": "Island cluster named for the 'circle' (kyklos) it forms around the sacred island of Delos. Naxos, Delos, and Seriphos stand out as major crossroads in the legends of Theseus, Artemis, and Perseus.",
+      "hades_note": null
+    },
+    "samothrace": {
+      "headword": "Samothrace",
+      "aliases": [
+        "Samothraki"
+      ],
+      "epithet": "Steep northern Aegean island, Poseidon's lookout over Troy",
+      "lineage": "",
+      "location": "Far northeastern Aegean Sea, off the Thracian coast opposite Troy",
+      "summary": "Mountainous island from whose peak Poseidon watches the battlefield of Troy in the Iliad. Famed for mystery rites that protected seafarers, it is also linked to the wedding of Cadmus and Harmonia and to Dardanus, ancestor of the Trojans.",
+      "hades_note": null
+    },
+    "tenedos": {
+      "headword": "Tenedos",
+      "aliases": [
+        "Bozcaada"
+      ],
+      "epithet": "Small island off Troy where the Greek fleet hides",
+      "lineage": "",
+      "location": "Northeastern Aegean Sea, lying just a few kilometers off the Trojan shore",
+      "summary": "Island sacred to Apollo within sight of Troy: during the Wooden Horse ruse, the Greek fleet pretends to sail home and hides behind Tenedos until nightfall. From its waters also swim the two serpents that kill the Trojan priest Laocoön.",
+      "hades_note": null
+    },
+    "troy": {
+      "headword": "Troy",
+      "aliases": [
+        "Ilium",
+        "Ilion",
+        "Troad"
+      ],
+      "epithet": "Walled city of King Priam, stage of the ten-year Trojan War",
+      "lineage": "",
+      "location": "Northwestern Asia Minor (Troad), near the mouth of the Hellespont across the Aegean from Greece (~305 km NE of Athens)",
+      "summary": "Famed fortress whose walls were built by Apollo and Poseidon, ruled by Priam and championed by Hector. Besieged for ten years by the Greeks to reclaim Helen (the Iliad), it falls at last through Odysseus's Wooden Horse stratagem.",
+      "hades_note": null
+    },
+    "ephesus": {
+      "headword": "Ephesus",
+      "aliases": [
+        "Ephesos"
+      ],
+      "epithet": "Great Ionian city housing the famed Temple of Artemis",
+      "lineage": "",
+      "location": "Western coast of Asia Minor (Ionia), opposite the island of Samos (~315 km E of Athens)",
+      "summary": "Prosperous coastal city whose legendary founding was often credited to the Amazons, celebrated across the ancient world for the Temple of Artemis—one of the Seven Wonders of the Ancient World.",
+      "hades_note": null
+    },
+    "lydia": {
+      "headword": "Lydia",
+      "aliases": [
+        "Kingdom of Lydia"
+      ],
+      "epithet": "Wealthy Asia Minor kingdom of Tantalus, Arachne, and Omphale",
+      "lineage": "",
+      "location": "Western Asia Minor, inland behind Ephesus and Chios",
+      "summary": "Kingdom renowned for the gold-bearing Pactolus river and for Queen Omphale, whom Heracles serves in bondage as penance. Lydia is also the homeland of the weaver Arachne, King Tantalus, and his daughter Niobe.",
+      "hades_note": null
+    },
+    "lycia": {
+      "headword": "Lycia",
+      "aliases": [
+        "Lykia"
+      ],
+      "epithet": "Southwestern Anatolian coast of Bellerophon and Sarpedon",
+      "lineage": "",
+      "location": "Southwestern Asia Minor, Mediterranean coast east of Rhodes",
+      "summary": "Mountainous coastal land where Bellerophon rides Pegasus to slay the fire-breathing Chimera, and where Leto wanders with infant Artemis and Apollo. Its warriors, led by Sarpedon and Glaucus, rank among Troy's noblest allies.",
+      "hades_note": null
+    },
+    "phrygia": {
+      "headword": "Phrygia",
+      "aliases": [
+        "Kingdom of Phrygia"
+      ],
+      "epithet": "Anatolian kingdom of King Midas and the satyr Marsyas",
+      "lineage": "",
+      "location": "West-central Asia Minor, inland highlands east of Lydia and Troy",
+      "summary": "Ancient Anatolian kingdom linked to King Midas (of the golden touch and donkey ears), the flutist Marsyas, and the hospitable couple Philemon and Baucis. Classical poets also frequently use 'Phrygian' as a poetic synonym for Trojan.",
+      "hades_note": null
+    },
+    "cyprus": {
+      "headword": "Cyprus",
+      "aliases": [
+        "Paphos"
+      ],
+      "epithet": "Eastern Mediterranean island where Aphrodite came ashore",
+      "lineage": "",
+      "location": "Eastern Mediterranean, south of Asia Minor and west of Phoenicia (~900 km SE of Athens)",
+      "summary": "Copper-rich island where Aphrodite first steps ashore at Paphos after rising from the sea foam, earning her the title 'Cypris.' It is also the setting of the sculptor Pygmalion, whose ivory statue Aphrodite brings to life.",
+      "hades_note": null
+    },
+    "phoenicia": {
+      "headword": "Phoenicia",
+      "aliases": [
+        "Tyre",
+        "Sidon"
+      ],
+      "epithet": "Seafaring Levantine coast, homeland of Europa and Cadmus",
+      "lineage": "",
+      "location": "Far eastern shore of the Mediterranean (ancient Tyre and Sidon), opposite Cyprus",
+      "summary": "Coast of famed mariners and purple-dye traders ruled by King Agenor. From its beaches Zeus in the form of a white bull carries off Princess Europa, sending her brother Cadmus west to found Thebes and bring the alphabet to Greece.",
+      "hades_note": null
+    },
+    "egypt": {
+      "headword": "Egypt",
+      "aliases": [
+        "Ancient Egypt"
+      ],
+      "epithet": "Ancient land of the Nile, refuge of Io and harbor of Menelaus",
+      "lineage": "",
+      "location": "Northeastern Africa, Nile valley and delta across the sea southeast of Crete",
+      "summary": "Fabled land where wandering Io regains human form and bears Epaphus, ancestor of Heracles and the Danaids. Returning from Troy, Menelaus is stranded here and wrestles the sea-seer Proteus, while Heracles defeats the cruel king Busiris.",
+      "hades_note": null
+    },
+    "sicily": {
+      "headword": "Sicily",
+      "aliases": [
+        "Thrinacia"
+      ],
+      "epithet": "Great western island of Cocalus, Persephone, and the Cyclopes",
+      "lineage": "",
+      "location": "Central Mediterranean, off the toe of southern Italy (~840 km W of Athens)",
+      "summary": "Large triangular island (often identified with Homer's Thrinacia) where Daedalus takes refuge with King Cocalus after escaping Crete. Classical myth also places Persephone's abduction at Enna, Helios's cattle, Mount Etna, and the Cyclopes on its shores.",
+      "hades_note": null
+    },
+    "strait_of_messina": {
+      "headword": "Strait of Messina",
+      "aliases": [
+        "Messina"
+      ],
+      "epithet": "Narrow sea channel identified with Scylla and Charybdis",
+      "lineage": "",
+      "location": "Central Mediterranean, narrow waterway separating Sicily from the southern tip of Italy",
+      "summary": "Turbulent, whirlpool-prone channel traditionally identified by ancient Greeks with the lethal strait guarded by the sea-monsters Scylla and Charybdis. Both Odysseus and the Argonauts must navigate its peril.",
+      "hades_note": null
+    },
+    "colchis": {
+      "headword": "Colchis",
+      "aliases": [
+        "Kolchis"
+      ],
+      "epithet": "Distant kingdom of the Golden Fleece and the sorceress Medea",
+      "lineage": "",
+      "location": "Far eastern shore of the Black Sea (modern Georgia), beneath the Caucasus mountains",
+      "summary": "Remote kingdom beside the Phasis river ruled by King Aeëtes (son of Helios) and homeland of his daughter Medea. Here Phrixus hangs the Golden Fleece, becoming the ultimate goal of Jason and the Argonauts.",
+      "hades_note": null
+    },
+    "tauris": {
+      "headword": "Tauris",
+      "aliases": [
+        "Tauria",
+        "Taurica",
+        "Tauric Chersonese"
+      ],
+      "epithet": "Distant Black Sea land where Artemis whisks Iphigenia away",
+      "lineage": "",
+      "location": "Northern shore of the Black Sea (modern Crimean peninsula), far northeast of Greece",
+      "summary": "Remote coast of the Taurians where Artemis miraculously carries Iphigenia from the altar at Aulis to serve as priestess of her shrine. Years later, Iphigenia's brother Orestes and his friend Pylades sail there to rescue her.",
+      "hades_note": null
     }
   }
 }

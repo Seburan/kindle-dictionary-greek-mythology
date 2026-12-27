@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import re
 import sys
 import time
 from typing import Any
@@ -32,13 +33,26 @@ from validate_data import (  # noqa: E402
 )
 
 SPARQL_ENDPOINT = "https://query.wikidata.org/sparql"
+WIKIDATA_API_ENDPOINT = "https://www.wikidata.org/w/api.php"
 USER_AGENT = (
-    "KindleGreekMythologyDictionary/1.0 "
-    "(https://github.com/open-source/kindle-dictionary-greek-mythology; Python-urllib)"
+    "KindleGreekMythologyDictionary/1.1 "
+    "(https://github.com/Seburan/kindle-dictionary-greek-mythology; Python-urllib)"
 )
 BATCH_SIZE = 75
+WBAPI_BATCH_SIZE = 50
 SPARQL_TIMEOUT_SECONDS = 30
 MAX_RETRIES = 3
+
+# Explicit mythological P31 instance classes accepted even when descriptions are blank.
+MYTH_INSTANCE_QIDS = frozenset(
+    {
+        "Q22988604",  # mythological Greek character
+        "Q4271324",   # mythical character
+        "Q22989102",  # Greek deity
+        "Q1470705",   # mythical creature
+        "Q24334685",  # mythological serpent
+    }
+)
 
 # Disambiguation and common non-mythological homonym traps (moons, asteroids, continents, taxa, etc.)
 FORBIDDEN_INSTANCE_QIDS = frozenset(
@@ -56,6 +70,78 @@ FORBIDDEN_INSTANCE_QIDS = frozenset(
         "Q11344",     # chemical element
         "Q11173",     # chemical compound
     }
+)
+
+PLACE_DESCRIPTION_KEYWORDS = (
+    "greece",
+    "greek",
+    "peloponnese",
+    "attica",
+    "boeotia",
+    "argolis",
+    "thessaly",
+    "arcadia",
+    "achaea",
+    "corinthia",
+    "messenia",
+    "fokida",
+    "phocis",
+    "aegean",
+    "ionian",
+    "mediterranean",
+    "cyclades",
+    "crete",
+    "sicily",
+    "anatolia",
+    "turkey",
+    "asia minor",
+    "black sea",
+    "caucasus",
+    "egypt",
+    "phoenicia",
+    "tauris",
+    "thrace",
+    "polis",
+    "ancient",
+    "archaeological",
+    "island",
+    "archipelago",
+    "mountain",
+    "volcano",
+    "stratovolcano",
+    "cape",
+    "peninsula",
+    "sea",
+    "strait",
+    "lake",
+    "city",
+    "town",
+    "settlement",
+    "region",
+    "kingdom",
+    "realm",
+    "sanctuary",
+    "oracle",
+    "grèce",
+    "grec",
+    "île",
+    "archipel",
+    "mont",
+    "montagne",
+    "volcan",
+    "mer",
+    "détroit",
+    "lac",
+    "cité",
+    "ville",
+    "région",
+    "royaume",
+    "sanctuaire",
+    "antique",
+    "péloponnèse",
+    "crète",
+    "sicile",
+    "égypte",
 )
 
 MYTH_DESCRIPTION_KEYWORDS = (
@@ -112,6 +198,15 @@ MYTH_DESCRIPTION_KEYWORDS = (
     "grec",
 )
 
+def _build_keyword_pattern(keywords: tuple[str, ...]) -> re.Pattern[str]:
+    """Compile word-boundary anchored regex so short terms ('mer', 'lac', 'roi') avoid false matches."""
+    parts = [rf"(?<!\w){re.escape(kw)}(?!\w)" if len(kw) <= 3 else rf"(?<!\w){re.escape(kw)}" for kw in keywords]
+    return re.compile("|".join(parts), re.IGNORECASE)
+
+
+MYTH_DESCRIPTION_RE = _build_keyword_pattern(MYTH_DESCRIPTION_KEYWORDS)
+PLACE_DESCRIPTION_RE = _build_keyword_pattern(PLACE_DESCRIPTION_KEYWORDS)
+
 DEFAULT_CATEGORY_LABELS_EN = {
     "primordial": "Primordial Deity",
     "titan": "Titan",
@@ -121,7 +216,8 @@ DEFAULT_CATEGORY_LABELS_EN = {
     "hero": "Hero / Heroine",
     "mortal": "Mortal Figure",
     "creature": "Mythical Creature",
-    "group_place": "Mythical Group / Place",
+    "group_place": "Mythical Group / Realm",
+    "place": "Geographical Place",
 }
 
 
@@ -172,6 +268,110 @@ def _qid_from_uri(uri: str) -> str:
     return uri.rsplit("/", 1)[-1]
 
 
+def fetch_wikidata_entities(
+    qids: list[str],
+    *,
+    languages: str = "fr|en",
+    timeout: int = SPARQL_TIMEOUT_SECONDS,
+    max_retries: int = MAX_RETRIES,
+) -> tuple[dict[str, dict[str, Any]], dict[str, str]]:
+    """Fetch Wikidata entities in bounded batches via MediaWiki wbgetentities API."""
+    entities: dict[str, dict[str, Any]] = {}
+    redirects: dict[str, str] = {}
+    headers = {
+        "Accept": "application/json",
+        "User-Agent": USER_AGENT,
+    }
+
+    for batch in chunked(qids, WBAPI_BATCH_SIZE):
+        params = urllib.parse.urlencode(
+            {
+                "action": "wbgetentities",
+                "ids": "|".join(batch),
+                "props": "labels|aliases|descriptions|claims",
+                "languages": languages,
+                "format": "json",
+            }
+        )
+        url = f"{WIKIDATA_API_ENDPOINT}?{params}"
+        last_exc: Exception | None = None
+        payload: dict[str, Any] | None = None
+
+        for attempt in range(max_retries):
+            req = urllib.request.Request(url, headers=headers, method="GET")
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    parsed = json.loads(resp.read().decode("utf-8"))
+                if isinstance(parsed, dict) and "error" in parsed:
+                    err_obj = parsed["error"]
+                    err_code = err_obj.get("code", "unknown") if isinstance(err_obj, dict) else str(err_obj)
+                    err_info = err_obj.get("info", "") if isinstance(err_obj, dict) else ""
+                    if err_code in ("maxlag", "ratelimited", "readonly") and attempt + 1 < max_retries:
+                        time.sleep(2.0 ** attempt)
+                        continue
+                    raise RuntimeError(f"Wikidata API error ({err_code}): {err_info}")
+                payload = parsed
+                break
+            except urllib.error.HTTPError as exc:
+                last_exc = exc
+                if exc.code in (429, 500, 502, 503, 504) and attempt + 1 < max_retries:
+                    retry_after = exc.headers.get("Retry-After")
+                    delay = (
+                        float(retry_after)
+                        if (retry_after and retry_after.isdigit())
+                        else (2.0 ** attempt)
+                    )
+                    time.sleep(min(delay, 15.0))
+                    continue
+                raise RuntimeError(f"Wikidata API HTTP {exc.code}: {exc.reason}") from exc
+            except (urllib.error.URLError, TimeoutError) as exc:
+                last_exc = exc
+                if attempt + 1 < max_retries:
+                    time.sleep(2.0 ** attempt)
+                    continue
+                raise RuntimeError(f"Wikidata API connection failed: {exc}") from exc
+
+        if payload is None:
+            raise RuntimeError(f"Wikidata API failed after {max_retries} attempts: {last_exc}")
+
+        for req_qid, ent in payload.get("entities", {}).items():
+            if not isinstance(ent, dict):
+                continue
+            actual_id = ent.get("id")
+            if actual_id and actual_id != req_qid:
+                redirects[req_qid] = actual_id
+            entities[req_qid] = ent
+
+    return entities, redirects
+
+
+def _extract_claim_qids(claims: dict[str, Any], prop: str) -> set[str]:
+    found: set[str] = set()
+    for stmt in claims.get(prop, []):
+        if stmt.get("rank") == "deprecated":
+            continue
+        snak = stmt.get("mainsnak", {})
+        if snak.get("snaktype", "value") != "value":
+            continue
+        val = snak.get("datavalue", {}).get("value")
+        if isinstance(val, dict) and isinstance(val.get("id"), str):
+            found.add(val["id"])
+    return found
+
+
+def _has_active_coordinate_claim(claims: dict[str, Any]) -> bool:
+    for stmt in claims.get("P625", []):
+        if stmt.get("rank") == "deprecated":
+            continue
+        snak = stmt.get("mainsnak", {})
+        if snak.get("snaktype", "value") != "value":
+            continue
+        val = snak.get("datavalue", {}).get("value")
+        if isinstance(val, dict) and "latitude" in val and "longitude" in val:
+            return True
+    return False
+
+
 def verify_catalog_against_wikidata(
     catalog_path: Path = DEFAULT_CATALOG_PATH,
     locales_dir: Path = DEFAULT_LOCALES_DIR,
@@ -190,89 +390,52 @@ def verify_catalog_against_wikidata(
     qid_to_entry: dict[str, dict[str, Any]] = {e["wikidata_id"]: e for e in entries}
     all_qids = [e["wikidata_id"] for e in entries]
 
-    # Aggregated per-QID sets (avoiding SPARQL Cartesian products).
-    redirects: dict[str, str] = {}
-    p31_by_qid: dict[str, set[str]] = {q: set() for q in all_qids}
-    labels_by_qid: dict[str, dict[str, set[str]]] = {
-        q: {"fr": set(), "en": set()} for q in all_qids
-    }
-    descs_by_qid: dict[str, list[str]] = {q: [] for q in all_qids}
-    myth_claim_qids: set[str] = set()
-
-    for batch in chunked(all_qids, BATCH_SIZE):
-        values = " ".join(f"wd:{q}" for q in batch)
-
-        # Query 1: Redirects, direct P31 instances, and mythological domain claims.
-        q_types = f"""
-        SELECT ?item ?redirect ?p31 ?mythLink WHERE {{
-          VALUES ?item {{ {values} }}
-          OPTIONAL {{ ?item owl:sameAs ?redirect . }}
-          OPTIONAL {{ ?item wdt:P31 ?p31 . }}
-          OPTIONAL {{
-            {{
-              VALUES ?mythProp {{ wdt:P361 wdt:P1080 wdt:P1441 }}
-              ?item ?mythProp ?mythLink .
-            }} UNION {{
-              VALUES ?mythProj {{ wd:Q10859476 wd:Q8485907 }}
-              ?item wdt:P6104 ?mythProj .
-              BIND(?mythProj AS ?mythLink)
-            }}
-          }}
-        }}
-        """
-        for row in run_sparql_query(q_types):
-            qid = _qid_from_uri(row["item"]["value"])
-            if "redirect" in row:
-                target = _qid_from_uri(row["redirect"]["value"])
-                if target != qid:
-                    redirects[qid] = target
-            if "p31" in row:
-                p31_by_qid[qid].add(_qid_from_uri(row["p31"]["value"]))
-            if "mythLink" in row:
-                myth_claim_qids.add(qid)
-
-        # Query 2: Labels, altLabels, and descriptions in FR and EN.
-        q_terms = f"""
-        SELECT ?item ?lang ?term ?kind WHERE {{
-          VALUES ?item {{ {values} }}
-          {{
-            ?item rdfs:label ?term .
-            BIND("label" AS ?kind)
-          }} UNION {{
-            ?item skos:altLabel ?term .
-            BIND("alt" AS ?kind)
-          }} UNION {{
-            ?item schema:description ?term .
-            BIND("desc" AS ?kind)
-          }}
-          BIND(LANG(?term) AS ?lang)
-          FILTER(?lang IN ("fr", "en"))
-        }}
-        """
-        for row in run_sparql_query(q_terms):
-            qid = _qid_from_uri(row["item"]["value"])
-            lang = row["lang"]["value"]
-            term = row["term"]["value"]
-            kind = row["kind"]["value"]
-            if kind in ("label", "alt"):
-                labels_by_qid[qid][lang].add(term)
-            elif kind == "desc":
-                descs_by_qid[qid].append(term.lower())
+    entities_by_qid, redirects = fetch_wikidata_entities(all_qids)
+    myth_projects = frozenset({"Q10859476", "Q8485907"})
 
     errors: list[str] = []
     for qid, cat_entry in qid_to_entry.items():
         slug = cat_entry["id"]
+        category = cat_entry["category"]
         ctx = f"{slug} ({qid})"
 
         if qid in redirects:
             errors.append(f"{ctx}: QID is an unmerged Wikidata redirect to {redirects[qid]}")
             continue
 
-        p31s = p31_by_qid[qid]
-        terms_fr = labels_by_qid[qid]["fr"]
-        terms_en = labels_by_qid[qid]["en"]
-        if not p31s and not terms_fr and not terms_en:
+        ent = entities_by_qid.get(qid)
+        if not ent or "missing" in ent:
             errors.append(f"{ctx}: QID does not exist or returned empty data from Wikidata")
+            continue
+
+        claims = ent.get("claims", {})
+        p31s = _extract_claim_qids(claims, "P31")
+        has_p625 = _has_active_coordinate_claim(claims)
+        has_myth_claim = bool(
+            _extract_claim_qids(claims, "P361")
+            or _extract_claim_qids(claims, "P1080")
+            or _extract_claim_qids(claims, "P1441")
+            or (_extract_claim_qids(claims, "P6104") & myth_projects)
+        )
+
+        terms_by_lang: dict[str, set[str]] = {"fr": set(), "en": set()}
+        descs: list[str] = []
+        for lang in ("fr", "en"):
+            lbl = ent.get("labels", {}).get(lang, {}).get("value")
+            if lbl:
+                terms_by_lang[lang].add(lbl)
+            for alt in ent.get("aliases", {}).get(lang, []):
+                aval = alt.get("value")
+                if aval:
+                    terms_by_lang[lang].add(aval)
+            dval = ent.get("descriptions", {}).get(lang, {}).get("value")
+            if dval:
+                descs.append(dval.lower())
+
+        terms_fr = terms_by_lang["fr"]
+        terms_en = terms_by_lang["en"]
+        if not p31s and not terms_fr and not terms_en:
+            errors.append(f"{ctx}: QID returned empty claims and labels from Wikidata")
             continue
 
         forbidden_hits = sorted(p31s & FORBIDDEN_INSTANCE_QIDS)
@@ -282,14 +445,24 @@ def verify_catalog_against_wikidata(
             )
             continue
 
-        desc_blob = " | ".join(descs_by_qid[qid])
-        has_myth_signal = (qid in myth_claim_qids) or any(
-            kw in desc_blob for kw in MYTH_DESCRIPTION_KEYWORDS
-        )
-        if not has_myth_signal:
-            errors.append(
-                f"{ctx}: QID lacks mythological/classical signal in claims or descriptions ({desc_blob!r})"
+        desc_blob = " | ".join(descs)
+        if category == "place":
+            has_place_signal = has_p625 and bool(PLACE_DESCRIPTION_RE.search(desc_blob))
+            if not has_place_signal:
+                errors.append(
+                    f"{ctx}: 'place' QID lacks Wikidata P625 coordinates or geographic signal "
+                    f"(P625={has_p625}, desc={desc_blob!r})"
+                )
+        else:
+            has_myth_signal = (
+                has_myth_claim
+                or bool(p31s & MYTH_INSTANCE_QIDS)
+                or bool(MYTH_DESCRIPTION_RE.search(desc_blob))
             )
+            if not has_myth_signal:
+                errors.append(
+                    f"{ctx}: QID lacks mythological/classical signal in claims or descriptions ({desc_blob!r})"
+                )
 
         # Verify alignment with fr.json and en.json headword/aliases when available.
         for lang, loc_map, wd_terms in (
@@ -399,6 +572,7 @@ def sanitize_bootstrapped_entries(
             "aliases": clean_aliases,
             "epithet": "",
             "lineage": lineage_hint,
+            "location": "",
             "summary": "",
             "hades_note": None,
         }
@@ -525,6 +699,7 @@ def bootstrap_locale(
             ),
             "ui_labels": {
                 "lineage": "Lineage",
+                "location": "Location",
                 "hades": "In Hades",
             },
             "category_labels": {
